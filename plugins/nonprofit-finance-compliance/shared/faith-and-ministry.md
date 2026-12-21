@@ -34,7 +34,7 @@ Churches name things differently, and so do traditions within the same faith. On
 | Gift receipt | Contribution statement; giving statement | Gift receipt / acknowledgment | Many churches send statements quarterly [2]. |
 | Newsletter / announcements | Bulletin; worship guide; announcements | Newsletter; partner update | Partner organizations often supply short bulletin blurbs [22]. |
 | Prospect / new contact | Guest; first-time visitor; newcomer | New supporter; new partner | Guides use "guest" and "visitor" interchangeably [13][14][15]. "Guest" is the warmer default. |
-| Onboarding | Assimilation; connecting; next steps; newcomers' class | Onboarding; welcome series | [13][16] |
+| Onboarding | Assimilation; connecting; next steps; newcomers' class | Onboarding; welcome series | [13] |
 | CRM | ChMS (church management software) | Donor or partner CRM | [15] |
 
 Many tradition-specific words exist beyond this table (parish, diocese, classis, association, convention). If the org uses one, keep it and do not translate it.
@@ -77,7 +77,7 @@ These are principles only. Do not argue theology in output.
 - **The website is the front door.** One guide says most people check a church online before they visit [14]. Another, citing outside research, found that the most-visited section of church websites was for first-time visitors [12]. Every faith-based site needs an "I'm New" / "Plan a Visit" page with location, parking, service times, children's programs, accessibility, who leads the church, beliefs, and worship style [14]. The point is to set accurate expectations for someone who may be nervous [14].
 - **One landing page per reason.** Build a separate page for each reason someone might search for the church, such as a seasonal service, an enrollment drive, or a community event. Keep the site updated, and do not rely on a social media page alone [12]. This matters for `nonprofit-seo-aeo-audit`, and for `ad-grants-compliance` when matching ads to landing pages.
 - **Ask for little at first contact.** Collect only what you need to follow up, such as a name plus a mobile number or email. Long forms feel intrusive [14]. Put a simple contact form at every entry point, including the website [15].
-- **Follow up fast and personally.** Guides recommend contact within 24 to 48 hours [15], or at least within a few days [13]. The message should be personal, answer any questions or prayer requests the guest shared, and offer one clear next step [13]. Follow up more than once [15]. A newcomers' gathering or class gives guests a low-pressure way to connect [16].
+- **Follow up fast and personally.** Guides recommend contact within 24 to 48 hours [15], or at least within a few days [13]. The message should be personal, answer any questions or prayer requests the guest shared, and offer one clear next step [13]. Follow up more than once [15]. A newcomers' gathering or class gives guests a low-pressure way to connect.
 - **Path from guest to involvement.** The usual sequence: welcome, a personal connection, invitation to a group or serving team, then deeper involvement. Pace it so people feel noticed without feeling smothered [13].
 - **Permission and privacy.** Get opt-in before texting, and say clearly who the message is from [14]. Get written consent before posting close-up photos of individuals, and use first names only in captions unless the person is staff [17]. Be careful with images of children. Keep giving records confidential [2].
 - **Reviews.** Watch review sites, because newcomers use them to choose a church [17].
@@ -93,7 +93,7 @@ These are 3nity editorial rules, supported by the sources where cited.
 - **No guilt framing.** Do not shame people over giving levels, compare givers, or imply spiritual standing depends on a gift.
 - **No prosperity framing.** Never promise or suggest that giving will bring financial, health, or personal reward.
 - **Mission first.** Tie giving to what the ministry does for people and the community, not to keeping the institution alive [1][2]. When the need is operational (staff, building), explain plainly how it supports the ministry [1].
-- **No added scripture.** Some sources include scripture, and some sample guest emails include a verse [16]. Skills still must not add verses, prayers, or doctrinal claims unless the org asks for them or provides them.
+- **No added scripture.** Some sources include scripture, and some sample guest emails include a verse (3nity practice note). Skills still must not add verses, prayers, or doctrinal claims unless the org asks for them or provides them.
 - **Ecumenical defaults.** "Faith-based" includes synagogues, mosques, and other houses of worship, not only churches [19]. Congregations include churches, synagogues, mosques, and temples [18]. Use neutral phrasing ("your congregation", "your community of faith") until the org's tradition is known.
 - **Inclusive service language.** Make it clear that help is offered without conditions [20][21].
 - **Follow the org's own voice.** Take tone cues from the senior leader or the org's published materials [17].
@@ -137,7 +137,7 @@ Point these out and recommend that the org confirm with its own legal, tax, or d
 13. *6 Easy Steps to Visitor Follow-up* (Solution Guide). ACS Technologies (Realm). Undated.
 14. *The Guest Follow-up Blueprint for Churches.* PastorsLine. Undated.
 15. *Reaching and Keeping Visitors Checklists.* FellowshipOne. Undated.
-16. *Guest Services Training Manual.* Connections Ministry, New Braunfels Church of Christ. 2017.
+16. (Source withdrawn: an individual church's internal manual. Not cited.)
 17. *Social Media Guide for Churches.* Terrace Crawford. 2017.
 18. Brad R. Fulton, "Religious Organizations: Crosscutting the Nonprofit Sector," in *The Nonprofit Sector: A Research Handbook*, 3rd ed. (Powell and Bromley, eds.), Stanford University Press. 2020. https://bradrfulton.com/wp-content/uploads/2022/11/Fulton_2020_Religious-Organizations.pdf
 19. Avis C. Vidal, *Faith-Based Organizations in Community Development.* Urban Institute for HUD Office of Policy Development and Research. 2001. https://www.huduser.gov/portal/publications/faithbased.pdf

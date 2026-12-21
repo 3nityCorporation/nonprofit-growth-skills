@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Free Claude skills for nonprofits and ministries, from 3nity. An ongoing research and development project.",
-    "version": "0.3.0"
+    "version": "0.4.0"
   },
   "plugins": [
     {
@@ -67,6 +67,102 @@
         "irs",
         "grants",
         "form-990"
+      ]
+    },
+    {
+      "name": "nonprofit-people",
+      "source": "./plugins/nonprofit-people",
+      "description": "People skills for nonprofits and ministries by 3nity: HR readiness, onboarding, pay review, worker classification, HR calendar, volunteer program, screening, onboarding, staff wellbeing, accessibility and equity assessments.",
+      "category": "productivity",
+      "keywords": [
+        "nonprofit",
+        "church",
+        "ministry",
+        "hr",
+        "volunteers",
+        "accessibility"
+      ]
+    },
+    {
+      "name": "nonprofit-programs-partnerships",
+      "source": "./plugins/nonprofit-programs-partnerships",
+      "description": "Program and partnership skills for nonprofits and ministries by 3nity: impact measurement readiness, logic models, evaluation plans, indicators, outcome surveys, story consent, partner vetting, agreements, fiscal sponsorship, mergers, advocacy readiness.",
+      "category": "productivity",
+      "keywords": [
+        "nonprofit",
+        "church",
+        "ministry",
+        "evaluation",
+        "impact",
+        "partnerships"
+      ]
+    },
+    {
+      "name": "nonprofit-grants",
+      "source": "./plugins/nonprofit-grants",
+      "description": "Grant skills for nonprofits and ministries by 3nity: grant readiness, go/no-go decisions, RFP requirements analysis, proposal review scorecard and proposal narrative drafting.",
+      "category": "productivity",
+      "keywords": [
+        "nonprofit",
+        "church",
+        "ministry",
+        "grants",
+        "grant-writing",
+        "funding"
+      ]
+    },
+    {
+      "name": "nonprofit-revenue-strategy",
+      "source": "./plugins/nonprofit-revenue-strategy",
+      "description": "Revenue strategy skills for nonprofits and ministries by 3nity: engagement ladder, supporter next steps, donor retention, stewardship, development office, recurring giving, major gift pipeline, events, earned revenue, UBIT and capital campaign readiness.",
+      "category": "productivity",
+      "keywords": [
+        "nonprofit",
+        "church",
+        "ministry",
+        "fundraising",
+        "donors",
+        "earned-revenue"
+      ]
+    },
+    {
+      "name": "nonprofit-digital",
+      "source": "./plugins/nonprofit-digital",
+      "description": "Digital and technology assessment skills for nonprofits and ministries by 3nity: digital marketing health, funnels, tracking, donation pages, email, social, website accessibility, tech stack, cybersecurity, software selection, SaaS contracts, CRM data, AI readiness and privacy.",
+      "category": "productivity",
+      "keywords": [
+        "nonprofit",
+        "church",
+        "ministry",
+        "digital-marketing",
+        "technology",
+        "ai",
+        "privacy"
+      ]
+    },
+    {
+      "name": "church-ministry",
+      "source": "./plugins/church-ministry",
+      "description": "Church and ministry assessment skills by 3nity: church health, growth barriers, expansion readiness, revitalization, digital front door, operations, finance controls, safety, stewardship, guest follow-up, church tax, pastoral care, small groups and 100 Strong readiness.",
+      "category": "productivity",
+      "keywords": [
+        "church",
+        "ministry",
+        "faith",
+        "church-growth",
+        "church-operations"
+      ]
+    },
+    {
+      "name": "museum-operations",
+      "source": "./plugins/museum-operations",
+      "description": "Museum assessment skills by 3nity: museum operations, collections policy, NAGPRA compliance, emergency preparedness, visitor access, membership health and exhibition operations.",
+      "category": "productivity",
+      "keywords": [
+        "museum",
+        "arts-culture",
+        "collections",
+        "nagpra"
       ]
     }
   ]

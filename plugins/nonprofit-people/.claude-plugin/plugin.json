@@ -1,0 +1,20 @@
+{
+  "name": "nonprofit-people",
+  "version": "0.1.0",
+  "description": "People skills for nonprofits and ministries by 3nity: HR readiness, onboarding, pay review, worker classification, HR calendar, volunteer program, screening, onboarding, staff wellbeing, accessibility and equity assessments. Research and development release: expect changes.",
+  "author": {
+    "name": "3nity Corporation",
+    "url": "https://www.3nity.com"
+  },
+  "homepage": "https://github.com/3nityCorporation/nonprofit-growth-skills",
+  "repository": "https://github.com/3nityCorporation/nonprofit-growth-skills",
+  "license": "MIT",
+  "keywords": [
+    "nonprofit",
+    "church",
+    "ministry",
+    "hr",
+    "volunteers",
+    "accessibility"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "nonprofit-grants",
+  "version": "0.1.0",
+  "description": "Grant skills for nonprofits and ministries by 3nity: grant readiness, go/no-go decisions, RFP requirements analysis, proposal review scorecard and proposal narrative drafting. Research and development release: expect changes.",
+  "author": {
+    "name": "3nity Corporation",
+    "url": "https://www.3nity.com"
+  },
+  "homepage": "https://github.com/3nityCorporation/nonprofit-growth-skills",
+  "repository": "https://github.com/3nityCorporation/nonprofit-growth-skills",
+  "license": "MIT",
+  "keywords": [
+    "nonprofit",
+    "church",
+    "ministry",
+    "grants",
+    "grant-writing",
+    "funding"
+  ]
+}

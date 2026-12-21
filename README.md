@@ -1,6 +1,6 @@
 # Nonprofit Growth Skills for Claude
 
-Free, experimental Claude skills that help nonprofits, ministries and churches see where they stand and what to do next: assess organizational health, strengthen your board and plans, keep finances and compliance in order, check your funding mix, keep Google Ad Grants compliant, audit your website for search and AI answer engines, and get ready for year-end giving.
+Free, experimental Claude skills that help nonprofits, churches, ministries and museums see where they stand and what to do next. They assess organizational health, board and planning, finances and compliance, people and volunteers, programs and partnerships, grants, fundraising strategy, digital marketing and technology, church health and operations, and museum operations.
 
 Built by [3nity](https://www.3nity.com). **This is an ongoing research and development project.** Skills, file layout and the org-context schema may change between 0.x releases. See [CHANGELOG.md](CHANGELOG.md).
 
@@ -26,60 +26,27 @@ These skills **assess, diagnose and help you run your organization**. They give 
 
 They **don't do production work**: designing websites, writing campaigns, creating content or running ads. That work needs people who know your organization and do it every day. When a skill finds something worth building, it tells you what's needed and where to get help, including from our teams at Nonprofit Marketing Center and Nonprofit Websites.
 
+The one drafting tool is `grant-proposal-drafter`: it drafts grant narrative sections from your own facts, with placeholders where facts are missing, for you to review and finish.
+
 ## Skills
 
-Four plugins. Install the ones you need.
+104 skills in eleven plugins. Install the ones you need. The full list, with what each skill gives you and what to say to start it, is in [docs/skills.md](docs/skills.md).
 
-### nonprofit-growth: fundraising and visibility
-
-| Skill | What you get | Try saying |
+| Plugin | Skills | What it covers |
 |---|---|---|
-| `funding-mix-check` | One-page funding mix diagnostic: concentration risk, donor health, the next two funding streams with 90-day first steps | "Are we too dependent on grants?" |
-| `case-for-support-review` | A scored review of your case for support (or a readiness check if you don't have one yet), with gaps, the questions to answer and a fact-check list | "Is our case for support strong enough?" |
-| `ad-grants-compliance` | Pass/fail Google Ad Grants report, top 5 fixes, 30-day recovery plan, campaign themes | "Our Google grant was suspended — what do we fix?" |
-| `nonprofit-seo-aeo-audit` | Website score out of 100 across five areas, prioritized fixes, and the questions your site should answer but doesn't | "Why can't people find us on ChatGPT or Google?" |
-| `year-end-readiness-check` | Year-end readiness scorecard, segment plan, dated planning calendar with Giving Tuesday, top fixes, and a list of what you'll need produced | "Are we ready for year-end giving?" |
+| `nonprofit-growth` | 5 | Funding mix, case for support review, Google Ad Grants compliance, search and AI answer-engine audit, year-end readiness |
+| `nonprofit-org-health` | 4 | Organizational health, succession readiness, sustainability dashboard, scaling plan |
+| `nonprofit-governance` | 9 | Board health, board meetings, founding boards, executive evaluation, policies, lobbying guardrails, strategic planning, KPIs, mission and values |
+| `nonprofit-finance-compliance` | 11 | IRS filings, board finance packets, cash runway, budget variance, internal controls, audit readiness, grant compliance, gift receipts, state registration |
+| `nonprofit-people` | 11 | HR readiness, onboarding, pay bands, worker classification, HR calendar, volunteer programs and screening, retention, accessibility, equity |
+| `nonprofit-programs-partnerships` | 11 | Impact measurement, logic models, evaluation plans, indicators, surveys, story consent, partner vetting, MOUs, fiscal sponsorship, mergers, advocacy |
+| `nonprofit-grants` | 5 | Grant readiness, go/no-go decisions, RFP analysis, proposal review, proposal drafting |
+| `nonprofit-revenue-strategy` | 13 | Engagement ladder, next steps, donor retention, stewardship, development office, monthly giving, major gifts, events, earned revenue, UBIT, capital campaigns |
+| `nonprofit-digital` | 14 | Digital marketing health, funnels, tracking, donation pages, email, social, accessibility, tech stack, cybersecurity, software selection, contracts, CRM data, AI policy, privacy |
+| `church-ministry` | 14 | Church health, growth barriers, expansion, revitalization, digital front door, guest follow-up, small groups, operations, finance controls, child safety, stewardship, church tax, pastoral care, 100 Strong readiness |
+| `museum-operations` | 7 | Museum operations, collections policy, NAGPRA, emergency preparedness, visitor access, membership, exhibitions |
 
-### nonprofit-org-health: organizational health
-
-| Skill | What you get | Try saying |
-|---|---|---|
-| `organizational-health-assessment` | Nine-area maturity scorecard, risk register, top priorities and a 30/60/90-day plan | "How healthy is our organization?" |
-| `succession-readiness-check` | Key-person risk map, emergency and planned succession readiness, board actions | "What happens if our director leaves?" |
-| `sustainability-dashboard` | A KPI set with formulas, owners and red/amber/green thresholds, plus your current readings | "What numbers should we track?" |
-| `infrastructure-scaling-plan` | Which systems and roles lag your growth, and what to add next, with triggers | "We're growing fast — what breaks first?" |
-
-### nonprofit-governance: board, policy and planning
-
-| Skill | What you get | Try saying |
-|---|---|---|
-| `board-health-assessment` | Board self-assessment questionnaire, scorecard, top risks, 90-day board development plan | "How is our board doing?" |
-| `board-meeting-kit` | Timed agenda with consent agenda, pre-read checklist, vote log and minutes outline | "Help me prepare our next board meeting" |
-| `founding-board-design` | Size, officers, skills matrix, first-year calendar and first-meeting checklist for a new board | "We're starting a nonprofit — who should be on the board?" |
-| `ed-evaluation-packet` | A board-led executive evaluation process, forms and timeline | "How should our board evaluate our executive director?" |
-| `policy-gap-audit` | Which core policies you're missing, why they matter and who adopts them | "What policies should we have?" |
-| `political-activity-lobbying-guardrails` | Activity-by-activity risk table for lobbying and election-season work, using verified IRS rules | "Can we take a position on this ballot measure?" |
-| `strategic-planning-facilitator` | Readiness check, process plan, retreat agenda, priority-setting and plan outline | "We need a strategic plan" |
-| `kpi-dashboard-designer` | Board-level KPIs with definitions, targets and a one-page dashboard layout | "What should our board dashboard show?" |
-| `mission-vision-values-workshop` | Workshop agenda, exercises and a review of your current statements | "Our mission statement needs work" |
-
-### nonprofit-finance-compliance: finance, grants and compliance
-
-| Skill | What you get | Try saying |
-|---|---|---|
-| `irs-filing-obligations-check` | Which federal returns apply, due dates, penalty exposure and an annual compliance calendar | "Which 990 do we file, and when?" |
-| `board-finance-packet` | Board finance dashboard, plain-language treasurer narrative, questions and decisions | "Put together the finance report for our board" |
-| `cash-runway-forecast` | 13-week or 12-month cash forecast, runway, low point and scenarios | "How long will our cash last?" |
-| `budget-variance-memo` | Budget vs. actual analysis with drivers, year-end forecast and a finance committee memo | "Why are we over budget?" |
-| `internal-controls-scorecard` | Controls scorecard by area, segregation-of-duties gaps, prioritized fixes | "Are our financial controls good enough?" |
-| `audit-readiness-planner` | Whether you likely need an audit, review or compilation, plus a back-planned prep timeline and document list | "Do we need an audit, and how do we get ready?" |
-| `grant-compliance-audit` | Per-award compliance findings with fixes, owners and due dates | "Are we compliant on our grants?" |
-| `grants-calendar-and-portfolio-risk` | Grants calendar with prep dates, plus a concentration, cash-timing and cliff-date risk view | "Build our grants calendar" |
-| `federal-award-readiness-check` | Readiness scorecard and 90-day plan for a first or growing federal award | "Are we ready for a federal grant?" |
-| `gift-acknowledgment-compliance-check` | Pass/fix review of your donation receipts against IRS acknowledgment rules | "Are our donation receipts compliant?" |
-| `charitable-solicitation-registration-check` | Which states likely require registration before you ask for gifts, with regulator links | "Do we need to register to fundraise in other states?" |
-
-Legal, tax and regulatory figures come from dated reference files compiled from official government sources (IRS, eCFR, state regulators). They are not legal advice: review everything with qualified legal and accounting professionals. See [DISCLAIMER.md](DISCLAIMER.md).
+Legal, tax and regulatory figures come from dated reference files compiled from official government sources (IRS, eCFR, Department of Labor, Department of Justice, FTC, FCC, National Park Service, state regulators). They are not legal advice: review everything with qualified legal and accounting professionals. See [DISCLAIMER.md](DISCLAIMER.md).
 
 Every skill:
 - reads your `org-context.yaml` if you have one, and otherwise asks only the questions it needs;
@@ -99,13 +66,20 @@ In Claude Code:
 /plugin install nonprofit-org-health@nonprofit-growth-skills
 /plugin install nonprofit-governance@nonprofit-growth-skills
 /plugin install nonprofit-finance-compliance@nonprofit-growth-skills
+/plugin install nonprofit-people@nonprofit-growth-skills
+/plugin install nonprofit-programs-partnerships@nonprofit-growth-skills
+/plugin install nonprofit-grants@nonprofit-growth-skills
+/plugin install nonprofit-revenue-strategy@nonprofit-growth-skills
+/plugin install nonprofit-digital@nonprofit-growth-skills
+/plugin install church-ministry@nonprofit-growth-skills
+/plugin install museum-operations@nonprofit-growth-skills
 ```
 
 More options, including Claude.ai and Claude Desktop: [docs/install.md](docs/install.md).
 
 ## Describe your organization once
 
-Copy [`org-context.example.yaml`](shared/org-context.example.yaml) into your project folder as `org-context.yaml` and fill in what you know. All fields are optional except the name. The format is the **Organization Context Record (lite)**, an open schema for how a nonprofit describes itself to AI tools: [`org-context.schema.yaml`](shared/org-context.schema.yaml).
+Copy [`org-context.example.yaml`](shared/org-context.example.yaml) into your project folder as `org-context.yaml` and fill in what you know. All fields are optional except the name. Churches can start from [`org-context.example-church.yaml`](shared/org-context.example-church.yaml) and museums from [`org-context.example-museum.yaml`](shared/org-context.example-museum.yaml). The format is the **Organization Context Record (lite)**, an open schema for how a nonprofit describes itself to AI tools: [`org-context.schema.yaml`](shared/org-context.schema.yaml).
 
 Don't have one? Just run a skill. It asks a few questions and offers to save your answers.
 
@@ -117,11 +91,11 @@ shared/                      canonical org-context schema and example, house rul
 plugins/<plugin>/
   skills/                    one SKILL.md per skill
   knowledge/                 distilled, cited guidance the skills draw on
-  reference/                 dated legal and tax facts from official sources (governance, finance)
+  reference/                 dated legal, tax and regulatory facts from official sources
   shared/                    a copy of root shared/ (installed plugins can only read their own folder)
 ```
 
-The `knowledge/` files are 3nity's own summaries of public nonprofit, church and website-design guides from 3nity's research library. Each one lists its sources. See [docs/knowledge-library.md](docs/knowledge-library.md).
+The `knowledge/` files are 3nity's own summaries of public nonprofit, church, museum and website-design guides from 3nity's research library. Each one lists its sources. See [docs/knowledge-library.md](docs/knowledge-library.md).
 
 ## Contributions
 

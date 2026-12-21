@@ -1,0 +1,3 @@
+# nonprofit-grants
+
+5 Claude skills from 3nity: `grant-readiness-assessment`, `grant-opportunity-go-no-go`, `rfp-requirements-analyzer`, `grant-proposal-review-scorecard`, `grant-proposal-drafter`. Each skill reads an optional `org-context.yaml` from your project folder (schema in `shared/`), asks only the questions it needs, never invents figures about your organization, and produces a finished assessment, checklist or plan. Anything touching legal, tax, HR or financial matters must be reviewed by qualified legal and accounting professionals before you rely on it (see DISCLAIMER.md in the repository). This is an ongoing research and development release, so expect changes. Full documentation: https://github.com/3nityCorporation/nonprofit-growth-skills

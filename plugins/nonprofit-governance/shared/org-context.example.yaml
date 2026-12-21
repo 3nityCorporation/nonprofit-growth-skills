@@ -77,6 +77,9 @@ team:
   paid_staff_fte: 9
   fundraising_staff_fte: 1
   marketing_staff_fte: 0.5
+  contractors: 3
+  active_volunteers: 140
+  volunteer_hours_year: 9800
 goals:
   - Grow individual giving so foundation grants are less than a third of revenue.
   - Recruit 60 new Reading Buddies volunteers before the next school year.

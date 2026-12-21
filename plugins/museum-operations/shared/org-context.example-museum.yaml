@@ -1,0 +1,54 @@
+# Example Organization Context Record (lite) for a museum. FICTIONAL organization — not real data.
+# Copy to your project folder as `org-context.yaml` and replace with your own details.
+org:
+  name: Riverbend Valley Heritage Museum
+  ein: "12-3456789"            # fictional
+  website: https://example.org
+  mission: The Riverbend Valley Heritage Museum collects, preserves and shares the stories of the valley's people, land and work.
+  founded: 1972
+  category: arts-culture
+  faith_based: false
+  region: Riverbend Valley (fictional)
+  state: OH
+  legal_structure: public-charity
+museum:
+  discipline: regional history
+  collection_objects: 18000
+  aam_accredited: false
+  receives_federal_funds: true    # a state humanities council grant with federal pass-through funds
+  annual_visitors: 21000
+  members: 640
+programs:
+  - name: Galleries and changing exhibitions
+    description: Two permanent galleries and one changing exhibition each year.
+    people_served_per_year: 21000
+    outcome_metric: annual visitors
+  - name: School field trips
+    description: Guided programs for 3rd–8th grade classes.
+    people_served_per_year: 4200
+    outcome_metric: students served
+finances:
+  fiscal_year_end: December
+  annual_revenue: 1150000
+  revenue_mix:
+    individual_giving: 18
+    major_gifts: 10
+    foundation_grants: 14
+    government_grants: 12
+    corporate: 6
+    events: 8
+    earned_income: 22   # admissions, store, rentals
+    other: 10           # endowment draw
+  financial_review: audit
+governance:
+  board_size: 15
+  board_meetings_per_year: 6
+  policies_adopted: [conflict-of-interest, collections-management, whistleblower]
+fundraising:
+  active_donors_12mo: 900
+team:
+  paid_staff_fte: 12
+  active_volunteers: 85
+meta:
+  last_updated: 2026-12-21
+  updated_by: Example data

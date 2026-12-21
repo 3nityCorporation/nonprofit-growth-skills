@@ -1,0 +1,19 @@
+{
+  "name": "church-ministry",
+  "version": "0.1.0",
+  "description": "Church and ministry assessment skills by 3nity: church health, growth barriers, expansion readiness, revitalization, digital front door, operations, finance controls, safety, stewardship, guest follow-up, church tax, pastoral care, small groups and 100 Strong readiness. Research and development release: expect changes.",
+  "author": {
+    "name": "3nity Corporation",
+    "url": "https://www.3nity.com"
+  },
+  "homepage": "https://github.com/3nityCorporation/nonprofit-growth-skills",
+  "repository": "https://github.com/3nityCorporation/nonprofit-growth-skills",
+  "license": "MIT",
+  "keywords": [
+    "church",
+    "ministry",
+    "faith",
+    "church-growth",
+    "church-operations"
+  ]
+}

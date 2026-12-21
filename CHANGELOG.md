@@ -2,6 +2,17 @@
 
 This is an ongoing research and development project. Versions below 1.0 may change skill behavior, file layout and the org-context schema between releases.
 
+## 0.4.0 — 2026-12-21
+- **Seven new plugins (75 skills):** `nonprofit-people` (11), `nonprofit-programs-partnerships` (11), `nonprofit-grants` (5), `nonprofit-revenue-strategy` (13), `nonprofit-digital` (14), `church-ministry` (14) and `museum-operations` (7). Assessments, checklists and operational plans, plus one grant drafting tool.
+- `hundred-strong-readiness-assessment`: a readiness check built on the five phases of 3nity's free 100 Strong program, pointing to the free book at 100strong.church.
+- Engagement skills use the general ladder of engagement.
+- New knowledge files for each plugin, distilled in 3nity's own words with numbered sources.
+- New reference files verified 2026-12-21: `employment.md`, `digital-compliance.md` and `revenue-church-museum.md`. Existing `irs-rules.md`, `federal-grants.md` and `state-solicitation.md` copied into the plugins that use them.
+- Org-context lite schema 0.3 (additive): volunteer and contractor counts in `team`, plus new `church` and `museum` blocks. New fictional church and museum example profiles.
+- `faith-and-ministry.md`: removed a citation to one church's internal manual.
+- Full skill catalog moved to [docs/skills.md](docs/skills.md); the README now has a plugin summary.
+- Existing plugins pick up the updated shared files (patch version bumps).
+
 ## 0.3.0 — 2026-12-21
 - **Three new plugins (24 skills):** `nonprofit-org-health` (4), `nonprofit-governance` (9) and `nonprofit-finance-compliance` (11). Assessments, checklists and operational plans only.
 - New knowledge files for each plugin, distilled in 3nity's own words with numbered sources.
