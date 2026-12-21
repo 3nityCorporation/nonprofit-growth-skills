@@ -61,6 +61,19 @@ if (PUBLIC && fs.existsSync(ctaFile)) {
   }
 }
 
+// 3b. Every plugin's shared/ matches the canonical root shared/
+const sharedRoot = path.join(root, "shared");
+if (fs.existsSync(sharedRoot) && fs.existsSync(path.join(root, "plugins"))) {
+  for (const p of fs.readdirSync(path.join(root, "plugins"), { withFileTypes: true }).filter((d) => d.isDirectory())) {
+    for (const f of fs.readdirSync(sharedRoot)) {
+      const copy = path.join(root, "plugins", p.name, "shared", f);
+      const norm = (x) => fs.readFileSync(x, "utf8").replace(/\r\n/g, "\n");
+      if (!fs.existsSync(copy)) errors.push(`plugins/${p.name}/shared/${f}: missing (run node scripts/sync-shared.mjs)`);
+      else if (norm(copy) !== norm(path.join(sharedRoot, f))) errors.push(`plugins/${p.name}/shared/${f}: differs from shared/${f} (edit root shared/, then run node scripts/sync-shared.mjs)`);
+    }
+  }
+}
+
 // 4. Secrets, emails, private terms (public repo)
 const secretPatterns = [
   [/sk-ant-[A-Za-z0-9_-]{10,}/, "Anthropic API key"],

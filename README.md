@@ -76,6 +76,10 @@ The `knowledge/` files are 3nity's own summaries of public nonprofit, church and
 
 This is a 3nity research and development project, and we aren't accepting outside pull requests. Issues reporting errors, especially outdated policy information, are welcome.
 
+## Disclaimer
+
+These skills are research tools, not professional advice. **Have every output reviewed by qualified legal and accounting professionals for accuracy and currency before you rely on it.** 3nity provides them as-is and accepts no liability for their use. Read the full [DISCLAIMER.md](DISCLAIMER.md).
+
 ## License
 
 - Skill text, knowledge files, schema and docs: [CC BY 4.0](LICENSE-CONTENT)
