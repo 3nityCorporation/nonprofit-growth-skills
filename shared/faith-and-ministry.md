@@ -2,7 +2,7 @@
 
 Distilled by 3nity from public church and nonprofit guides listed under Sources. Last updated 2026-12-21. Part of an ongoing research and development project.
 
-**Who reads this file:** `funding-mix-check`, `case-for-support-review`, `ad-grants-compliance`, `nonprofit-seo-aeo-audit`, and `year-end-readiness-check`, whenever the organization is a church or a faith-based ministry or nonprofit.
+**Who reads this file:** every skill in every 3nity plugin, whenever the organization is a church or a faith-based ministry or nonprofit.
 
 **Ground rules for every skill:**
 - Use ministry language by default. If the org gives its own terms, use those instead.

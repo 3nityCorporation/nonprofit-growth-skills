@@ -1,0 +1,21 @@
+{
+  "name": "nonprofit-governance",
+  "version": "0.1.0",
+  "description": "Governance and planning skills for nonprofits and ministries by 3nity: board health, meetings, founding boards, ED evaluation, policies, political activity, strategic planning, KPIs. Research and development release: expect changes.",
+  "author": {
+    "name": "3nity Corporation",
+    "url": "https://www.3nity.com"
+  },
+  "homepage": "https://github.com/3nityCorporation/nonprofit-growth-skills",
+  "repository": "https://github.com/3nityCorporation/nonprofit-growth-skills",
+  "license": "MIT",
+  "keywords": [
+    "nonprofit",
+    "church",
+    "ministry",
+    "board",
+    "governance",
+    "strategic-planning",
+    "policies"
+  ]
+}
