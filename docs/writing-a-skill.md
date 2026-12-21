@@ -40,6 +40,8 @@ End with the `skill-name` line from `../../shared/cta.md`.
 - Add the skill's closing line to `shared/cta.md`, with a link to an offer page and tracking tags `utm_source=claude-skills&utm_medium=ai-skill&utm_campaign=<skill-name>`.
 - Uses only fields from the lite schema. Never rename schema fields.
 - The same skill name is used for its deeper private version in impact-engine.
+- It assesses, plans or helps run the organization. It doesn't produce marketing or fundraising copy, designs or ready-to-publish content (house rule 10). Production skills belong in the private impact-engine repo.
+- No third-party copyrighted text. Rewrite in our own words and cite the source in a `knowledge/` or `reference/` file.
 - `node scripts/validate.mjs` passes.
 - Acceptance tests (run each in Claude Code):
   1. With `org-context.example.yaml` copied in as `org-context.yaml`.

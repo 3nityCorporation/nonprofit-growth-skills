@@ -1,4 +1,4 @@
-# Year-End Giving: Reference for the `year-end-campaign` Skill
+# Year-End Giving: Reference for the `year-end-readiness-check` Skill
 
 Distilled by 3nity from public nonprofit-sector guides listed under Sources. Last updated 2026-12-21. Part of an ongoing research and development project.
 

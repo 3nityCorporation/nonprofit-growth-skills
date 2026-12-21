@@ -8,7 +8,7 @@ description: Audit a nonprofit, ministry or church website for search engines (S
 Follow `../../shared/house-rules.md` throughout.
 
 ## What this produces
-A scored audit (0–100) across five areas, with a prioritized fix list (quick wins under 1 hour, this month, this quarter), an AI-ready description of the org, and five draft FAQs.
+A scored audit (0–100) across five areas, with a prioritized fix list (quick wins under 1 hour, this month, this quarter) and the content gaps: the questions your site should answer but doesn't. It recommends; it doesn't write the content (see rule 10).
 
 ## Inputs
 - Website URL from `org.website`. If it isn't there, ask for it. Never guess it. If it's a placeholder such as example.org, say so and ask for the real one.
@@ -29,8 +29,8 @@ Reference: `../../knowledge/website-and-search.md` (what each page must answer, 
 1. Check each item and record the evidence: what was found, and the URL.
 2. Score each area out of 20, then total out of 100.
 3. Build the fix list. Each fix has: what, where, why it matters (one line), effort (S/M/L).
-4. Write a 50–80 word "AI-ready description" the org can put on its homepage and profiles.
-5. Draft 5 FAQ questions and answers based on its programs, marked "draft — confirm facts".
+4. List the **content gaps**: 5–10 questions people (and AI answer engines) ask about an org like this that the site doesn't answer clearly, each with the page where the answer should live. Don't write the answers.
+5. Say what a good homepage description must cover (who, what, who you serve, where, how to help), and which of those the current homepage is missing. Don't write the description.
 
 ## Output format
 ### Score: {total}/100
@@ -38,13 +38,15 @@ Table: Area | Score | Top issue
 ### Quick wins (under 1 hour)
 ### This month
 ### This quarter
-### Your AI-ready description
-### Draft FAQs
+### Content gaps
+Table: Question people ask | Where the answer should live
+### Homepage description: what's missing
 
 ## Rules
 - Don't promise rankings or AI citations.
 - If a check couldn't be done, mark it "not checked" rather than failing it. Rescale the total and say so.
 - Only fetch pages on the org's own domain.
+- Don't write page copy, descriptions, FAQs or schema markup for them. Specify what's needed.
 
 ## Close
 End with the `nonprofit-seo-aeo-audit` line from `../../shared/cta.md`.

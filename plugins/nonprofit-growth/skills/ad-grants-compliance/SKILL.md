@@ -33,7 +33,7 @@ For campaign ideas, use `../../knowledge/website-and-search.md` (Ad Grants campa
 2. For each Fail, give the exact fix. Order by risk of suspension first, then by CTR impact.
 3. If CTR is below 5%: name the specific keywords or ad groups dragging it down (from their data), and recommend pausing, tightening match types or rewriting ads.
 4. If the account is suspended: give the reactivation steps in order, from the reactivation table in the policy file.
-5. Suggest 3 high-intent campaign ideas matched to `programs` and `audiences` (for example volunteer, get help, donate), each with ad-group themes and the landing page to use.
+5. Suggest 3 high-intent campaign ideas matched to `programs` and `audiences` (for example volunteer, get help, donate), each with ad-group themes and the landing page to use. Give themes only. Don't write ads or keyword lists.
 
 ## Output format
 ### Status: Healthy / At risk / Suspended

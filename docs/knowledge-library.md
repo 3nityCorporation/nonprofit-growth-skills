@@ -19,9 +19,9 @@ What is and isn't in this public repo:
 | File | Used by |
 |---|---|
 | `funding-streams.md` | funding-mix-check |
-| `case-for-support.md` | case-for-support |
+| `case-for-support.md` | case-for-support-review |
 | `website-and-search.md` | nonprofit-seo-aeo-audit, ad-grants-compliance |
-| `year-end-giving.md` | year-end-campaign |
+| `year-end-giving.md` | year-end-readiness-check |
 | `faith-and-ministry.md` | all skills, when the org is faith-based |
 
 ## Refresh cycle (research process)

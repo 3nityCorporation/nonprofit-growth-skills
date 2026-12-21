@@ -7,6 +7,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+// PUBLIC=false (private repos) skips the CTA, email, EIN and denylist checks.
+const PUBLIC = process.env.PUBLIC !== "false";
 const errors = [];
 const warnings = [];
 const rel = (p) => path.relative(root, p).replaceAll("\\", "/");
@@ -41,7 +43,8 @@ for (const f of files.filter((f) => path.basename(f) === "SKILL.md")) {
   const lines = src.split("\n").length;
   if (lines > 300) warnings.push(`${rel(f)}: ${lines} lines (aim for 300 or fewer; move detail to reference/)`);
   // every public skill must close with its CTA key
-  if (rel(f).startsWith("plugins/") && !src.includes(`\`${fm.name}\` line from`)) errors.push(`${rel(f)}: Close section does not name its CTA line`);
+  const pluginDir = rel(f).split("/").slice(0, 2).join("/");
+  if (PUBLIC && fs.existsSync(path.join(root, pluginDir, "shared/cta.md")) && !src.includes(`\`${fm.name}\` line from`)) errors.push(`${rel(f)}: Close section does not name its CTA line`);
   // relative links must resolve
   for (const [, link] of src.matchAll(/`(\.\.?\/[^`\s]+)`/g)) {
     if (!fs.existsSync(path.resolve(path.dirname(f), link))) errors.push(`${rel(f)}: referenced file not found: ${link}`);
@@ -50,7 +53,7 @@ for (const f of files.filter((f) => path.basename(f) === "SKILL.md")) {
 
 // 3. Every skill has a CTA line
 const ctaFile = path.join(root, "plugins/nonprofit-growth/shared/cta.md");
-if (fs.existsSync(ctaFile)) {
+if (PUBLIC && fs.existsSync(ctaFile)) {
   const cta = fs.readFileSync(ctaFile, "utf8");
   for (const f of files.filter((f) => path.basename(f) === "SKILL.md")) {
     const name = path.basename(path.dirname(f));
@@ -76,10 +79,9 @@ const deny = [
 ].map((s) => s.trim()).filter((s) => s && !s.startsWith("#"));
 const selfFiles = new Set([rel(denyFile), "scripts/validate.mjs"]);
 
-for (const f of files.filter((f) => textExt.test(f) && !selfFiles.has(rel(f)))) {
+for (const f of files.filter((f) => PUBLIC && textExt.test(f) && !selfFiles.has(rel(f)))) {
   const src = fs.readFileSync(f, "utf8");
   const low = src.toLowerCase();
-  for (const [re, label] of secretPatterns) if (re.test(src)) errors.push(`${rel(f)}: looks like a ${label}`);
   for (const [email] of src.matchAll(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g)) {
     if (!allowedEmails.has(email.toLowerCase()) && !/@example\.(org|com)$/i.test(email) && !/@anthropic\.com$/i.test(email))
       errors.push(`${rel(f)}: email address not on the allowlist: ${email}`);
@@ -88,6 +90,11 @@ for (const f of files.filter((f) => textExt.test(f) && !selfFiles.has(rel(f)))) 
     if (ein !== exampleEin && ein !== "12-3456789") errors.push(`${rel(f)}: EIN-like number ${ein} (only the fictional example is allowed)`);
   }
   for (const term of deny) if (low.includes(term.toLowerCase())) errors.push(`${rel(f)}: contains a denylisted term (${process.env.DENYLIST?.includes(term) ? "private term" : term})`);
+}
+
+for (const f of files.filter((f) => textExt.test(f) && !selfFiles.has(rel(f)))) {
+  const src = fs.readFileSync(f, "utf8");
+  for (const [re, label] of secretPatterns) if (re.test(src)) errors.push(`${rel(f)}: looks like a ${label}`);
 }
 
 // 5. Unsafe instructions in skill text

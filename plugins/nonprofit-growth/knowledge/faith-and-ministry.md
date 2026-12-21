@@ -2,7 +2,7 @@
 
 Distilled by 3nity from public church and nonprofit guides listed under Sources. Last updated 2026-12-21. Part of an ongoing research and development project.
 
-**Who reads this file:** `funding-mix-check`, `case-for-support`, `ad-grants-compliance`, `nonprofit-seo-aeo-audit`, and `year-end-campaign`, whenever the organization is a church or a faith-based ministry or nonprofit.
+**Who reads this file:** `funding-mix-check`, `case-for-support-review`, `ad-grants-compliance`, `nonprofit-seo-aeo-audit`, and `year-end-readiness-check`, whenever the organization is a church or a faith-based ministry or nonprofit.
 
 **Ground rules for every skill:**
 - Use ministry language by default. If the org gives its own terms, use those instead.
@@ -55,7 +55,7 @@ These are principles only. Do not argue theology in output.
 - **Designated vs. general funds.** General (undesignated) giving pays for the budget. Designated gifts must go to the stated purpose. Guides recommend a written policy and an established fund *before* the church accepts designated gifts [2]. See section 6.
 - **Other income.** Churches may also receive memorial and legacy gifts, grants, in-kind gifts, facility rental income, and investment income [1]. Rental and business income can raise tax questions, so flag them (section 6).
 
-**What this means for skills:** In `funding-mix-check`, a church's healthy base is usually broad regular giving from the congregation. Fewer large gifts or grants is normal and not a weakness. In `year-end-campaign`, coordinate with the stewardship or pledge season instead of competing with it. Separate the general-fund ask from any designated or capital ask.
+**What this means for skills:** In `funding-mix-check`, a church's healthy base is usually broad regular giving from the congregation. Fewer large gifts or grants is normal and not a weakness. In `year-end-readiness-check`, coordinate with the stewardship or pledge season instead of competing with it. Separate the general-fund ask from any designated or capital ask.
 
 ---
 
