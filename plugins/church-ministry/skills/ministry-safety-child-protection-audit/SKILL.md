@@ -19,7 +19,7 @@ Ask in one numbered message (skip anything already answered):
 3. Screening today: application, interview, references, background check (which vendor, how often rechecked), and any waiting period before new people serve?
 4. Supervision: is there a two-adult rule, ratios, a check-in/check-out system, restroom rules, and rules for driving minors?
 5. Training: who is trained, on what, how often, and is it recorded?
-6. Reporting: does everyone know how to report suspected abuse, and is there a written response process? Has anything been reported in the last few years?
+6. Reporting: does everyone know how to report suspected abuse, and is there a written response process? Have past concerns been handled through that process? (yes or no only; no names or details)
 7. Insurance: do you carry sexual misconduct and abuse coverage, and does it require anything (screening, training, policies)?
 
 Reference: `../../knowledge/church-operations.md` section 5 (children, vulnerable adults, security) and section 6 (insurance lines). Legal rules only from `../../reference/employment.md` item 5 (FCRA background-check steps) and item 10 (child protection: state reporting, federal duty, CDC components), verified 2026-12-21. Photo and data points from `../../shared/faith-and-ministry.md` section 4.

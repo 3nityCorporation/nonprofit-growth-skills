@@ -1,3 +1,5 @@
+<img src="assets/3nity-icon.png" alt="3nity" width="72" align="right">
+
 # Nonprofit Growth Skills for Claude
 
 Free, experimental Claude skills that help nonprofits, churches, ministries and museums see where they stand and what to do next. They assess organizational health, board and planning, finances and compliance, people and volunteers, programs and partnerships, grants, fundraising strategy, digital marketing and technology, church health and operations, and museum operations.
@@ -47,6 +49,8 @@ The one drafting tool is `grant-proposal-drafter`: it drafts grant narrative sec
 | `museum-operations` | 7 | Museum operations, collections policy, NAGPRA, emergency preparedness, visitor access, membership, exhibitions |
 
 Legal, tax and regulatory figures come from dated reference files compiled from official government sources (IRS, eCFR, Department of Labor, Department of Justice, FTC, FCC, National Park Service, state regulators). They are not legal advice: review everything with qualified legal and accounting professionals. See [DISCLAIMER.md](DISCLAIMER.md).
+
+Every skill ends with a link to a related 3nity service or to our free 100 Strong program. Links carry tracking tags so we can see which skill a visit came from. Anything you paste into a skill goes to your AI provider, so leave out personal details about donors, members, children and staff.
 
 Every skill:
 - reads your `org-context.yaml` if you have one, and otherwise asks only the questions it needs;
