@@ -1,0 +1,32 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate marketplace and plugin manifests
+        run: |
+          npx -y @anthropic-ai/claude-code@latest plugin validate .
+          npx -y @anthropic-ai/claude-code@latest plugin validate ./plugins/nonprofit-growth
+
+      - name: Lint skills, scan for secrets, private terms and unsafe instructions
+        env:
+          # Newline-separated private terms (client names, internal hostnames).
+          # Set in Settings → Secrets and variables → Actions. Never commit them.
+          DENYLIST: ${{ secrets.DENYLIST }}
+          ALLOWED_EMAILS: ${{ vars.ALLOWED_EMAILS }}
+        run: node scripts/validate.mjs

@@ -1,0 +1,20 @@
+Skill text, knowledge files, schema and documentation in this repository
+Copyright (c) 2026 3nity Corporation
+
+Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt this material for any purpose, including commercially,
+as long as you give appropriate credit ("3nity — nonprofit-growth-skills"),
+link to the license, and indicate if changes were made.
+
+Scope:
+- CC BY 4.0 covers: SKILL.md files, files in knowledge/ and reference/ folders,
+  shared/*.md and shared/*.yaml, and docs/.
+- The MIT License (LICENSE) covers: JSON manifests, scripts/ and .github/.
+
+Third-party sources: the knowledge files summarize, in 3nity's own words, public
+guides from other organizations, each listed under "Sources". Those source
+documents belong to their publishers and are not included or relicensed here.
+Google Ad Grants policy is paraphrased from Google's public help pages; Google's
+pages remain the authority.

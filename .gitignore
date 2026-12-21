@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+Thumbs.db
+# Real org context files never belong in this repo.
+org-context.yaml
+ocr/
+.env
+.env.*

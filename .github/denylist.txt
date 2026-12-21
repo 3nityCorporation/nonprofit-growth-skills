@@ -1,0 +1,8 @@
+# Public denylist: generic terms that must never appear in this repo.
+# Client names, staff names and internal hostnames go in the DENYLIST
+# GitHub Actions secret instead, so this public file doesn't reveal them.
+localhost:
+127.0.0.1
+.internal
+.local/
+BEGIN RSA

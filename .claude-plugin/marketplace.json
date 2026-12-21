@@ -1,0 +1,20 @@
+{
+  "name": "nonprofit-growth-skills",
+  "owner": {
+    "name": "3nity Corporation",
+    "url": "https://www.3nity.com"
+  },
+  "metadata": {
+    "description": "Free Claude skills for nonprofits and ministries, from 3nity. An ongoing research and development project.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "nonprofit-growth",
+      "source": "./plugins/nonprofit-growth",
+      "description": "Growth skills for nonprofits and ministries: funding mix, case for support, Google Ad Grants compliance, SEO/AEO audit, year-end campaigns.",
+      "category": "productivity",
+      "keywords": ["nonprofit", "church", "ministry", "fundraising", "seo", "aeo", "google-ad-grants"]
+    }
+  ]
+}
