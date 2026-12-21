@@ -54,17 +54,20 @@ Third-party toolkits commonly spell out what the nonprofit will and won't do for
 - Fix: positive net but weak follow-on giving, or cost per dollar above $0.50.
 - Rethink or stop: negative net after staff time two years in a row, unless its stated job is cultivation and it shows it is moving people.
 
+**Net is the number that matters.** NRPA's fundraising guide stresses that for a fundraising event the net, after all expenses, is the key figure. That takes discipline on a detailed expense budget and a commitment from volunteer leaders to hit the sponsorship and top-ticket income they projected [11].
+
 **Low ROI has knock-on costs.** When an event returns too little, volunteers and donors may stop coming back because they feel their time and money are wasted [2].
 
-**Events and relationships.** ADRP notes that events can offer donors all three things recognition depends on: access, information and recognition [8]. Events also give a shared, in-person experience that can build loyalty and bring in new donors [1]. Both are reasons to measure follow-on giving, not only the night's total (3nity practice note).
+**Events and relationships.** ADRP notes that events can offer donors all three things recognition depends on: access, information and recognition [8]. Events also give a shared, in-person experience that can build loyalty and bring in new donors [1]. Both are reasons to measure follow-on giving, not only the night's total (3nity practice note). ADRP counts donor recognition events among the core recognition tools and notes they can stand alone as ways to engage and cultivate donors across a wide range of giving levels [12]. Judge such events on relationship goals, not net revenue (3nity practice note).
 
 ## 3. Sponsorships
 
+- **Know what you are selling.** NRPA describes sponsorship as marketing rather than charity: a company uses your assets (events, signage, programs, newsletters, media) to reach its customers and polish its image. Sponsorship money is often unrestricted, but you must deliver and report on every promised benefit [11].
 - **Start early.** Begin sponsor outreach at least six months ahead; many companies need months to budget [1].
 - **Start with who already gave.** Approach past sponsors and your biggest supporters first, thank them and remind them of past impact [1].
 - **Levels and benefits.** A package with clear levels and benefits helps sponsors decide [1][2]. Ask sponsors what they want to know about your audience and build it into registration or follow-up surveys [1].
 - **Deliver what you promised.** Fulfill and exceed promises; send sponsors an impact summary after the event and ask about their experience [1].
-- **Be careful of the company you keep.** Sponsors can create reputational problems [2]. A short written sponsor-acceptance policy helps (3nity practice note).
+- **Be careful of the company you keep.** Sponsors can create reputational problems [2]. A short written sponsor-acceptance policy helps (3nity practice note). Public agencies in particular need approved policies on donor and sponsor recognition and on naming rights before they sell them [11].
 - **Acknowledgment versus advertising (concept only).** US tax law treats a sponsor who only receives a thank-you or name and logo mention differently from one who receives advertising (for example, comparative or qualitative claims, prices, or calls to buy). The difference can affect whether income is taxable. Rules: see `reference/irs-rules.md`. Program ads sold separately are a different item again [2] (3nity practice note on separating them in the books).
 
 ## 4. Auctions and raffles (concepts only)
@@ -111,3 +114,5 @@ Third-party toolkits commonly spell out what the nonprofit will and won't do for
 8. *Best Practices in Donor Recognition.* Association of Donor Relations Professionals (ADRP). https://www.adrp.net/assets/documents/bestpractices/adrp_best_practices-donor_recognition.pdf
 9. *Non-Profit Event Planning Checklist.* Hosted by ngcf.org, 2019. https://www.ngcf.org/wp-content/uploads/2019/06/Event-Planning-Checklist.pdf
 10. *Safety & Insurance Handbook for Churches.* Church Insurance Agency Corporation, 2022. https://www.cpg.org/link/9ae53d6b24c14ac3bc1a7f3b7d3b9ee0.aspx
+11. *Park and Recreation Professionals' Guide to Fundraising.* National Recreation and Park Association (NRPA). https://www.nrpa.org/contentassets/a867f5d151c2404ba5f4510bd83abdd6/nrpa-fundraising-guide.pdf
+12. *Donor Relations and Stewardship Defined.* Association of Donor Relations Professionals (ADRP). https://www.adrp.net/assets/documents/adrpdefinitionsexpanded.pdf

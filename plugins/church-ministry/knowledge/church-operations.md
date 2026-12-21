@@ -11,7 +11,7 @@ How to read it:
 - Sources dated before 2015 are flagged "(dated)".
 - This file states no tax or legal figures (dollar thresholds, filing deadlines, legal tests). For those, see `reference/irs-rules.md` and `reference/revenue-church-museum.md`. Child-abuse reporting, background-check and employment rules vary by state; always tell the org to confirm state law.
 - Terminology, giving norms, designated-gift basics and legal flags are in `../shared/faith-and-ministry.md`. Growth, guests, groups and revitalization are in `church-health-and-growth.md`. This file does not repeat them.
-- Our corpus draws on Catholic, Episcopal, Reformed, Presbyterian, Baptist, Adventist, Alliance, Community of Christ, Grace Communion and United Church of Christ sources. Even so, ask which tradition and polity apply before advising.
+- Our corpus draws on Catholic, Episcopal, Reformed, Presbyterian, Baptist, Adventist, Alliance, Community of Christ, Grace Communion, Christian Reformed, Assemblies of God and United Church of Christ sources. Even so, ask which tradition and polity apply before advising.
 
 ---
 
@@ -23,6 +23,8 @@ How to read it:
 - **People practices.** An insurer's risk handbook lists job descriptions, structured interviews, background checks matched to the role, onboarding, documentation, training and orderly exits as the HR basics [4]. Personnel policies should be reviewed by an employment lawyer in the church's state (3nity practice note).
 - **Clergy terms.** Clergy compensation and tax status have special rules. Name the topic and point to `reference/irs-rules.md`; do not advise on amounts or structure.
 - **Pastor workload.** One evangelical fellowship advises agreeing with the church on expected weekly hours for the pastor to lower the risk of burnout [5]. Ask whether the pastor has a written agreement covering hours, a weekly day off, vacation, continuing education and, where the tradition offers it, sabbatical (3nity practice note).
+- **The denominational calendar.** Connected churches have a yearly cycle of reports to the wider church: statistical questionnaires, pledges or apportionments for shared ministry, pension remittances and offering calendars. The Christian Reformed Church's administration guide sets these out month by month for church administrators [24]. Ask for the denomination's calendar and check that someone owns each deadline (3nity practice note).
+- **Compensation data.** Some denominations publish pay data for clergy by region. The CRC now builds its survey from pension-plan records because fewer churches were returning questionnaires [24]. Point churches to their own denomination's data. Tax treatment of housing and pay stays in `reference/irs-rules.md`.
 - **Bivocational and part-time leaders.** The 2020 Faith Communities Today survey found about a third of the smallest congregations had part-time leaders [6]. Operations advice must fit leaders with limited hours (3nity practice note).
 
 ---
@@ -32,6 +34,9 @@ How to read it:
 - **The core idea.** Volunteers are partners in ministry, not unpaid staff. Good handbooks commit the church to placing, supervising and recognizing volunteers, and to hearing their views [7].
 - **What a healthy volunteer system has** (3nity structure): a short role description for each team; a clear leader for each team; screening matched to risk (section 5); training before serving; a schedule people can see; a way to step back without guilt; regular thanks.
 - **Teams commonly assessed:** greeters and ushers, children and youth, worship and media, hospitality, facilities, counting, care visitors, outreach. Ushers and greeters are often also the first responders named in a church's emergency plan [8].
+- **Training that works.** An Adventist General Conference course for children's ministry leaders recommends levels of training for new and experienced teachers, starting face to face. Topics include the curriculum, managing a class, listening skills, working with parents, and legal, liability and safety issues [25]. Training tends to fail when it is information only, not relational, or not relevant to the volunteer's actual role [25].
+- **Leaders who multiply.** The same course has each leader bring an apprentice into an assistant role and hand over more responsibility over time [25].
+- **Terms and one role at a time.** A Catholic diocese's guidelines for ushers and greeters suggest commissioning hospitality ministers for a set term so they can review whether to continue. They also suggest each person serve in only one liturgical ministry at a time [26]. Greeters should cover every entrance and not cluster together talking among themselves [26].
 - **Burnout signals:** the same people on several teams; serving every week with no break; unfilled slots announced from the pulpit (3nity practice note).
 - **Measures:** share of regular attenders serving in any role; number of teams with a named leader and a backup; vacancies per month (3nity practice note).
 
@@ -79,6 +84,9 @@ General nonprofit control principles are covered in the `nonprofit-finance-compl
 - Someone independent of counting and recording should prepare giving statements, and any gap a giver reports should be investigated [13].
 - Checks are best signed by two people who do not keep the books or reconcile the bank [12].
 - Financial records belong to the church and stay on church premises or church systems, not at a volunteer's home [13].
+- **Named roles in a small church.** Grace Communion International's 2025 manual sets out a small set of finance roles even for small congregations: a treasurer, a financial secretary, a rotating counting team, and an account reconciler [27]. Each month the reconciler checks the bank statement, the reconciliation and the check register against each other and reports any mismatch to the pastor [27].
+- **Review cycle.** The same manual calls for an internal review of the accounts every year and an outside review every third year [27]. Compare this with the five-year outside examination in [12] and any denominational or lender rule. Use the strictest that applies (3nity practice note).
+- **When a congregation closes.** Under GCI's manual, a disbanding congregation's funds and records go to the denomination, not back to donors [27]. Check the governing documents and the dissolution clause (section 7).
 
 ### Designated gifts and special funds
 - Basic rules on designated and restricted gifts are in `../shared/faith-and-ministry.md` section 6. Operationally: keep a written list of each designated fund, its purpose, who may approve spending, and what happens to leftover money (3nity practice note).
@@ -93,7 +101,10 @@ General nonprofit control principles are covered in the `nonprofit-finance-compl
 - One Catholic diocese recommends budget-versus-actual reports at least quarterly and notes church law requires an annual financial report to the parish [13].
 - A Baptist guide recommends an outside examination by an independent accountant at least every five years and explains the step-up from compilation to review to audit [12]. Some denominations and lenders set their own requirements (3nity practice note).
 - Report to the congregation in plain language: what came in, what went out, how it served the mission, and reserve levels (3nity practice note).
-- A reserve target of three months of operating expenses is a (3nity default heuristic) starting point.
+- A reserve target of three months of operating expenses is a (3nity default heuristic) starting point. GCI's manual uses the same minimum and suggests building it by setting aside about a tenth of donation income each month. Uses it lists include moving to a new meeting place, a pastoral transition, equipment replacement and losing a major donor [27]. An Assemblies of God lender's guide likewise suggests directing a slice of the budget to reserves before taking on debt [28].
+- **Budget from purpose.** GCI recommends a modified zero-based budget. Fixed costs such as salary and rent carry over, but every ministry line is re-justified each year against the strategic plan [27].
+- **Budget mix benchmarks.** AG Financial, a church lender, offers rough guides as shares of undesignated income: personnel costs under about 45% (about a third is healthier), occupancy costs such as mortgage, rent, utilities and upkeep around 25-30% or less, and office costs no more than about 10% [28]. These are one lender's rules of thumb, not standards. Tradition, staffing model and building age change them (3nity practice note).
+- **Lender readiness.** The same guide advises producing regular financial statements well before seeking a loan, because lenders look at giving trends and liquidity. It also notes that lenders often require statements prepared under generally accepted accounting principles for large loans [28].
 
 ---
 
@@ -118,12 +129,19 @@ These practices appear across insurer and denominational guidance [4][14]. They 
 - Public templates guide houses of worship through an emergency operations plan: roles, communication, evacuation, sheltering, medical response, and drills [8][15].
 - Many churches form a safety or security team, often built from ushers and greeters with added training. Its scope, any use of weapons, and coordination with local police are decisions for church leaders, their insurer and legal counsel (3nity practice note; we do not advise on armed security).
 - Run drills on a set schedule and write up what was learned [8].
+- **Training for front-line volunteers.** A generic church safety plan template asks ushers and service coordinators to train in situational awareness, de-escalation, and first aid with CPR and AED use. It also gives them duties before, during and after each service [29].
+- **Medical readiness.** The same template puts AEDs and first-aid cabinets in marked, known places and has the plan written with local first responders [29]. A hospital guide for congregations is cited as a resource [29].
+- **Keep the plan alive.** It carries a revision log, the name of an approving official, and updates drawn from the safety team's experience [29]. Ask when the plan was last revised and who approved it (3nity practice note).
 
 ---
 
 ## 6. Facilities and insurance
 
 - **Maintenance.** A property guide from an Episcopal diocese recommends an annual maintenance walk-through with a checklist and a property committee with a budget [16].
+- **Property committee practice.** A 2021 Presbyterian men's building-care manual suggests a property committee with people experienced in construction or building services. It meets regularly, reports to the session, and gives the congregation a property report at the annual meeting [30]. It also recommends one point person to work with contractors and competitive bids except in emergencies [30].
+- **Seasonal checklists.** The manual organizes upkeep by season (spring, summer, fall, winter) and by system: site, roof, exterior, interior, mechanical, electrical and plumbing. It keeps service records and a repair list [30].
+- **Building records.** Keep a central file of plans, specifications, contracts, work orders and estimates, ideally going back to original construction [30].
+- **Plan for big-ticket items.** Set aside an annual maintenance amount scaled to the size of the buildings and adjusted after each inspection. Plan major replacements such as roofs, boilers, HVAC, paving and sound systems over 5-, 10- and 20-year horizons, which may need a capital campaign [30].
 - **Accessibility.** Check parking, entrances, restrooms, sound support and seating for people with disabilities (3nity practice note).
 - **Insurance lines a church commonly reviews** [17]: property; general liability; sexual misconduct and abuse coverage; directors and officers; employment practices; auto, including hired and non-owned vehicles; workers' compensation; umbrella or excess; crime; cyber; liquor liability for events.
 - **Valuation.** One church insurer advises reappraising buildings every five to seven years or after major changes, and keeping a current inventory of contents. Churches without one have spent months rebuilding it after a loss [17].
@@ -144,6 +162,19 @@ Polity shapes who approves budgets, calls or appoints clergy, and decides on pro
 | Episcopal (hierarchical) | Catholic, Episcopal, Orthodox, Methodist, AME | A bishop or hierarchy appoints clergy; local councils advise or manage within limits | In a Catholic parish the pastor leads and the finance council advises [13]. Methodist-heritage churches work within conferences; AME churches answer to presiding elders [11]. Orthodox parishes sit within a metropolis or diocese [20] |
 
 - Read the church's constitution, bylaws or canons before recommending any structural change (3nity practice note).
+- **What to look for in bylaws.** The Assemblies of God's 2022 recommended bylaws for affiliated churches give a useful checklist of topics [31]:
+  - affiliation with the wider body;
+  - membership categories and how members become inactive or are removed;
+  - an annual review of the membership roll before the business meeting;
+  - board and officer duties;
+  - which property and contract decisions need a congregational vote;
+  - a dissolution clause sending assets to the denomination;
+  - records access;
+  - indemnification of directors;
+  - emergency powers that let the board act when meetings cannot be held, as during a pandemic;
+  - how amendments are made.
+
+  The template tells churches to have local counsel review it and to change certain articles only with the district [31]. Purpose and dissolution clauses can affect tax-exempt status, so have counsel review them. Our reference files do not cover the required wording (3nity practice note).
 - For mergers, closures and property sales, the judicatory often has the final say (3nity practice note).
 - Board practices such as conflict-of-interest policies and minutes apply to churches too; see the `nonprofit-governance` plugin.
 
@@ -168,6 +199,8 @@ Polity shapes who approves budgets, calls or appoints clergy, and decides on pro
 - **Ownership.** Records created in the church's ministry belong to the church, including member lists [23] (dated).
 - **Retention.** Keep a written retention schedule covering membership, sacramental or baptismal registers, minutes, financial and payroll records, incident reports and child-protection files [2][23]. Retention periods for tax and employment records are in `reference/irs-rules.md`; others vary by state and denomination.
 - **Giving records are confidential.** One denominational manual limits access to individual giving records to those who need it, often just the treasurer and lead pastor [2].
+- **Member access to records.** Some states give members a right to inspect church records. The AG template pairs an open-records clause with limits that protect private files: personnel, disciplinary, individual giving and compensation records [31]. Confirm state law (3nity practice note).
+- **Membership rolls.** Review the roll on a set schedule so the active list is accurate [31]. Pair this with pastoral follow-up of people who have stopped attending; see `church-health-and-growth.md` section 4.
 - **Member data.** Collect only what ministry needs, publish directories only with permission, and limit access in church management software by role (3nity practice note).
 - **Children's data and photos.** Get parental consent for photos and keep check-in data restricted (3nity practice note; see `../shared/faith-and-ministry.md` section 4).
 - **Security basics.** Unique logins, two-factor authentication on giving and email systems, removal of access when volunteers step down, and a cyber insurance check [17] (3nity practice note for the first three).
@@ -188,6 +221,7 @@ Skills should flag these and send the user to the verified reference files. Do n
 - Political campaign activity limits: `reference/irs-rules.md`.
 - Church schools and related filings: `reference/irs-rules.md`.
 - State sales tax, charitable solicitation and property tax rules: state-specific; confirm locally.
+- For background reading, ECFA publishes an annual church and nonprofit tax and financial guide. We name it only; take any figure from the reference files [32].
 
 ---
 
@@ -216,3 +250,12 @@ Skills should flag these and send the user to the verified reference files. Do n
 21. *Pastoral Plan for Church Communication.* United States Catholic Conference, 1997 (dated).
 22. *Handbook for Church Communicators.* Communication Department, Central Jamaica Conference of Seventh-day Adventists. Undated.
 23. *Church Administrator's Handbook.* Community of Christ (Herald Publishing House), 2005 (dated).
+24. *Church Administration & Finance Guide* (United States). Christian Reformed Church in North America, September 2024. https://crcna.org/FinanceAdmin
+25. Linda Mei Lin Koh, *Building and Equipping Your Children's Ministries Team* (Children's Ministries Leadership Certification, Level II, Course 6). General Conference of Seventh-day Adventists, Children's Ministries. Undated.
+26. *Guidelines for Ministers of Hospitality.* Diocese of St. Petersburg (Catholic). 2002, reviewed 2021.
+27. *Financial Management Manual for Grace Communion International Congregations in the United States.* Grace Communion International, January 2025.
+28. *Church Finance Guide.* AG Financial (Assemblies of God). Undated.
+29. *Church Safety Plan* (generic template). Publisher not stated in our copy. Undated.
+30. *Manual for Church Building Care and Related Operations.* Pittsburgh Presbyterian Men, revised 2021.
+31. *Recommended Bylaws for Local General Council Affiliated Churches.* The General Council of the Assemblies of God, June 2022.
+32. *2024 Church and Nonprofit Tax & Financial Guide.* ECFA (Evangelical Council for Financial Accountability). 2024. Named only.

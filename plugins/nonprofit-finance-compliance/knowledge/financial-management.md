@@ -68,6 +68,7 @@ Auditors ask for a reconciliation of donor-restricted net assets and of in-kind 
 - Whatever method you choose, write it down, apply it the same way every period, and keep the support (3nity practice note). Auditors ask for the allocation method along with the functional statement [19].
 - Budgeting a program only at the cost a funder will pay, instead of its real cost, misleads both the funder and your own board about what the program takes to run [2].
 - Avoid treating a low overhead percentage as a goal in itself. Underfunded administration shows up later as weak systems and staff turnover [22].
+- A community foundation brief describes a "nonprofit starvation cycle": donors expect low overhead, organizations under-report what they really spend to look lean, and the infrastructure they skip (wages, marketing, systems, facilities) slowly erodes their results [24]. Its advice to boards is to reward progress on the mission rather than a low overhead ratio, and to staff, to know the full cost of operating, including items left out before [24].
 
 ## 5. Budgeting
 
@@ -90,10 +91,20 @@ Auditors ask for a reconciliation of donor-restricted net assets and of in-kind 
 - Involve program staff and board members. An inclusive process produces a more accurate and more widely owned budget [7].
 - Match budget lines to the chart of accounts so budget-to-actual reports compare like with like [4].
 - The board approves the annual budget; staff manage within it [1][9].
+- Read the year in context. In BDO's 2023 benchmarking survey of 250 nonprofit leaders, 44 percent reported revenue growth in their latest fiscal year, down from about 76 percent the year before, as emergency government funding ended and costs rose; the top priorities named for the next year were digital transformation (42 percent), cutting costs (38 percent) and new revenue sources (36 percent) (as reported by FPLG, 2023) [30].
 
 ### 5.3 Rolling forecasts
 
 Variance reports look backward. At least quarterly, leadership should also re-forecast the rest of the year using what it now knows about revenue, programs and opportunities [16]. Bylaws or a board policy should say who can amend an adopted budget and above what size a change needs board approval [8].
+
+### 5.4 Designing the chart of accounts
+
+The chart of accounts decides what every budget, report and dashboard can show, so a cluttered one makes every later report harder to read [25].
+- Think in rows and columns. Rows are line items by nature (salaries, rent, supplies); columns or "dimensions" carry programs, functions, cost centers and funds. Do not create a new row for every program or grant when a column can carry it [25].
+- Test each line item with three questions: is it needed to manage the organization, does it inform a strategic decision, and does an outside user (funder, regulator, watchdog) truly require it? If none applies, roll it up [25].
+- Roll minor accounts into a few meaningful groups for board reports, and keep the detail underneath for staff [25].
+- Try the "three line-item test": total your three largest income lines and three largest expense lines. The share they represent shows how concentrated the business model is and whether the chart is telling that story clearly [25].
+- Separate contributed support (grants, gifts, in-kind, bequests, releases from restriction) from earned revenue (fees, contracts, dues, investment income), since each stream needs its own staff, systems and strategy [25].
 
 ## 6. Cash flow forecasting and runway
 
@@ -237,6 +248,10 @@ Notes:
 - An auditor plans the work to find material misstatement, including from fraud, but an audit is not a fraud investigation [20].
 - Small organizations without a CPA engagement can use a volunteer audit committee to review records and controls each year. A state CPA society guide offers a program for that [17].
 - The board should be able to review the IRS Form 990 before it is filed [4]. For filing rules, see `reference/irs-rules.md`.
+- An audit committee is optional. The full board, another committee or a task force that meets only around the audit can do the job, as long as oversight of the auditor is independent of management [26].
+- Typical audit committee duties: write and periodically review its own charter; appoint, pay and oversee the auditor; question management and the auditor; receive the auditor's findings directly; recommend responses to the management letter to the full board; and evaluate the auditor and itself each year [26].
+- Keep it independent. Staff and anyone paid by the organization or the audit firm should not serve, and members should not take fees for other work. At least one member should be comfortable with the nonprofit audit process. State law may limit who can sit on board committees [26].
+- The whistleblower policy may name the audit committee as the place to bring concerns about financial mismanagement [26].
 
 ## 12. Audit readiness
 
@@ -266,7 +281,18 @@ Auditors send a list of schedules and documents the organization must prepare. E
 
 The audit committee should meet the auditor before fieldwork to discuss risk areas, including fraud risk, and again when results are ready [20].
 
-## 13. Church and ministry notes
+## 13. Investments and endowment oversight
+
+Organizations that hold investments, endowments or long-term board-designated funds need a written investment policy statement (IPS) [27][28].
+- **Who does what.** The board keeps oversight and approves the policy; an investment or finance committee recommends objectives, asset allocation ranges and benchmarks and monitors managers; management runs day-to-day administration and contracts with advisers. The NYCON sample stresses that committee members answer for a prudent process, not for disappointing results [27].
+- **What an IPS covers.** Purpose and link to mission; delegation of authority; investment philosophy and objectives; risk tolerance; spending policy and liquidity needs; allocation targets and ranges; rebalancing; benchmarks; and criteria for replacing an adviser or manager [28].
+- **Drafting tips.** State what you do not want rather than listing everything allowed, and avoid precise rules you do not intend to follow, or you may end up violating your own policy [28].
+- **Prudence factors.** State law based on UPMIFA lists factors to weigh when investing and when spending from endowment funds, such as economic conditions, inflation, the fund's purpose and duration, and the organization's other resources. The sample policy asks that this consideration be recorded in the minutes at the time of each decision [27][29]. Spending rules and legal limits: confirm with counsel.
+- **Donor intent controls.** Where a gift instrument limits how a fund is invested or spent, those terms override the general policy [27].
+- **Values-aligned investing.** Vanguard (2019) describes four approaches: ESG integration, active ownership (engagement and proxy voting), portfolio screening and impact investing. Its four steps are to define goals, evaluate options, decide, and reassess periodically, documenting the due diligence even when the committee chooses not to act, after checking with counsel that the policy fits its fiduciary duties [29].
+- Do not copy percentage ranges from a sample policy. Set them with a qualified adviser for your own risk and spending needs (3nity practice note).
+
+## 14. Church and ministry notes
 
 - **Church structure.** Churches often run finances through a finance committee and a treasurer, and budget approval may sit with the congregation rather than a board. Adjust packet audiences to match (3nity practice note).
 - **Designated vs. donor-restricted.** Churches use "designated" loosely. A fund the church or finance committee creates and controls is a church designation and is unrestricted in accounting terms. A gift where the donor sets the purpose is donor-restricted. One sample church policy has the finance committee approve and set up a designated fund before accepting gifts for it [21][2].
@@ -305,3 +331,10 @@ The audit committee should meet the auditor before fieldwork to discuss risk are
 21. Keith Hamilton (compiler), *Church Financial Policies.* Kentucky Baptist Convention. https://www.kybaptist.org/wp-content/uploads/2021/05/Church-Financial-Policies.pdf
 22. Lauren J. Kotloff with Nancy Burd, *Building Stronger Nonprofits Through Better Financial Management: Early Efforts in 26 Youth-Serving Organizations.* The Wallace Foundation, 2012 (pre-2015). https://wallacefoundation.org/sites/default/files/2023-08/Building-Stronger-Nonprofits-Through-Better-Financial-Management.pdf
 23. *Nonprofit Fiscal Policies & Procedures: A Template and Guide.* CompassPoint Nonprofit Services, 2012 (pre-2015). https://www.compasspoint.org/sites/default/files/documents/Guide%20to%20Fiscal%20Policies%20and%20%20Procedures.pdf
+24. *Overcoming the Overhead Myth* (issue brief). Hutchinson Community Foundation, 2017. http://hutchcf.org/wp-content/uploads/2017/06/Overhead-Myth-Brief.pdf
+25. *Making Meaning through Your Chart of Accounts: A Guide to Strategic Simplicity* (webinar slides). Nonprofit Financial Commons / Diverge Finance Cooperative, June 2024. https://nonprofitfinancials.org/wp-content/uploads/2024/06/Webinar-COA-slides.pdf
+26. "Board's Role & Audit Committees" (Nonprofit Audit Guide). National Council of Nonprofits. https://www.councilofnonprofits.org/print/pdf/node/383
+27. *Investment Policy Sample.* New York Council of Nonprofits, 2014 (posted 2024; dated, 2014). https://www.councilofnonprofits.org/files/media/documents/2024/Investment%20Policy%20Sample%20-%20NYCON.pdf
+28. *Build a Successful Investment Policy Statement for Your Nonprofit.* Northern Trust, 2018. https://www.northerntrust.com/documents/white-papers/wealth-management/build-a-successful-investment-policy-statement-for-your-nonprofit.pdf
+29. *ESG Investing: A Governance Guide for Nonprofit Fiduciaries*. Vanguard, June 2019. https://www.cu.edu/doc/vanguardesgwhitepaperpdf
+30. Linda J. Rosenthal, "Nonprofit Benchmarking Survey: BDO Posts 2023 Results." FPLG, 2023. https://www.fplglaw.com/wp-content/themes/fplg/assets/pdf/nonprofit-benchmarking-survey-bdo-posts-2023-results.pdf

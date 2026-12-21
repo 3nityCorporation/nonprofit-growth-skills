@@ -37,6 +37,7 @@ Readiness levels we use (3nity practice note):
 - **Where to start drawing.** Some logic model templates suggest writing the outcomes first and then working outward to activities and indicators [13]. Others add a final "impact" column after long-term outcomes [14].
 - **Assumptions and external factors** belong on the model, because they are what an evaluation is really testing [3].
 - **Complex programs** may need several linked sub-models, one per component or site, tied to an overall model [3].
+- **Results chains** are a close cousin used in conservation planning. Each strategy is drawn as an if-then sequence of intermediate results leading to a long-term result, which makes each causal link easier to see and test than in a column-style logic model [31].
 
 Faith-aware note (3nity practice note): ministries can state spiritual aims honestly in a theory of change. For evaluation, pair them with things the ministry can observe and record, such as participation, relationships, service hours or stated changes in practice, and avoid scoring a person's faith.
 
@@ -148,6 +149,7 @@ Anonymous vs. confidential:
 Minors and guardians:
 - Collecting data from children usually needs guardian permission as well as the child's own agreement. Age limits and rules vary by state, funder and setting (for example schools) (3nity practice note).
 - Data collection that puts participants at any kind of risk needs review by an Institutional Review Board (IRB). Some communities, such as tribal nations, have their own review processes [4]. Check with your funder or a university partner.
+- See section 12 for sector-specific cautions on student records, health and recovery records, survivors, immigrants and identity data.
 
 Burden and access:
 - Remove practical barriers to taking part, such as travel, fares and childcare [4].
@@ -175,6 +177,7 @@ Storytelling and beneficiary dignity:
 - **Look at surprises.** When results are unexpected, better or worse, look at how the program was actually delivered [6].
 - **Report honestly** (3nity practice note). Report methods, the response rate and limitations along with findings. Do not hide weak results; explain what you will change.
 - **Be patient with new models.** Early on, later steps in a theory of change may not have had time to show up [2].
+- **Measure for yourself first.** Numbers gathered only to fill in grant reports, and never used for internal decisions, waste staff time and can mislead. Funders and grantees also often mean different things by "impact" and "evaluation," so agree on definitions before agreeing on reports [34].
 
 ## 11. Small-organization proportionality
 
@@ -187,6 +190,66 @@ Storytelling and beneficiary dignity:
   - one staff reflection meeting each quarter.
 - Spend roughly in proportion to the decision at stake. A program up for major new funding deserves more rigor than a small pilot (3nity practice note).
 - Funders and partners increasingly expect outcomes rather than only outputs, and organizations that can show results tend to attract support [1].
+
+## 12. Sector notes
+
+These notes adapt sections 1 to 11 to three common program areas. Laws and rules are named only so you know what to ask about. This file does not explain what they require, and it gives no legal thresholds or deadlines. Before collecting data under any of them, confirm with counsel and with the school, clinic or agency partner that holds the records.
+
+### Across all three areas
+- **Know whose data it is.** When a school, clinic or housing system holds the records, its rules govern what you may see, keep and share. Settle access, use, storage and return of data in a written data-sharing agreement before launch, and ask early whether the evaluation needs research review [23].
+- **Hear from people you do not serve yet.** A needs assessment built only on current-client surveys misses the people a program is failing to reach [26].
+- **Choose guiding questions first.** Assessment teams that try to include every available data point end up with findings that are hard to communicate or act on [26].
+- **Match claims to intensity.** Light-touch activities such as awareness events are unlikely to move individual outcomes like symptoms or well-being. Pair them with more intensive services if those outcomes are the goal [27].
+- **Not every program needs an impact study.** Programs that have never been tested for impact still have value; start with process measures or participant satisfaction [23].
+- **Evaluate the partnership too.** When results depend on a partner, periodically assess how well the partnership itself is working, not only the program [23].
+
+### Human services (housing, food, behavioral health, family services)
+Common outcome areas:
+- **Housing.** National rapid re-housing standards center on three yardsticks: less time spent homeless, more exits to permanent housing and fewer returns to homelessness [29].
+- **Food and health.** Screening and referral counts (referrals made, benefit applications completed), participants' food security status, and only with strong data-sharing capacity, clinical measures such as blood pressure control [23].
+- **Child welfare and family services.** The federal Title IV-E Prevention Services Clearinghouse sorts eligible outcomes into four domains: child safety, child permanency, child well-being and adult well-being [20].
+- **Behavioral health.** Needs assessments draw on interviews and focus groups with people served and their families, alongside community data, so priorities reflect lived experience [26].
+
+Evidence and design:
+- Child welfare prevention funding under the Family First Prevention Services Act favors programs the Clearinghouse has rated. Its tiers are promising, supported and well-supported, based on the rigor of the studies and how long effects lasted [20][21]. When a funder asks for an "evidence-based" model, ask which clearinghouse and which rating it means (3nity practice note).
+- Improvement cycles. Plan-do-study-act cycles and RAND's Getting To Outcomes process are two named ways community programs monitor and adjust; see the source for details [27].
+
+Data and consent cautions:
+- **Health information.** HIPAA is the federal health privacy law. Much of it may not apply to a community organization directly, but health partners will raise it, and it bears on referral processes, data sharing and evaluation [23].
+- **Substance use treatment records** carry their own federal confidentiality rules (42 CFR Part 2). Recovery programs build these into specific, signed release-of-information forms that residents may decline [30].
+- **Survivors of violence.** The Violence Against Women Act (VAWA) restricts victim service providers from entering identifying client data into shared homeless databases (HMIS) and points them to a separate comparable database [28]. Treat survivors' identity and location as safety information.
+- **Immigrants.** Fear that information could reach enforcement agencies keeps some eligible people away from services. Collect only what service delivery needs. Where you can, avoid storing citizenship status, home address, workplace and family details. Limit access, encrypt, delete on a schedule, adopt a written "safe space" policy, and turn off IP-address capture in online forms [24].
+- **Sexual orientation and gender identity.** Offer several answer choices plus a write-in, ask both chosen and legal name, and record pronouns. Explain why each question is asked, make clear answers are optional and will not affect services, and let people answer privately, for example online before a visit [25].
+
+### Youth, children and education
+Common outcome areas:
+- **Positive youth development** treats outcomes as strengths gained, not just problems avoided. Common frameworks include the "Cs" model (competence, confidence, connection, character, caring, contribution) and Search Institute's 40 Developmental Assets, named here only. Pick one framework and draw indicators from it [18].
+- **Academic support.** Attendance, dosage (how often and how long each student actually received the service), progress on formative assessments, and non-academic measures such as engagement [17]. The tutoring research the toolkit summarizes links the strongest effects to sessions of about 30 to 60 minutes, three to five times a week, with in-school programs tending to outperform after-school ones (2021) [17].
+- **Mentoring.** Match length and relationship quality are the two practical benchmarks, and quality predicted outcomes beyond length alone (dated, 2005) [19]. Use a relationship-quality survey that has published validity evidence [19].
+- **Process measures** such as training hours, meeting frequency and match duration show whether the model ran as designed [19].
+
+Design and evaluation:
+- Break results down by race, gender, disability or special-education status and home language to check that services reach students fairly [17].
+- Schedule data reviews on purpose: collect assessments and stakeholder surveys in the same window, review them soon after, then report back to the students, families and teachers who answered [17].
+- Involve young people. Child Trends shaped its toolkit through a national survey and focus groups with system-involved youth, under the principle "Nothing about us, without us" [22]. Youth can help write questions and interpret results (3nity practice note).
+- Trauma screening should use valid, reliable tools suited to the child's age and culture, and lead to referrals [22]. It is clinical work: do it only with trained staff and a referral path in place (3nity practice note).
+
+Data and consent cautions:
+- **Student records.** FERPA governs education records, COPPA governs online collection from young children, and PPRA gives parents rights over student surveys on sensitive topics. Schools generally share records with outside programs only for educational purposes [17]. Have the school and counsel confirm what applies before signing a data-sharing agreement.
+- **Permission.** Get a guardian's written permission plus the young person's own agreement. Mentoring programs routinely use a parent or guardian permission form [19] (see section 9).
+- **Handling.** Keep student data inside your secure system. No personal devices, and no downloads to shared computers [17].
+- **Safety screening** of adults who work with youth (background and reference checks) is a safety duty, not an evaluation step. Requirements vary by state and setting [17]; see `reference/employment.md` for reporting duties.
+
+### Environment and community development
+Common outcome areas:
+- **Environmental education.** Knowledge, attitudes, skills, environmental behaviors, civic skills and sometimes measured gains in environmental quality. How far education changes real behavior is still an open research question, so be careful about claiming behavior change from knowledge gains alone (dated, 2013) [32].
+- **Conservation.** The status of conservation targets (the species, habitats or ecosystems you aim to protect) and the reduction of threats to them. The Open Standards for the Practice of Conservation lay out an adaptive management cycle with a formal monitoring plan; named here, not reproduced (dated, 2013) [31].
+- **Community wealth building.** Share of anchor-institution spending going to local and minority- or worker-owned firms, living-wage jobs created, land held in community land trusts, growth in employee-owned firms, and whether governance bodies such as an anchor network exist. Set a baseline before you start [33].
+
+Design and cautions:
+- Community-level change takes years and many actors. Track intermediate results and describe your contribution (see section 3) (3nity practice note).
+- Maps, site photos and observations of public spaces can reveal where individuals live or their routines. Aggregate or blur before publishing (3nity practice note).
+- Include people with disabilities in program design and feedback, and treat accessibility as an ongoing process rather than a compliance checklist [35].
 
 ---
 
@@ -208,3 +271,22 @@ Storytelling and beneficiary dignity:
 14. *Logic Model Template.* Massachusetts Nonprofit Network. URL not recorded.
 15. *Program Evaluation: A Primer for Nonprofit Organizations.* Nonprofit Development Institute. https://thecne.org/wp-content/uploads/2016/06/Program-Evaluation-A-Primer-for-Nonprofit-Organization.pdf
 16. *Data Use for Continuous Quality Improvement: What the Head Start Field Can Learn from Other Disciplines* (OPRE Report 2014-77). Urban Institute for the Office of Planning, Research and Evaluation, 2014. https://www.urban.org/sites/default/files/publication/39061/2000079-data-use-for-continuous-quality-improvement.pdf
+17. *Toolkit for Tutoring Programs.* National Student Support Accelerator, 2021. https://studentsupportaccelerator.org
+18. Jutta Dotterweich, *Positive Youth Development 101: A Curriculum for Youth Work Professionals.* ACT for Youth Center for Community Action, Cornell University, 2021 edition. URL not recorded.
+19. *How to Build a Successful Mentoring Program Using the Elements of Effective Practice.* MENTOR/National Mentoring Partnership, 2005. www.mentoring.org/eep
+20. *Title IV-E Prevention Services Clearinghouse Handbook of Standards and Procedures, Version 2.0* (OPRE Report 2024-127). Office of Planning, Research and Evaluation, Administration for Children and Families, 2024. URL not recorded.
+21. *Implementing the Family First Prevention Services Act: A Technical Guide for Agencies, Policymakers and Other Stakeholders.* Children's Defense Fund and collaborating organizations, 2020. URL not recorded.
+22. Jessica Dym Bartlett et al., *A Toolkit for Child Welfare Agencies to Help Young People Heal and Thrive During and After Natural Disasters.* Child Trends, 2021. URL not recorded.
+23. *Food Bank-Health Care Partnerships Toolkit.* Feeding America, 2022. URL not recorded.
+24. Heather Koball and Suma Setty, *Best Practices in Information Collection and Dissemination for Immigrant-Serving Organizations* (CARECEN Year 3 Report). National Center for Children in Poverty, Bank Street Graduate School of Education, 2020. URL not recorded.
+25. *LGBTQ+ Standards of Inclusion.* Rainbow Health, 2021. URL not recorded.
+26. *CCBHC Community Needs Assessment Toolkit.* CCBHC-E National Training and Technical Assistance Center (National Council for Mental Wellbeing, SAMHSA-funded), 2024. URL not recorded.
+27. Amy L. Shearer et al., *Supporting Community Mental Health in Libraries: A Toolkit for Implementing Evidence-Based Approaches.* RAND Corporation, 2025. https://www.rand.org/t/TLA3597-1
+28. *DV-PSH Toolkit* (domestic violence and permanent supportive housing). Downtown Women's Center and National Alliance for Safe Housing, 2021. https://www.downtownwomenscenter.org/psh/
+29. *Rapid Re-Housing Toolkit.* National Alliance to End Homelessness, 2022. URL not recorded.
+30. *Guidebook and Best Practices.* Colorado Agency for Recovery Residences, 2025. URL not recorded.
+31. *Open Standards for the Practice of Conservation, Version 3.0.* Conservation Measures Partnership, 2013. www.ConservationMeasures.org
+32. Nicole Ardoin, *Environmental Education: A Brief Guide for U.S. Grantmakers.* North American Association for Environmental Education, 2013. URL not recorded.
+33. Sarah McKinley and Neil McInroy, *Action Guide for Advancing Community Wealth Building in the United States.* The Democracy Collaborative, 2023 (CC BY-NC 4.0). URL not recorded.
+34. Brett Theodos et al., *A New Model for Growing Impact: Measure4Change and Nonprofit Performance Management.* Urban Institute, 2016. URL not recorded.
+35. *Open to All: A Disability Inclusion Guide for Land Trusts.* Land Trust Alliance, 2021. URL not recorded.

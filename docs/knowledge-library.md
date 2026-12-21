@@ -65,6 +65,10 @@ Most plugins also have a `reference/` folder. These are not distillations of gui
 
 Items that could not be confirmed are marked UNCONFIRMED or "verify". Re-verify reference files at least every 6 months and whenever the IRS, OMB or a state changes the rules. They are not legal or tax advice.
 
+## Coverage
+
+As of 2026-12-21, every document in 3nity's research library (about 1,400 public guides) has been reviewed against the knowledge files. Each was used, found already covered, or set aside as outdated, off-topic, low quality, or another publisher's proprietary method that we name but don't reproduce.
+
 ## Refresh cycle (research process)
 
 1. Add new source documents to the private library.

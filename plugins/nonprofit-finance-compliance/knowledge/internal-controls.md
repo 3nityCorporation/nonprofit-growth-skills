@@ -19,6 +19,8 @@ Internal controls exist to keep financial records reliable, protect money and pr
 
 Written policies are the backbone. A fiscal policies manual sets out who does what, gives the board a basis for oversight, and shows funders that the organization follows its own rules [2]. Even an all-volunteer group can write one [2].
 
+Controls are a board duty, not only a staff task. California's attorney general warns that directors can be held accountable when charitable assets are lost or misused because controls were weak or missing, or because the board did not make reasonable inquiry [9]. Daily work can be delegated, but the board approves the policies that make up the system: budgets, separation of duties, a procedures manual, clear spending authority, and periodic review of whether the controls still work [9]. Directors also have a right to inspect the books and records at any reasonable time [9].
+
 ## 2. Core control principles
 
 | Principle | Plain meaning | Example |
@@ -46,6 +48,8 @@ Board-level and outside compensating controls:
 - Read-only access to the accounting system for the treasurer (3nity practice note).
 - Mandatory time off with someone else covering the bookkeeper's duties (3nity practice note).
 - Outsourced payroll so pay changes leave a third-party record (3nity practice note).
+- If a full audit is out of reach, an outside accountant's review of the financial statements, reported to the directors, is a common middle step [9].
+- Cross-train a second person on banking, payroll and vendor records so the organization is not stuck if one person is absent [14].
 
 When transactions are each approved by the board, recorded in the minutes, backed by an invoice and paid with two officer signatures, a reviewer can test fewer of them [3].
 
@@ -53,6 +57,8 @@ When transactions are each approved by the board, recorded in the minutes, backe
 
 ### 4.1 Cash receipts (checks, cash, online gifts)
 - Someone outside the accounting function opens the mail and logs checks received [2].
+- No single person should receive, record, deposit and reconcile incoming money; splitting recording from depositing is the key break [9].
+- Two people count cash together at the same time [9].
 - The person who receives cash is not the person who records it [1].
 - Restrictively endorse checks on receipt (3nity practice note).
 - Deposit on a set schedule; one sample policy asks the organization to decide a timing or dollar trigger, such as weekly [2].
@@ -64,7 +70,10 @@ When transactions are each approved by the board, recorded in the minutes, backe
 - Pay only from an approved invoice or check request with support attached [2][5].
 - Check signers should not also approve expenses or keep the books [2].
 - Lock up blank checks and track their use [2].
-- Never sign blank checks (3nity practice note).
+- Never pre-sign checks [9].
+- Keep the number of authorized signers small, and require two signatures above a set amount [9]. Update signers at the bank right after board elections and leadership changes [11], and make sure more than one current person can sign [12].
+- Use software or a check step that blocks duplicate payment of the same invoice [9].
+- Question invoices with rounded amounts, unfamiliar or blurry logos, spelling errors, or only a post office box for an address, and watch for unusual invoice volume [9].
 - Vendor setup and changes to vendor bank details need a second person and a call-back to a known number (3nity practice note).
 - Set written purchase approval levels and a bidding rule for larger buys. Federal award purchases have extra procurement rules; see `reference/federal-grants.md`.
 
@@ -77,6 +86,7 @@ When transactions are each approved by the board, recorded in the minutes, backe
 
 ### 4.4 Credit and purchase cards
 - Decide who gets a card, for what, and with what limits [2][5].
+- The person who incurs card charges never approves their payment [9].
 - Cardholders turn in receipts every cycle [5].
 - Someone other than the cardholder reconciles the statement, and someone reviews the executive director's card [2] (3nity practice note for the executive director review).
 - Plan what happens when an unrecognized charge appears [2].
@@ -89,6 +99,7 @@ When transactions are each approved by the board, recorded in the minutes, backe
 
 ### 4.6 Donations and in-kind gifts
 - Follow a gift acceptance policy and check that it is being used [3].
+- Track and honor donor and grant restrictions on every gift [12]. Using designated money for something else is generally not an insured loss, so controls are the only protection [10].
 - Match donor-database totals to the ledger monthly (3nity practice note).
 - Make pledge cards and appeal materials clear about how restricted gifts will be tracked [3].
 - Log in-kind gifts with a description and a basis for value. Do not value donated items yourself for a donor's tax return (3nity practice note). For acknowledgment rules, see `reference/irs-rules.md`.
@@ -98,6 +109,7 @@ When transactions are each approved by the board, recorded in the minutes, backe
 - Code every grant charge to the grant and budget line when it is entered, not at year end (3nity practice note).
 - Review funder monitoring letters and report them to the board or audit committee. Staff often do not pass these on [3].
 - Reconcile grant spending to grant budgets and draws at month end [6].
+- If you share staff, space or costs with an affiliated organization (for example a 501(c)(4) or an LLC), use a written cost-allocation agreement with a consistent, measurable method [13], and keep each entity's money in its own accounts (3nity practice note).
 
 ### 4.8 IT and system access
 - Each person has their own login to accounting and banking systems [2].
@@ -106,10 +118,16 @@ When transactions are each approved by the board, recorded in the minutes, backe
 - Review manual journal entries and unusual system access regularly [3].
 - Back up financial data and test a restore at least yearly (3nity practice note).
 - Use bank tools such as positive pay and payment alerts where offered (3nity practice note).
+- Turn on the accounting system's audit trail or change log so edits to past entries can be traced [10].
 
 ### 4.9 Fixed assets and equipment
-- Keep an asset list with tag numbers and locations; the person who holds an asset should not keep its record (3nity practice note).
-- Count the list against what is on hand at least yearly (3nity practice note).
+- Keep an asset list with tag numbers and locations, covering vehicles and equipment such as computers; the person who holds an asset should not keep its record (3nity practice note for the separation).
+- Update the list yearly and check it against what is on hand to catch missing items [9].
+
+### 4.10 Records and audit trail
+- Books should identify revenue, expenses, assets and liabilities, each backed by receipts, invoices, contracts or bank records [9].
+- A good system lets anyone trace a figure from the financial reports back through the general ledger and journals to the source document [9].
+- Keep a filing system the accountant can use for returns and reports; record retention periods are covered by the governance plugin's `policies.md` (3nity practice note).
 
 ## 5. Governance controls
 
@@ -117,7 +135,11 @@ When transactions are each approved by the board, recorded in the minutes, backe
 - That committee should watch for management override of controls, which ordinary controls do not stop [4].
 - A whistleblower policy gives people a safe, confidential way to raise concerns about money or misconduct [4][7]. Federal law bars retaliation against employees who report financial wrongdoing, and that applies to nonprofits too [7].
 - A conflict of interest policy with yearly disclosure helps the committee spot related-party dealings [4][8].
-- Leaders set the tone. Visible support for controls from the board and executive director matters more than any single procedure [4].
+- Leaders set the tone. Visible support for controls from the board and executive director matters more than any single procedure [4]. Open talk among board, staff and volunteers about risks is part of that tone [10].
+- The board should get budget-to-actual reports, balance sheets and income statements in time to read them before meetings, and investigate large gaps between expected and actual income or spending [9].
+- The board should review the financial controls at least periodically and get expert advice when needed [12].
+- Ask the broker whether property coverage includes employee dishonesty (fidelity) protection, which can pay for embezzlement losses [10].
+- Penalties the organization could have avoided are a waste of charitable assets. California's attorney general may ask who was responsible and what has changed to prevent a repeat [9]. Penalty amounts are in `reference/irs-rules.md`.
 
 ## 6. Fraud red flags
 
@@ -138,11 +160,17 @@ Behavior signals (3nity practice note):
 
 A red flag is a reason to look, not proof. Preserve records, involve the board chair or audit committee, and get advice from counsel or a CPA before confronting anyone (3nity practice note).
 
+If misuse is suspected or found [9]:
+- Write up the concerns, share them with the board, and make sure the minutes record them.
+- Have the board or a trusted, independent designee review what happened, and tighten the controls that failed.
+- If the loss is confirmed, take steps to recover the money, and report the loss where state and federal annual filings ask about it (Form 990 Part VI asks whether the organization learned of a significant diversion of its assets).
+- Report evidence of a crime to local police or the prosecutor, and suspected misuse of charitable assets can go to the state charity regulator.
+
 ## 7. Scorecard method (3nity design)
 
 This scoring approach is our own design for the `internal-controls-scorecard` skill. It is not an external standard (3nity practice note).
 
-**Areas scored (10):** cash receipts; disbursements and purchasing; payroll; credit cards; petty cash; donations and in-kind; grants and contracts; IT and system access; reconciliation and close; governance and oversight.
+**Areas scored (10):** cash receipts; disbursements and purchasing; payroll; credit cards; petty cash; donations and in-kind; grants and contracts; IT and system access; reconciliation and close; governance and oversight. Fixed assets and records (sections 4.9 and 4.10) are checked as evidence under reconciliation and close (3nity practice note).
 
 **Score each area 0 to 3:**
 
@@ -206,3 +234,9 @@ Related church controls:
 6. *The Go-to Nonprofit Accounting Guide.* MIP / Community Brands, 2023. https://www.mip.com/wp-content/uploads/2023/11/The-Go-to-Nonprofit-Accounting-Guide-E-Book_2023_v2.pdf
 7. "Whistleblower Protections for Nonprofits." National Council of Nonprofits. https://www.councilofnonprofits.org/print/pdf/node/561
 8. "Good Governance Policies for Nonprofits." National Council of Nonprofits. https://www.councilofnonprofits.org/print/pdf/node/211
+9. *Attorney General's Guide for Charities.* California Department of Justice, Charitable Trusts Section, c. 2024. https://oag.ca.gov/sites/all/files/agweb/pdfs/charities/publications/guide_for_charities.pdf
+10. *A Nonprofit's Guide to Risk Management & Insurance.* D.C. Bar Pro Bono Center, 2012, revised 2017. https://www.lawhelp.org/dc/resource/a-non-profits-guide-to-risk-management-and-in/download/BC5C891A-81F7-40BA-924A-7C0DE04F0E10.pdf
+11. *Legal Requirements Checklist.* Standards for Excellence Institute (hosted by the Delaware Alliance for Nonprofit Advancement), 2020. https://delawarenonprofit.org/wp-content/uploads/2020/07/Legal-Requirements-1.pdf
+12. *Nonprofit Legal Checklist.* Communities Rise (Washington State), 2021. https://www.whidbeyfoundation.org/wp-content/uploads/2025/03/NP-Legal-Checklist-2021-CR.pdf
+13. *2025 Nonprofit Compliance Checklist* (Civil Society Rights & Resiliency Resource, with information from Klamp & Associates). Charity & Security Network, 2025. https://charityandsecurity.org/wp-content/uploads/2025/05/CSN_Klamp-Associates_Nonprofit-Compliance-Checklist_CSRRP.pdf
+14. "Right Back At It: Fostering Organizational Resilience." Nonprofit Risk Management Center. https://nonprofitrisk.org/pdf-download?id=33233

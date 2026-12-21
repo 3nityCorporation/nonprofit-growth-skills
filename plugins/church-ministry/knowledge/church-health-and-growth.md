@@ -36,6 +36,19 @@ The `church-health-assessment` skill uses eight dimensions of our own. Score eac
 - A low score in one area often explains low scores elsewhere. Stewardship problems are frequently a symptom of weak belonging, not a cause (3nity practice note).
 - Small does not mean unhealthy. The national survey found vital, growing congregations at every size band [1].
 
+### Measuring what counts
+- **Name the metrics already in use.** A Grace Communion International study guide has leaders list the measures their church already uses to judge success, both the stated ones and the unspoken ones (attendance, offerings, event turnout), and then ask which of them actually show growth in maturity [25].
+- **Activities are not outcomes.** A United Church of Christ planning guide warns against counting busyness as faithfulness. It asks each congregation to name the change it wants to see, then work backward to the resources, activities and outputs that should produce it, using a simple logic model [26].
+- **Set realistic horizons.** The same guide treats short-term outcomes as roughly one to two years, intermediate ones as three to five, and long-term ones as six to ten [26].
+- **Compare words with practice.** A guide built on one denomination's mission principles recommends three separate questions: what we say our mission is, whether our actual practice and culture match it, and whether that practice works in our current setting [27].
+- **Look at the neighborhood, not just the building.** The GCI guide sends teams on a prayer walk through the surrounding streets to notice the people and places around the church before choosing new measures [25]. Census and local profile data can do the same job; the Uniting Church guide below uses both [29].
+
+### Outside reviews from the wider church
+Several traditions already run a regular health visit. A skill should ask whether one exists and read its last report before starting fresh (3nity practice note).
+- **Reformed church visiting.** In the Christian Reformed Church, the regional body (classis) appoints visitors to meet each church council every year. The team includes a minister and at least one other officebearer. They gather information and listen, advise, occasionally admonish, and report in writing to the classis. Councils are told in advance, prepare the questions, and make minutes and financial statements available [28].
+- **Presbytery consultations.** A Uniting Church in Australia presbytery process draws on the congregation's yearly health report, a survey of everyone who worships there, census data on the suburb and the financial position. Next comes a vision and action planning day with leaders, then a written report and a review with the church council six months later [29]. The guide replaced older consultations that were used mainly when there was conflict. Its aim is to be positive and to look outward [29].
+- Bishops' visitations, district superintendents' charge conferences and similar judicatory reviews serve related purposes in other polities (3nity practice note).
+
 ---
 
 ## 2. Size dynamics and size transitions
@@ -75,9 +88,12 @@ Growth barriers are usually structural, not spiritual or moral (3nity practice n
 - **Inward focus.** Energy goes to members' preferences. Rainer describes inward-facing churches as tending toward decline [13].
 - **Context mismatch.** The neighborhood changed and the church did not. The national survey notes that a community's own decline can drive shrinking more than anything inside the church [1].
 - **Aging.** On average, a third of participants in the 2020 survey were 65 or older, about twice the national share [1]. Aging correlated with less openness to change [1].
-- **Digital invisibility.** People cannot find accurate service times or a plan-a-visit page. See section 7.
+- **Digital invisibility.** People cannot find accurate service times or a plan-a-visit page. See section 8.
+- **Unresolved conflict and weak care in crisis.** In a worldwide Adventist study of people who left, conflict made up five of the ten most important reasons they gave for leaving the denomination [30]. See section 4.
 
 For each barrier, the skill reports evidence, likely cause, and a first step. Name only the two or three barriers with the strongest evidence (3nity practice note).
+
+Lyle E. Schaller's *44 Ways to Increase Church Attendance* is a classic checklist in this area. We name it only [36] (dated, 1988).
 
 ---
 
@@ -86,7 +102,7 @@ For each barrier, the skill reports evidence, likely cause, and a first step. Na
 The basic follow-up rules (ask for little, follow up within a few days, offer one next step) are in `../shared/faith-and-ministry.md` section 4. This section adds the full path.
 
 ### The path we assess (3nity structure)
-1. **Before the visit.** Online search, website, reviews, social. Most people look online first (see section 7).
+1. **Before the visit.** Online search, website, reviews, social. Most people look online first (see section 8).
 2. **First visit.** Parking, signage, a clear entrance, greeters, children's check-in, knowing what will happen in the service. Several vendor guides stress that guests form their view within the first several minutes on site [7][9].
 3. **First contact after the visit.** Personal, quick, and tied to anything the guest shared [7][8].
 4. **Return visit.** Someone recognizes them by name and introduces them to another person [7].
@@ -107,6 +123,16 @@ The basic follow-up rules (ask for little, follow up within a few days, offer on
 - Children's check-in is slow or confusing on a first visit [7].
 - Long-time members sit in the "guest" seats and parking (3nity practice note).
 - Inactive members are not noticed until they are gone. A care team that reviews attendance soon after services helps [5].
+
+### Keeping members and reconnecting those who drift
+Belonging is not finished once someone joins. The Seventh-day Adventist General Conference's 2020 nurture and retention volume reports global research on lapsed and former members [30]. It is worldwide data from one denomination, so treat it as a strong signal rather than a U.S. benchmark (3nity practice note).
+- **Most people drift rather than reject.** In interviews, the most common reason for stopping attendance was "no big issue; I just drifted away" (28%). Next came a perceived lack of compassion for people who were hurting (25%) [30].
+- **Life events come first.** A large share had been through a stressful life event in the year before they stopped coming [30].
+- **Silence follows.** Asked what happened after they stopped attending, 40% said no one contacted them. Fewer than one in five was visited by a member or by an elder [30].
+- **Contact still matters.** People who were visited after they stopped attending were more open to coming back later, even if they did not return right away [30].
+- **What brought people back.** Returning members named the fellowship they missed, a warm reception when they came back, and learning that someone had kept praying for them and cared about them personally [30].
+- **Practices described** [30]: noting who is absent each week, with deacons or elders calling on them the same week; making the church clerk part of a membership review team that tracks attendance and visits missing members; and holding a yearly homecoming for former members.
+- **What to assess** (3nity practice note): whether anyone notices an absence of three or four weeks; who makes the call; whether the membership roll is reviewed pastorally, not just clerically (see `church-operations.md` section 9); and whether leaders are trained to handle conflict before it drives people out.
 
 ---
 
@@ -168,6 +194,14 @@ Our discernment frame for `church-revitalization-discernment` (3nity structure):
   - Fit with polity: some traditions need judicatory approval to open a new site or worshiping community (3nity practice note).
 - **Other expansion paths:** adding a service, a new language or cultural service, a new worshiping community, planting a separate church, a merger campus, or an online campus. Not every growing church needs a second site (3nity practice note).
 
+### Planting and new campuses
+- **Why churches start new ones.** A Leadership Network survey of new churches and campuses found that in their first five years they grew faster than in any later period, had most attenders aged 35 or younger, and had more people volunteering regularly than older churches [31] (dated, 2017). A maker of portable church equipment sponsored the report, so treat it as directional (3nity practice note).
+- **Two budgets.** The Assemblies of God planting manual tells planters to build a start-up budget for launch and a separate operating budget to live on afterward [32].
+- **A connection path from day one.** The same manual asks plants to map guest experience, follow-up, next steps and small groups before launch. It cites Lifeway research that new churches with a new-members class were more likely to support themselves within three years [32] (dated, 2015).
+- **Facilities.** Portable and rented spaces need written agreements and clear expectations with the owner [32].
+- Exponential's "Level 5" multiplication framework is a widely used way to describe how much a church reproduces. We name it only [33].
+- **Polity check.** Planting usually needs approval or sponsorship from a diocese, conference, presbytery, district or network. Ask before planning (3nity practice note).
+
 ---
 
 ## 8. The digital front door
@@ -185,6 +219,16 @@ Our discernment frame for `church-revitalization-discernment` (3nity structure):
 - **Search content.** People search online for answers to life and faith questions. Helpful pages can meet them there [17].
 - **Measurement.** Website visits to the plan-a-visit page; first-time guests who say they found the church online; livestream viewers who make contact (3nity practice note).
 
+### Building a digital strategy (process)
+A sample process from a Lutheran congregation, shared by the ELCA Southern Ohio Synod as a template, shows one workable sequence [34]:
+- The council first agrees on how the church wants to describe itself, both its traditional strengths and what makes it distinct.
+- A small digital task force is formed. It starts by naming outcomes: serving members better, helping people who are not members come across the church online, and deciding what a digital congregation means beyond watching worship.
+- Each channel is reviewed in turn (website, Facebook, Instagram, video, online classes). For each one the task force asks whether it faces inward or outward and how often it should be updated, and it sets a content calendar.
+- Pastors guide theological content rather than leaving it to whatever is circulating online.
+- The congregation weighs a paid digital ministry role. The task force judged the work too large to sustain well on volunteer time alone.
+- The guiding stance is both/and: online and in-person participation overlap. Moving online participants into the building is not the only goal.
+- Skills should ask who owns digital ministry, whether there is a written plan, and whether hybrid needs (cameras, audio, meeting tools) are budgeted (3nity practice note).
+
 ---
 
 ## 9. Tradition-specific adaptation notes
@@ -193,7 +237,7 @@ These notes keep the skills from assuming one tradition. Always ask the org (3ni
 
 - **Mainline Protestant** (Episcopal, Lutheran, Methodist, Presbyterian, UCC and others). Language of hospitality, formation and mission over "outreach to the lost." Growth goals sit alongside justice and community service. Judicatory relationships (bishop, presbytery, conference) shape revitalization and closure. The 2020 survey found the steepest median decline in this family [1].
 - **Evangelical** (Baptist, nondenominational, Free Church and others). Most of our corpus speaks this idiom: evangelism, assimilation, membership classes, small-group multiplication. Many congregations are autonomous, so decisions rest locally.
-- **Catholic.** Parishes are large by U.S. standards; the survey's median for Catholic and Orthodox congregations was about 400 [1]. Growth work centers on registration, sacraments, formation and ministries; the pastor is appointed and councils advise him. Avoid "church shopping" and "attractional" language. Mass schedules and parish boundaries matter for search listings.
+- **Catholic.** Parishes are large by U.S. standards; the survey's median for Catholic and Orthodox congregations was about 400 [1]. Growth work centers on registration, sacraments, formation and ministries; the pastor is appointed and councils advise him. Avoid "church shopping" and "attractional" language. Mass schedules and parish boundaries matter for search listings. Divine Renovation's "Three Keys" study process for moving a parish "from maintenance to mission" is widely used; we name it only [35].
 - **Orthodox.** Liturgical life, parish councils and the hierarchy guide decisions. Newcomer paths often run through catechesis and inquirer classes. Ethnic and convert communities may coexist in one parish; be sensitive to language and culture.
 - **Pentecostal and charismatic.** Expect emphasis on prayer, the Spirit and evangelism. Many denominations (for example the Assemblies of God) have their own growth resources; ask which the church uses.
 - **Black church traditions** (AME, AME Zion, CME, National Baptist, COGIC and others). Strong traditions of community leadership and social ministry. Some Methodist-heritage churches organize care through class leaders, each responsible for a small group of members [23]. Do not apply generic suburban growth models.
@@ -229,3 +273,15 @@ These notes keep the skills from assuming one tradition. Always ask the org (3ni
 22. *Reimagining Faith Formation for the 21st Century: Congregational Assessment Tool.* Publisher not stated in our copy. Undated.
 23. *New Member Welcome Guide.* Bridge Street African Methodist Episcopal Church. Undated.
 24. *Small Group Field Guide.* Church of the Nativity (Catholic parish), Timonium, Maryland. Undated.
+25. *Healthy Church Vision: Leader Guide.* Grace Communion International. Undated.
+26. *Be the Church: A Mission Planning Guide for Congregations.* United Church of Christ. Undated (about 2019).
+27. *Taking a Proactive Approach to Developing Mission: A Guide for Leaders Using the Vision and Mission Principles.* Publisher not stated in our copy (an Australian church body). 2016.
+28. *Guide for Conducting Church Visiting.* Christian Reformed Church in North America. Updated 2015.
+29. *A Guidebook for Conducting Growth & Mission Consultations.* Uniting Church in Australia (presbytery resource). 2025.
+30. *Discipling, Nurturing, and Reclaiming* (papers from the 2019 Nurture and Retention Summit; includes David Trim, "The Need for Loving and Supporting Local Churches"). General Conference of Seventh-day Adventists, 2020.
+31. Warren Bird, *8 Launch Wins.* Leadership Network, presented by Portable Church Industries, 2017 (dated).
+32. *Launch: Starting a Church* (launch manual). Church Multiplication Network, General Council of the Assemblies of God, 2020. Cites Ed Stetzer, Micah Fries and Daniel Im, *The State of Church Planting in the U.S.*, Lifeway, 2015.
+33. Todd Wilson and Dave Ferguson, *Becoming a Level Five Multiplying Church: Field Guide.* Exponential, 2015. Named only.
+34. *Sample Digital Strategy Development Process.* Lutheran Church of the Resurrection, Cincinnati; shared by the Outside the Box Team, Southern Ohio Synod (ELCA). 2021.
+35. *The Three Keys to Unlocking Your Parish: Study Guide.* Divine Renovation, 2022. https://divinerenovation.org/keys. Named only.
+36. Lyle E. Schaller, *44 Ways to Increase Church Attendance.* Abingdon Press, 1988 (dated). Named only.
