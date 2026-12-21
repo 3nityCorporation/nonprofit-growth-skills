@@ -33,6 +33,11 @@ How to read it:
 
 Score each area (website, search, email, social, paid, tracking, donation flow) on this scale. An organization is rarely at one stage across the board; the weakest area usually limits results most (3nity practice note).
 
+**Maturity signals beyond tools** (use alongside the table)
+- *Written plans.* Kentucky Nonprofit Network's excellence workbook lists a marketing plan, a social media plan with policies, and a crisis communications plan among the documents a well-run nonprofit should hold [15]. Count which exist, when each was last reviewed, and whether staff can find them.
+- *Capacity match.* A 2025 community foundation toolkit sets social media expectations by the hours a team really has each week, from a minimal tier (one platform, a post or two a week, answer messages) up to a tier with a content calendar, testing and delegated tasks [14]. A health check should judge an organization against the capacity it has, and flag plans that need more hours than anyone holds (3nity practice note).
+- *Formal review.* One communications toolkit recommends a written evaluation of communications every six to twelve months [17] (dated, 2017). No review cycle at all is an Emerging-stage signal (3nity practice note).
+
 Basics come first. One widely used guide advises getting the website and email program working well before worrying about social media follower counts [3]. The health check should weight website, email and tracking ahead of social reach (3nity practice note).
 
 ## 2. The funnel and what to measure at each stage
@@ -57,6 +62,10 @@ Most marketing guides describe some version of a path from first contact to last
 
 For each stage, the diagnostic records: the metric, the current value (from the organization, never invented), the trend, the data source, and the leak it suggests (3nity practice note). Compare an organization against its own past performance first; one guide argues your own history is the most useful benchmark [6].
 
+**Sort reported metrics by level.** A 2023 United Nations crisis communication toolkit lays out an evaluation dashboard that runs from inputs (the activity), to outputs (posts, stories, attendance), out-takes (engagement, recall, awareness), outcomes (understanding, trust, advocacy) and finally impact (social change) [16]. In a diagnostic, tag each metric the organization reports with its level. Reports that stop at outputs and out-takes are common and show activity, not results (3nity practice note).
+
+**Communications audit.** A simple inventory helps the funnel diagnostic: list every communication piece sent in the past year (website, social, events, press, e-news) and record for each its goal, intended audience, effort, cost, brand consistency and whether the goal was met [17] (dated, 2017). Pieces with high effort and no stated goal are the first candidates to cut (3nity practice note).
+
 ## 3. Channel roles
 
 Each channel has a job. A health check asks whether each channel is doing its job, not whether it is busy (3nity practice note).
@@ -68,6 +77,12 @@ Each channel has a job. A health check asks whether each channel is doing its jo
 - **Social media**: discovery, community and social proof. It can drive traffic, but platforms limit how many followers see each post [6]. See §6.
 - **Paid digital ads**: search, social and display ads bought with a budget. Costs are usually charged per click, per thousand impressions or per action, and each ad should send people to a matching landing page [5].
 - **Peer-to-peer and crowdfunding**: supporters raise money from their own networks on campaign pages. Cause Communications notes many groups now use these alongside their own donation pages [5]. A health check asks whether fundraiser pages are branded, whether gifts flow into the CRM, and whether new donors from these pages get a follow-up path (3nity practice note).
+
+- **Text messaging (SMS)**: short alerts and reminders. A 2019 refugee resettlement toolkit describes bulk text messages in several languages for notices such as office closures and fraud warnings [18]. Consent and calling-hours rules for texting are in `reference/digital-compliance.md`; the health check only asks whether consent is recorded and the channel has an owner (3nity practice note).
+
+**Audience fit.** Channel choice should follow the people being served. The same refugee toolkit prioritizes visual simplicity, low-literacy and low digital-literacy needs, and cultural and language adaptation, delivered through a mobile-optimized site, an app and texts [18]. Health-check questions (3nity practice note): Which languages do the people served use, and which channels exist in them? Does key content work on a basic phone? Is anything essential available only as dense text or only on one platform?
+
+**Signs a channel looks abandoned.** A veterans' organization toolkit warns that a homepage still announcing events from months ago tells visitors the group is inactive, and that a rarely updated account can do more harm than having none [19]. Check last-updated dates on the homepage, events page and each social profile.
 
 Channel questions for the health check (3nity practice note): Who owns the channel? What is its single main goal? What conversion does it feed? How often is it reviewed? What would happen if it stopped tomorrow?
 
@@ -125,16 +140,33 @@ Best practices for donation pages (single page, few fields, suggested amounts, p
 **Consistency**
 - Post on a steady, sustainable rhythm and plan it with a content calendar [8]. The rhythm matters more than the number; a schedule the team cannot keep will collapse (3nity practice note).
 - Gaps of several weeks, abandoned accounts still linked from the website, and outdated profile details are health-check flags (3nity practice note).
+- Recommended frequency varies widely between sources, from one or two posts a week for a small team [14] to daily posting on some platforms [19]. Do not score against a fixed number; score against the rhythm the organization set for itself and its staff hours (3nity practice note).
+- Staff time, not software, drives the ongoing cost of social media: making content, posting, answering comments and reviewing results [20] (dated, 2016). Ask who does this work and how many hours it takes.
+
+**Account control**
+- Keep at least two administrators on every account so the channel does not depend on one person, which matters most in volunteer-run groups [19].
+- When someone leaves, remove them from each platform, from design tools and from shared content storage; change any shared passwords; assign new admins; and update bios, auto-replies and contact emails that still point to that person [14]. Account security is covered in `technology-and-security.md` §6.
+- If staff are asked to share organization posts, a short policy should state its purpose, who it covers, how personal and work accounts differ, and what stays confidential [14].
+- Supporter content: reshare only posts that are public, and credit or ask permission; private posts should not be reused [14].
 
 **Engagement versus reach**
 - On-platform goals (impressions, engagement, followers) help awareness, but off-platform goals (sign-ups, donations, volunteers measured on your site) are closer to real impact [6].
 - Platforms decide how many followers see each post, so organic reach has fallen over time and interaction carries more weight [6].
 - Follower count alone is a vanity measure (3nity practice note). Assess comments, shares, saves, replies to messages, and clicks to the site.
+- Use the platform's terms consistently in a report: reach (people who saw at least one post), reactions (people who interacted in any way) and followers (people who chose to follow) [19]. Native insights on business accounts are free on the major platforms [14].
+- Set goals per quarter, tied to off-platform results where possible, such as click-throughs to the site [20] (dated, 2016).
 
 **Listening and community care**
 - Monitor what people say about your cause and your organization, not only your own posts [3][7].
-- Respond to messages that are not spam, and keep a written moderation policy that explains when comments are removed [6].
+- Respond to messages that are not spam, and keep a written moderation policy that explains when comments are removed [6]. Common grounds for removal named in one toolkit: hateful or obscene content, personal attacks, threats, posts that expose someone's private information, unrelated or partisan content, and claims shown to be false [19]. Check that the rules are published where commenters can see them.
+- Listening that works has a stated purpose, chosen tools, defined search terms (organization name, leaders' names, program names, place, platforms and time period), a habit of checking other research, and regular review of the terms as conversations shift [16]. Ask whether anyone receives alerts for the organization's name and its leaders (3nity practice note).
 - Equal access: caption videos, add image descriptions, and avoid putting key information only inside images (3nity practice note; see `website-and-search.md` §6).
+
+**Crisis readiness on digital channels**
+- A 2026 crisis communications deck for nonprofits lists what a plan should hold: a guide to judging the type and severity of a crisis, roles for each team, an internal update method, current contacts for key staff, an approval path for messages, pre-approved wording, and the social media policy [21]. It also recommends practice simulations and escalation rules based on the volume of negative mentions [21]. Name these as that consultancy's approach; do not apply its thresholds as norms.
+- The same deck advises pausing scheduled promotional posts when a local tragedy happens [21]. Check whether someone can stop scheduled posts and email sends quickly (3nity practice note).
+- A 2025 nonprofit crisis toolkit stresses watching for early negative sentiment or false information, and giving updates through several channels at once so they stay consistent [22].
+- Continuity guides add that the organization needs working log-ins to its website and social accounts, plus a ready message template, to post during a disaster [23].
 
 **Social health questions** (3nity practice note): Which platforms, and why each? Posting rhythm over the last 90 days? Who answers messages, and how fast? Which posts drove site visits or sign-ups? Is there a moderation and crisis plan? Are logins held by the organization, with more than one admin?
 
@@ -168,6 +200,9 @@ Best practices for donation pages (single page, few fields, suggested amounts, p
 
 - The corpus has no current published email, social or online fundraising benchmark figures with dates. It references M+R Benchmarks as a source of nonprofit online metrics but does not include its figures [5]. Skills must not quote industry rates unless the user supplies a dated, cited figure; add any such figure to `shared/benchmarks.yaml` under `sourced:` with source and year.
 - Default practice: compare the organization with its own prior periods first [6]. Where a threshold is needed, label it "3nity default heuristic".
+- Set targets before a campaign starts, segment results by audience, and test along the way [24]. A health check should ask whether targets existed in advance or were written after the results came in (3nity practice note).
+- Peer comparison: one foundation toolkit suggests tracking four or five benchmark organizations (field leaders, groups with similar goals, and ones whose approach you admire) for platforms used and how they engage people [20] (dated, 2016). Use peers for qualitative comparison, not as numeric norms.
+- Budget context: a Canadian consultant's webinar suggested putting about 9 to 12 percent of the annual budget toward marketing and communications [25] (dated, c. 2015). This is one practitioner's recommendation, not a measured sector average; do not use it as a pass/fail line.
 
 ## 9. Church and ministry notes
 
@@ -183,6 +218,8 @@ Best practices for donation pages (single page, few fields, suggested amounts, p
 - Several social media sources describe platform features from 2013 to 2018 [6][7]; use them for principles, not platform specifics.
 - Kivi Leroux Miller's book [3] is from 2010 and copyrighted; it is cited for principles only.
 - Email deliverability (authentication, complaint thresholds, bulk-sender rules) is not covered in the corpus; see `reference/digital-compliance.md`.
+- Posting-frequency advice conflicts across sources [14][19]; §6 treats frequency as relative to capacity.
+- Crisis material [21][22] is general; the escalation thresholds in [21] are a consultancy's own and are not reproduced.
 
 ---
 
@@ -201,3 +238,15 @@ Best practices for donation pages (single page, few fields, suggested amounts, p
 11. *Crisis Communications Toolkit for Philanthropy.* Center for Disaster Philanthropy, 2022. https://disasterphilanthropy.org/wp-content/uploads/2022/02/Crisis-Communications-Toolkit-for-Philanthropy.pdf
 12. Kelly DeMarchis Bastide and John Banghart, *Nonprofit Organization Data Privacy and Security* (presentation). Venable LLP, March 16, 2023. https://www.venable.com/-/media/files/events/2023/03/nonprofit-organization-data-privacy-and-security-p.pdf
 13. *Twenty Years of Congregational Change: The 2020 Faith Communities Today Overview.* Faith Communities Today, Hartford Institute for Religion Research, 2020. Publisher site: https://faithcommunitiestoday.org/ (exact PDF URL not recorded in the 3nity corpus index).
+14. *Social Media Toolkit for Nonprofits.* La Crosse Area Community Foundation, 2025. https://www.lacrosseareafoundation.org/wp-content/uploads/2025/09/Social-Media-Toolkit-La-Crosse-Area-Community-Foundation.pdf
+15. *Organizational Planning & Implementation Workbook*, 2nd edition. Kentucky Nonprofit Network, 2019. https://www.kynonprofits.org/sites/default/files/P&P%20workbook_final_0.pdf
+16. *Crisis Communication Toolkit.* United Nations Office of Counter-Terrorism, Global Programme on Preventing and Countering Violent Extremism, 2023. https://www.un.org/counterterrorism/sites/default/files/final_crisis_communication_toolkit_20042023.pdf
+17. *The NonProfit Communications Toolkit.* SERA Community Ventures, 2017. https://www.seracommunityventures.ca/wp-content/uploads/2017/08/SERA-NonprofitComToolkit.pdf
+18. *Refugee Communications Toolkit.* Cultural Orientation Resource Exchange (CORE), 2019. https://www.coresourceexchange.org/wp-content/uploads/2019/09/Complete-Refugee-Communications-Toolkit-1.pdf
+19. *Public Relations Toolkit.* The American Legion, Media & Communications Division, c. 2021. https://www.legion.org/getmedia/9a58297c-b1f1-48fc-9c99-ad1dade6ce26/09pr0621-pr-toolkit-0.pdf
+20. *Getting Started with Social Media: A Strategy Toolkit for Nonprofits.* Rita Allen Foundation, 2016. https://ritaallen.org/app/uploads/2016/08/RAF-Social-Media-Toolkit-compressed.pdf
+21. *Meet the Moment: Crisis Communications for Nonprofits* (presentation). Epic Marketing Consultants, published by the Delaware Community Foundation, 2026. https://delcf.org/wp-content/uploads/2026/02/Meet-the-Moment-NonProfit-Crisis-Comms-2026.pdf
+22. *Crisis Response Toolkit for Nonprofits.* Nonprofit Alliance (Bermuda), 2025. https://nonprofitalliance.bm/wp-content/uploads/2025/01/Crisis-Response-Toolkit-for-Nonprofit-Organizations-1.pdf
+23. Nancy Bacon and Margaret Meps Schulte, *Disaster Planning for Nonprofits: An Action-Oriented Guide with Tools You Can Use*, 2020. https://www.wafarmersmarkettoolkit.org/wp-content/uploads/2021/02/Nonprofit-Disaster-Plan-Guide-v1.pdf
+24. *Marketing, Communications and Branding Strategies: A Toolkit for Mission Success.* Mission Spark, 2018. https://missionspark.org/wp-content/uploads/2018/12/Mission-Spark-Marketing-Communications-and-Branding-Toolkit-FINAL.pdf
+25. Kim Fuller, *Creating a Communications Plan That Works!* (webinar slides). Philanthropic Communications for CanadaHelps, undated (c. 2015). https://www.canadahelps.org/media/C-Helps-webinar_CommsPlan_KF_ENG_Feb10.pdf

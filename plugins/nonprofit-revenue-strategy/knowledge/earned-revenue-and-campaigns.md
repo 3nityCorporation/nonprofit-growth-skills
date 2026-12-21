@@ -55,7 +55,7 @@ A tip sheet from Social Enterprise Associates lays out a sequence: an internal r
 6. **Cash.** Enough cash to absorb start-up losses without hurting programs [1][2].
 7. **Capital source.** Grants, loans or investment for start-up; lenders traditionally weigh cash flow, management and collateral [2].
 8. **Board readiness.** The board understands the risks, timeline and costs [2].
-9. **Risk and liability.** Insurance, contracts, regulatory licenses.
+9. **Risk and liability.** Insurance, contracts, regulatory licenses [18].
 10. **Tax and structure exposure.** Flag for review (see A6).
 
 Rule (3nity default heuristic): any factor scored 1, or an average under 2.5, means "not yet." Name what would change the score.
@@ -78,12 +78,22 @@ When a separate entity is worth discussing with counsel (3nity practice note):
 - It carries liability the nonprofit should not hold.
 - Investors want equity or profit sharing, which a charity cannot give.
 
+**Inside the nonprofit or in a subsidiary?** Public Counsel's 2021 guide frames four questions for any new revenue activity: could it be taxed as unrelated business income, could it threaten exempt status, could it create new liability, and should it run inside the nonprofit or in a subsidiary [18]. Points it makes:
+- Running an activity in-house fits best when it is related to the mission (or small), carries no unusual liability, and needs no outside investors [18].
+- A for-profit subsidiary corporation's activities are generally not attributed to the parent if the subsidiary has a real business purpose and deals with the parent at arm's length, so it can protect exempt status and limit liability. Separate boards and officers help [18].
+- An LLC or partnership is different: its activities usually flow through to the nonprofit for tax purposes, so it does not shield exempt status the same way [18].
+- Do not move mission-related activity into a taxable subsidiary, since that adds tax that would otherwise not be owed [18].
+- Payments from a controlled subsidiary back to the parent can lose the usual tax treatment of passive income; the control test is in `reference/revenue-church-museum.md`.
+
 Forms, rules and costs vary by state. Do not choose a structure without legal and tax advice.
 
 ## A6. Unrelated business income exposure (concepts only)
 
 - **The idea.** A tax-exempt organization can owe tax on income from a business it runs regularly when that business is not substantially related to its exempt purpose. Some kinds of income and activities are excluded or treated differently. The tests, exclusions, filing triggers and thresholds are in `reference/irs-rules.md` and `reference/revenue-church-museum.md`. This file does not state them.
 - **Common places to look (3nity practice note).** Facility and parking rentals (especially with services or debt-financed property [10]); retail items unrelated to mission; advertising, including sponsor packages that cross from acknowledgment into advertising; services sold to the general public; and income passed through partnerships or subsidiaries.
+- **Judge each activity on its own.** The IRS looks at each revenue activity separately, and relatedness is measured against the purpose clause in the articles and the activities described in the original exemption application. Look there first [18].
+- **Exempt status, not just tax.** Unrelated activity that becomes substantial can put exempt status at risk, and there is no safe-harbor percentage. Size is weighed against the scale of the exempt work [18].
+- **Liability and insurance.** Check whether the activity could injure someone or leave the organization unable to meet a contract, and confirm insurance covers it [18].
 - **Exposure check output (3nity practice note).** List each earned activity, its mission link, how often it runs, who does the work (volunteers or paid staff), whether property is debt-financed, and annual gross income. Flag items for review. Do not conclude whether tax is owed.
 - **Faith-aware note.** Churches have their own filing and reporting differences. A church financial guidebook flags income from debt-financed property as needing careful analysis [10]. See `reference/revenue-church-museum.md`.
 
@@ -185,3 +195,4 @@ A gift range chart lists how many gifts at each size are needed to reach the goa
 15. *Guide to Capital Campaigns: Stages and Stalls to Expect.* Campaign Counsel, 2023. https://parrot-grasshopper-daec.squarespace.com/s/Ebook-Guide-to-Capital-Campaigns-2023.pdf
 16. *The Complete Guide to Church Stewardship.* Vanco. https://nclutheran.org/wp-content/uploads/2024/10/The_Complete_Guide_to_Church_Stewardship-Vanco.pdf
 17. *6 Steps to Plan a Successful Capital Campaign.* Eder Financial. https://ederfinancial.org/files/galleries/6_Steps_to_Plan_a_Successful_Capital_Campaigns.pdf
+18. *Revenue Generating Activities for Nonprofits.* Public Counsel, May 2021. https://publiccounsel.org/wp-content/uploads/2025/09/Revenue-Generating-Activities.pdf

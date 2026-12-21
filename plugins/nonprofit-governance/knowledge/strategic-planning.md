@@ -32,6 +32,17 @@ Notes:
 - Approaches combine well. A theory of change can sit at the heart of a classic plan; a scenario exercise can feed a rolling plan (3nity practice note).
 - Bridgespan's approach starts by making explicit choices about the impact sought, for whom, and how [10].
 - An operating model (structure, accountabilities, systems, people) is the bridge from strategy to execution; plans that ignore it often stall [11].
+- **Three levels of strategy.** Mission Spark, adapting David La Piana, separates organizational strategy (mission, vision and overall approach), program strategy (which programs and for whom) and operational strategy (finance, HR, communications, technology). A board retreat should spend most of its time on the first [15].
+
+### Building a theory of change
+Points from NPC's practical guide [17] (dated, 2014):
+- Start with the people you serve and their needs, then set one final goal, or at most a few.
+- Draw an "accountability line" between outcomes you can fairly be held to and wider changes that depend on many other actors.
+- Work backward through the intermediate outcomes. Groups often skip from activities straight to the final goal; the steps in between are where the thinking happens.
+- Do not shape the theory around what is easy to measure. Plan measurement afterward.
+- Name the enablers: internal ones you control (service quality, relationships, staff attitudes) and external ones you do not (economic, social and policy conditions).
+- Write a short narrative next to the diagram, covering context, key assumptions and the evidence behind each link.
+- A working group of about 3 to 10 people, including frontline staff and people served, usually works well. People commit more to a theory they helped build [17].
 
 ## 3. Readiness signals
 
@@ -40,13 +51,15 @@ Check these before starting [2][5] (with 3nity practice notes):
 - **Yellow lights:** a leadership change about to happen (consider a short bridge plan instead); a cash crisis (stabilize first); deep board-staff conflict (address it first).
 - **Red light:** leaders want a plan only to satisfy a funder, with no intent to change anything. The SPiN workbook's decision flow tells groups without board commitment to stop and focus elsewhere [2].
 - A short readiness quiz can help: when was the last plan, who took part, did it work, can people state the mission [5].
+- **Practical readiness checklist** [15]: data for the outside scan is available; a skilled facilitator, internal or external; enough time for the scan and for stakeholder input; a champion on the board; budget for the process; senior staff buy-in; and a shared idea of how the plan will be used. Ask what made past plans succeed or fail.
+- Groups that plan well tend to have shared board and staff commitment, are not in an immediate cash crisis, and tie the plan to the budget every year [15].
 
 ## 4. Process steps
 
 A plain sequence that fits most small and mid-size groups (3nity practice note, drawing on [1][2][3][4]):
 
-1. **Set up.** Name a planning committee of board and staff members with real authority [1]. Agree on scope, timeline, key questions and who decides. Write a short history of the organization if none exists [2].
-2. **Look outside.** Trends, community needs, funders, partners and competitors, and policy changes [3][4].
+1. **Set up.** Name a planning committee of board and staff members with real authority [1]; one toolkit suggests three to five people [15]. Agree on scope, timeline, key questions and who decides. Write a short history of the organization if none exists [2]. Draft 10 to 15 big strategic questions the plan must answer, such as who you exist to serve, what blocks the mission, and what is changing around you [16].
+2. **Look outside.** Trends, community needs, funders, partners and competitors, and policy changes [3][4]. Map assets as well as needs: the skills of residents, local associations and institutions. Starting only from deficits can cast community members as problems and outside experts as rescuers [18]. Libraries and museums are well placed to host this kind of asset mapping [18]. The guide draws on Asset-Based Community Development (ABCD) [18].
 3. **Look inside.** Programs, results, finances, staff capacity, systems, culture. An organizational assessment tool or a SWOT can structure this [3][2].
 4. **Listen.** Gather input from the people listed in Section 5.
 5. **Confirm identity.** Revisit mission, vision and values (Section 6).
@@ -58,11 +71,16 @@ A plain sequence that fits most small and mid-size groups (3nity practice note, 
 
 Timing: good processes take patience. Rushing undercuts buy-in, though momentum matters too [1]. (3nity default heuristic: 3 to 6 months for a small organization's classic plan.)
 
+**The retreat.** Send a short situation report ahead of time so the session goes to discussion, not briefing [15]. Mission Spark frames small-group work around four questions: what impact you will have by a set year; which core services drive it and how you will judge their quality; what structure, staff, partners and facilities it will take; and how it will be paid for [15]. Review mission and vision for intent, not wordsmithing, in the room [15].
+
 ## 5. Stakeholder input
 
 - An inclusive process brings in views from board, staff at all levels, clients, partners and funders [1].
 - **Methods:** short surveys; one-on-one interviews with key partners and funders; small-group listening sessions with clients or members; staff workshops; a board retreat [1][2].
 - The amount of outside research should be sized to the organization. A large needs assessment is not always needed; a few honest conversations can be enough [3].
+- **Who to ask** [16]: list stakeholder types first (participants, donors, volunteers, partners, community leaders), then specific people. Do not talk only to supporters; honest criticism is how you learn. Seek a range of lived experience, including race, gender, age and location. When in doubt, give more weight to the people you serve than to funders.
+- **What to ask** [16]: about ten questions is plenty. Useful themes include how the person first connected with you, what you are best known for, where you could improve, and the one piece of advice they would give for the future.
+- **Making sense of it** [16]: read the input together and sort it into recurring themes (heard from several people), single comments that still matter, and ideas worth weighing later. Do not dismiss a theme because you dislike it.
 - (3nity practice notes) Hear from people served in their own language and setting. Ask the same core questions of every group so you can compare. Tell participants afterward what you heard and what you did with it.
 - **For churches:** include the congregation through listening sessions or surveys, and honor the role of elders, council or session in final approval; some denominations have their own visioning processes (3nity practice note).
 
@@ -80,8 +98,10 @@ Criteria for a strong mission statement (3nity practice note, consistent with [3
 - Plain words, no jargon.
 - Fits the purpose clause in the articles of incorporation (check this, since a big change may need legal steps).
 
-Criteria for vision and values (3nity practice note):
-- Vision: inspiring but concrete enough to picture; a time horizon beyond the plan.
+A mission should pass three tests: an outsider understands at once what you do, it motivates your own team, and it is specific enough to help you choose among opportunities [16]. A quick exercise: each board and staff member finishes the sentence "Our organization exists to..." on their own, then the group compares common words and differences and writes a shared version [16].
+
+Criteria for vision and values (3nity practice note, with [15]):
+- Vision: inspiring but concrete enough to picture; a time horizon beyond the plan. It should state results as changed conditions, be brief and memorable, balance ambition with realism, and avoid empty words such as "best" or "quality" [15].
 - Values: three to six, each with a line on what it looks like in practice. Writing values can take a long time, so a first planning effort may skip them [2].
 - **For churches:** mission and vision often draw on scripture and tradition, and denominational statements may already exist. Make sure the local statement fits them (3nity practice note).
 
@@ -92,6 +112,10 @@ Criteria for vision and values (3nity practice note):
 - **SWOT tips** (3nity practice notes): keep strengths and weaknesses internal and opportunities and threats external; push for evidence on each item; turn the SWOT into choices (use a strength to seize an opportunity, shore up a weakness that a threat would expose).
 - **Decision screens.** A short set of agreed criteria helps judge new opportunities. La Piana calls its version a strategy screen [6]. Typical criteria we use: mission fit, evidence of impact, community demand, financial sustainability, capacity to deliver, and whether a partner already does it better (3nity practice note).
 - **Name the tradeoffs.** For each priority, say what will get less time or money. (3nity default heuristic: no more than three to five organization-wide goals.)
+- **How many goals, objectives and strategies.** Published guides land in a similar range: about five goals with two or three SMART objectives each [15], or three to six goals with three or four strategies each [16]. More than that dilutes focus [16].
+- **Face outward.** Most goals should advance the mission in the community. Usually one goal covers internal needs such as operations, structure or communications [16][15].
+- **Reality-check each goal** [15]: Does it serve the vision and strategy? Does it say what you are trying to achieve? Does it use strengths and shore up weaknesses? Can it be reached within the plan period? Can it have measurable objectives? What barriers stand in the way?
+- **Plan layers.** Goals, then strategies or objectives, then tactics with a timetable, resources, a measure of progress and one lead person [16].
 - A good plan can also lead an organization back to its core. One TCC case describes an agency that used planning to pull back from services that had drifted from its purpose [1].
 
 ## 8. KPI design
@@ -141,6 +165,16 @@ Gallagher's governance guide suggests a board scorecard spanning community benef
   - Yearly: board retreat to review the plan, update targets, and set the next operating plan and budget.
   - Every 3 to 5 years, or after a major change: full new plan.
 - A plan needs a commitment to change: leaders must be willing to act on what the process shows [1].
+- **Get the plan into a working tool.** Keep a polished version for sharing, but track the work in a spreadsheet or project tool, with start date, owner, progress and date completed for each item [16][15].
+- **Keep it in the boardroom** [16]:
+  - Build board agendas around plan goals.
+  - Set the board's own annual goals from the plan.
+  - Give each goal a board champion or committee.
+  - Brief new board members on the plan early.
+  - Agree on a progress report that does not overload staff.
+  - Send ideas that are not strategic to another venue instead of using meeting time.
+  - Decide in advance how new ideas that arise mid-plan will be screened.
+- **Roll it out to staff** [16]: share a rollout plan, align staff meeting agendas with the goals, and assign goals or strategies to named staff.
 - Signs a plan is not being used (3nity practice note): no one can name the goals; the budget does not reflect them; the board dashboard does not track them; new programs start without being checked against them.
 
 ---
@@ -161,3 +195,7 @@ Gallagher's governance guide suggests a board scorecard spanning community benef
 12. Robert C. Andringa, *Proven Principles and Practices for Nonprofit Boards from the Good Governance Toolbox.* The Andringa Group. https://theandringagroup.com/wp-content/uploads/2013/04/nonprofit-board-training-tools.pdf
 13. *Nonprofit Data Strategy Guide.* TechBridge, 2019. https://techbridge.org/wp-content/uploads/2019/04/techbridge-nonprofit-data-strategy-guide.pdf
 14. *Great Governance: A Practical Guide for Nonprofit Boards.* Gallagher. https://www.ajg.com/us/-/media/files/us/insights/great-governance_a-practical-guide-for-nonprofit-boards_final---copy.pdf
+15. Kara Penn, *Strategic Planning: A Toolkit for Mission Success.* Mission Spark, 2018. https://missionspark.org/wp-content/uploads/2018/12/Mission-Spark-Strategic-Planning-Toolkit-FINAL.pdf
+16. *Strategic Planning Workbook: Mapping Your Future.* Virginia Commission for the Arts, 2023. https://vca.virginia.gov/wp-content/uploads/2023/10/VCA-Strategic-Planning-Workbook-Final.pdf
+17. Ellen Harries, Lindsay Hodgson and James Noble, *Creating Your Theory of Change: NPC's Practical Guide.* NPC (New Philanthropy Capital, UK), 2014 (dated). https://www.thinknpc.org/wp-content/uploads/2018/07/Creating-your-theory-of-change1.pdf
+18. *Asset Mapping User Guide: A Tool for Mobilizing Local Assets and Growing Community Power.* Institute of Museum and Library Services (IMLS), 2022. https://www.imls.gov/sites/default/files/2022-07/tool-asset-mapping-user-guide.pdf

@@ -27,9 +27,18 @@ Our working tiers (3nity practice note):
 | Merger or affiliation | Governance, assets, legal identity | Merger or affiliation agreement; state filings | Both boards; often members and the state |
 
 - **Start with "why."** Name what you want: pooled resources, a stronger policy voice, shared learning, or sustained joint action on a hard problem [2].
+- **Common triggers.** Leaders often start exploring deeper collaboration when an executive transition is coming, demand outgrows capacity, a major revenue source is shifting, a policy change hits operations, they want scale quickly, or they plan to advocate jointly with peers [18].
+- **Three families of options.** One Los Angeles fund groups them as alliances and networks (coalitions, collaboratives, movements, collective impact), shared-service arrangements (co-location, shared staff, a combined back office, fiscal sponsorship), and integrated structures (joint ventures, parent-subsidiary, asset transfers, mergers) [18]. Not every partnership is a merger [18].
 - **Choose the lightest tier that works** (3nity practice note). More integration means more control and more cost to unwind.
+- **A coalition is not always the answer.** It is one tool among several, its success is uncertain, and lead agencies tend to underestimate the work of running one [19] (dated, 2002). Coalitions that coordinate services or advocate together hit more snags than ones formed only to share information [19].
 - **Not merging is a valid outcome.** A negotiation may show that a lighter partnership is the better fit [2].
 - **Faith-aware note** (3nity practice note): congregations often partner with nonprofits for food, housing or tutoring. Settle up front whether religious content is part of the program, who may take part, and how any public funds will be kept separate. Rules for government-funded programs differ; get advice.
+- **Working with houses of worship.** A guide written for police-faith partnerships offers lessons that carry over to any partner [21]:
+  - Treat each congregation as its own case. Two parishes or churches of the same tradition on nearby streets can differ a lot.
+  - Expect several leaders with different views. Do not speak badly of one leader to another, and do not take sides.
+  - The congregation has its own goals for the partnership, such as showing its relevance to the neighborhood. Ask what it hopes to gain.
+  - Ask ahead about customs and calendars, such as days of worship or rest, dress, and seating.
+  - Trust takes time and cannot be forced. After a painful local event, start by listening.
 
 ## 2. Vetting a partner
 
@@ -46,6 +55,14 @@ Criteria we score (our own structure for the `partner-vetting-scorecard` skill):
 - **Leadership commitment.** Someone with authority must be at the table [4].
 - **Data and privacy practices** if client information will be shared (3nity practice note).
 - **Equity of the relationship** (3nity practice note). Will a smaller or community-led partner get fair credit, fair funding and a real voice?
+
+**Sort partners by depth first.** A school-partnership guide separates *strategic partners*, who serve people directly over months, may share data and need a written agreement and evaluation, from *community supporters*, who drop off supplies or give a one-time talk and need little paperwork [22] (dated, 2016). Before drafting anything, each side should name its non-negotiables. If those cannot be met, the fit is probably wrong, and saying no is fine [22].
+
+**When the partners differ greatly in size or power** [20]:
+- Name the power gap openly and look for ways to narrow it. Large agencies often have lawyers and contract staff; a small community group may have one or two people covering admin, HR and the front desk.
+- Government-style requirements (audits, complex data, long payment cycles, frequent reports) can swamp a small partner. Keep reporting to what is truly needed and pay for the admin time you ask for.
+- Ask what the partner needs rather than assuming. A trusted person who already knows both sides can speed up trust.
+- Value what the smaller partner brings: relationships, credibility and reach with people the larger institution does not reach.
 
 Red flags (3nity practice note): late or missing filings; reluctance to share basic documents; one partner taking all the credit or funding; no named decision-maker; a history of partnerships ending in dispute.
 
@@ -72,16 +89,44 @@ Contents to cover (our own grouping, drawn from several templates [4][5][6]):
 - **Dispute resolution**, such as a staged process of talking, then mediation [5].
 - **Exit and wind-down**: notice period, what happens to shared assets, funds, data and participants.
 
+**When one partner pays another (lead agency and sub-partner).** A sample agreement between two community groups shows clauses worth discussing with counsel [23]:
+- The lead agency passes funder rules down to the partner, and the partner supplies the reports those funders require.
+- Payment follows an invoice schedule and can depend on meeting mid-year and year-end outcome goals.
+- Either side can renegotiate or end the agreement if a key funder cuts or stops its grant.
+- The partner is an independent contractor, not an employee or agent, and manages its own staff.
+- The partner carries its own insurance, names the lead agency as an additional insured, and provides certificates. Coverage amounts are set by counsel and the insurer, not by this file.
+- Non-discrimination, no assignment without the other side's consent, and changes only in writing.
+
+**When the partner is a public body** (a school district, city or county agency): approvals may need one or more board meetings on a fixed calendar, which can add weeks. Start early, do not begin services before approval, write any data sharing into the agreement, and expect to renew each year [22].
+
+**Contracts with health plans and providers.** Health care organizations increasingly pay community groups for social care such as food, housing help and transportation [24]. Points for the community partner [24]:
+- Know your fully loaded cost per unit of service, including overhead, before you negotiate. Grant-funded groups often have never calculated it.
+- Payment should at least cover the cost of the service plus a fair share of admin and development costs.
+- Fit the payment method to your experience. In a pilot, billing by invoice may be safer than per-person claims.
+- Be careful about taking on downside financial risk with small budgets and thin reserves.
+- Community care hubs can contract, bill, handle compliance and report data on behalf of a network of smaller groups.
+- Health care rules on billing and spending are technical; get advice before signing.
+
 ## 4. Governance and exit
 
 - Each partner should send people who have, or can quickly reach, decision-making authority [4].
 - Write down agreements as you go. Minutes of every negotiation meeting become essential later [2].
 - **Plan the exit at the start** (3nity practice note). Most partnerships end. Agree in advance how participants will be handed off and how shared funds and records will be divided.
-- **Review on a schedule** (3nity practice note). Hold an annual check-in on goals, workload balance and results. Renew, revise or wind down on purpose rather than by drift.
+- **Name a point person on each side** so the partner always knows whom to call [22].
+- **Review on a schedule** (3nity practice note). Hold an annual check-in on goals, workload balance and results. Renew, revise or wind down on purpose rather than by drift. A mid-year check against the outcomes written in the agreement catches problems while there is still time to fix them [22].
+- **Plan for the partnership's own sustainability.** A guide for multi-sector partnerships names seven areas to sustain: community and partner relationships, funding, shared governance, staffing, ongoing assessment and improvement, strategic communications, and policy [25]. Pick only a few top priorities in each area, link them to the shared logic model, and revisit them on a regular rhythm such as quarterly [25].
+- **Funding and governance cues** [25]: some money the partnership can spend at its own discretion, budgets coordinated across partners, a formal leadership structure, written agreements, and a succession plan for the partnership's leaders.
 
 ## 5. Collective impact
 
 Collective impact, set out by John Kania and Mark Kramer in the *Stanford Social Innovation Review* (2011), is a framework for cross-sector work on entrenched problems. It rests on a common agenda, shared measurement, mutually reinforcing activities, continuous communication and a dedicated backbone organization [7]. A backbone needs its own staff to facilitate, manage data and communications, and keep the effort going [7][8]. FSG's feasibility framework stresses that collective impact is not the answer to every problem. A community should first test whether the problem, the actors and the readiness are there [9].
+
+**What a backbone does.** An FSG study of six backbone organizations found six common activities: guiding vision and strategy, supporting aligned activities, setting up shared measurement, building public will, advancing policy, and mobilizing funding [27] (dated, 2012). Early on, backbones focus on the first three, inward-facing activities; the outward-facing work tends to grow later [27].
+
+**How backbone leadership differs.** The Collective Impact Forum describes three shifts: from setting a vision to helping the network agree on a common result; from program results to population results; and from centering one organization to aligning a network [26]. It warns of two ways efforts drift [26]:
+- *Losing the "collective":* backbone staff find network decisions slow and start deciding alone.
+- *Losing the "impact":* goals shrink to fit partners' existing programs, and outcomes turn into activity counts.
+A short yes/no screen tied to the common agenda helps the network decline new work that would dilute it [26]. The guide also names six backbone skill sets (results-based, equity-focused, political savvy, project management, inclusive culture, adaptive leadership); see the source for detail [26].
 
 Practical note (3nity practice note): a small nonprofit is usually a participant, not the backbone. Before joining, ask what data you will be asked to report and how much staff time meetings will take.
 
@@ -120,6 +165,8 @@ Practical note (3nity practice note): a small nonprofit is usually a participant
 - A merger can take the form of one corporation dissolving into a surviving one, or all of them combining into a new entity. Lighter structures, such as a parent-subsidiary, are also options [2].
 - Approaching a merger in phases leaves time for careful due diligence and lets funders support each step [15].
 - Culture matters as much as structure. Mission, vision and culture alignment are central conditions for a merger that works [15][2].
+- **Timeline and help.** One fund advises against rushing; its partnership processes have run about 6 to 24 months depending on complexity [18]. In its own reporting, 99% of its grantee partners said a neutral outside facilitator was critical to exploring a partnership (NSI Fund, 2024; self-reported by grantees) [18]. Line up legal counsel early so it is ready when needed [18].
+- **What helps restructuring succeed.** In a 2000 Chapin Hall survey of 192 social service and cultural nonprofits (self-selected, so likely tilted toward good experiences), the factors most often rated important were a staff or board champion (80%), good past partnering experience (74%), board support (73%), a risk-taking or growth mindset (70%) and positive board-executive relations (64%); foundation money to plan was rated least important (32%) [28] (dated, 2000). Respondents more often cited efficiency and competition than funder pressure as motives, and many named an executive's departure as the spark [28].
 
 **Due diligence areas** (our own grouping, informed by [16][15]):
 - **Corporate and governance**: articles, bylaws, board roster, minutes, subsidiaries and affiliates.
@@ -158,3 +205,14 @@ Faith-aware note (3nity practice note): church mergers and affiliations may also
 15. *Nonprofit Mergers: Supporting Organizational Resilience and Effectiveness.* Walton Family Foundation, November 2024. https://static.waltonfamilyfoundation.org/b1/17/671dbec845d4a429f7873929e464/wff-nonprofitmergermemo-final.pdf
 16. Erin Gloeckner, *Nonprofit Mergers* (webinar handout). Nonprofit Risk Management Center, 2014 (dated). https://nonprofitrisk.org/wp-content/uploads/2020/06/Nonprofit-Mergers-Webinar-HANDOUT.pdf
 17. *Mergers and Consolidations of Not-for-Profit Corporations.* New York State Office of the Attorney General, Charities Bureau. https://ag.ny.gov/sites/default/files/publications/mergers_and_consolidations.pdf
+18. *Collaboration Guide: What Is Sustained Collaboration and Why Do Nonprofit Leaders Pursue It?* NSI Fund (Los Angeles), 2024. https://nsifund.org/wp-content/uploads/2024/09/Final-Collaboration-Guide-2024.pdf
+19. Larry Cohen, Nancy Baer and Pam Satterwhite, *Developing Effective Coalitions: An Eight Step Guide.* Prevention Institute, 2002 (dated). https://www.ncfrp.org/wp-content/uploads/Tools-DevelopEffectiveCoalitions.pdf
+20. *Meaningfully Partnering with Harm Reduction Organizations and Other Community-based Organizations That Serve People Who Use Drugs.* National Council for Mental Wellbeing, 2024. https://www.thenationalcouncil.org/wp-content/uploads/2024/07/Meaningfully-Partnering-Tool.pdf
+21. *Guide to Community Engagement with Faith-Based Partners.* MovementForward, Inc., 2023. https://movementforward.org/wp-content/uploads/2023/05/Faith-Based-Partnership-Guide.pdf
+22. *Guide for Effective School and Community Partnerships.* St. Louis Public Schools Foundation, 2016 (dated). https://tools.sbh4all.org/wp-content/uploads/2022/04/Guide-for-Effective-School-Community-Partnerships.pdf
+23. *CBO-CBO Partnership Agreement Sample* (SparkPoint toolkit). United Way Bay Area, 2023. https://uwba.org/wp-content/uploads/2023/10/2023-SparkPointToolkit-Partner-Agreement-Sample_CBO-CBO.pdf
+24. *Partnerships with Community-based Organizations: Opportunities for Health Plans to Create Value* and *A Health Plan's Guide to Paying CBOs for Social Care.* Partnership to Align Social Care, Aging and Disability Business Institute and Camden Coalition, 2023. https://www.partnership2asc.org/wp-content/uploads/2023/12/Healthcare-Guide-to-Contracting-with-CBOs-Toolkit.pdf
+25. *Understanding and Planning for Sustainability: A Guide for Multi-Sector Community Partnerships Working to Address Social Determinants of Health.* Mathematica, for NACCHO and CDC, 2023. https://www.naccho.org/uploads/downloadable-resources/Sustainability-Planning-Guide_2023-05-09-150857_gsgd.pdf
+26. Dominique Samari and Paul Schmitz, *Backbone Leadership Is Different: The Skills and Mindset Shifts Needed for Collective Impact.* Collective Impact Forum, 2024. https://collectiveimpactforum.org/wp-content/uploads/2024/08/Backbone-Leadership-is-Different.pdf
+27. *Understanding the Value of Backbone Organizations in Collective Impact.* FSG and the Greater Cincinnati Foundation (via *Stanford Social Innovation Review*), 2012 (dated). https://www.graduatetacoma.org/wp-content/uploads/2018/11/Understanding_the_Value_of_Backbone_Organizations.pdf
+28. Amelia Kohm, David La Piana and Heather Gowdy, *Strategic Restructuring: Findings from a Study of Integrations and Alliances Among Nonprofit Social Service and Cultural Organizations in the United States.* Chapin Hall Center for Children, University of Chicago, 2000 (dated). https://knowledgecirclesca.files.wordpress.com/2017/05/strategic-restructuring-alliances-in-nonprofits22.pdf

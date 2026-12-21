@@ -31,6 +31,8 @@ Most nonprofits run some version of these layers. A stack health check lists wha
 
 A CRM selection guide stresses separating what a CRM does from what a donation platform or an email tool does, then deciding which roles one system should cover [7]. NTEN's 2025 survey found 92% of respondents keep data in a cloud-hosted CRM or database staff reach online, while 19% still have data sitting on individual computers [6].
 
+**Inventory and the "accidental techie."** Many small nonprofits rely on a willing staff member, not an IT professional, to solve technology problems; a state association's operations toolkit calls this person the "accidental techie" [16]. The same toolkit recommends a technology inventory listing each item's maker, model, operating system, user, purchase date and purpose, plus a log of each fault and its fix [16]. In a stack health check, a missing inventory and a single informal helper are both Emerging-stage signals (3nity practice note).
+
 ## 2. Stack health factors
 
 Score each factor on the four-stage scale (Emerging, Developing, Established, Leading) used across this plugin (3nity default heuristic).
@@ -43,7 +45,9 @@ Score each factor on the four-stage scale (Emerging, Developing, Established, Le
 - **Security and support.** Each system has MFA available and switched on, vendor support is reachable, and software is still supported by its maker [1][3].
 - **Accessibility and sustainability.** NTEN recommends an accessibility review when choosing any new tool, and planning ahead for ongoing license, maintenance and staff costs [15].
 
-Planning context: a 2022 Tech Impact and TAG resource reported a TechSoup finding that only 52% of nonprofits have the resources needed to carry out their digital strategy [9]. A written technology plan that ties tools to mission goals is the usual fix; that resource offers a template [9].
+Planning context: a 2022 Tech Impact and TAG resource reported a TechSoup finding that only 52% of nonprofits have the resources needed to carry out their digital strategy [9]. A written technology plan that ties tools to mission goals is the usual fix; that resource offers a template [9]. A simpler outline covers the mission, services, current systems and inventory, technology goals, and recommendations from an IT professional [16].
+
+**Policy and documentation inventory.** Kentucky Nonprofit Network's 2019 excellence workbook gives an information and technology checklist that works well as a documentation audit [17]. Its recommended items include: a written technology plan; acceptable-use and security policies; off-site or cloud backup; a business continuity and disaster recovery plan; basic protections on every computer (firewall, virus scanning, passwords, spam filtering); a technology budget that covers maintenance and upgrades; a training plan for staff and volunteers; information security and data-sharing policies; social media policies; software license compliance; procedures for theft and security breaches; and management of laptops and mobile devices [17]. The workbook marks some items, such as records retention and certain health and card-payment rules, as legal requirements where they apply; the legal detail is in `reference/digital-compliance.md`. Score each item as present, outdated (not reviewed in a year or more), or missing (3nity default heuristic).
 
 ## 3. Software selection process and criteria
 
@@ -100,6 +104,8 @@ Review the order form and any online terms the contract links to, since vendors 
 - Yearly: data audit against the data inventory (§8); archive or delete records past their retention period.
 - Written data-entry standards with examples, and one named data owner.
 
+**Map journeys before judging data.** Field completeness only matters for the fields the organization's processes need. Build Consulting's constituent journey mapping approach, which documents each group's path through its whole relationship with the organization, is one named way to find those needs; credit Build Consulting when naming it [21].
+
 NTEN's 2025 research advises training matched to each role rather than one-size-fits-all, since everyone touching data needs a basic grasp of good practice [6].
 
 ## 6. Cybersecurity baseline
@@ -113,7 +119,7 @@ The NIST Cybersecurity Framework's functions (identify, protect, detect, respond
 - **Patching and supported software.** Update all software and devices, including printers and routers, and replace anything the maker no longer supports [1][3].
 - **Device protection.** Endpoint protection, full-disk encryption, and secured Wi-Fi and routers [1][3].
 - **Phishing and social-engineering training**, repeated and paired with simulated tests [3]. A 2019 Microsoft and NTEN report found 59% of nonprofit respondents did no cybersecurity training for staff [2].
-- **Access reviews.** Give each person access only to what their role needs, and review it regularly [3][4]. Remove access on the day someone leaves (3nity practice note).
+- **Access reviews.** Give each person access only to what their role needs, and review it regularly [3][4]. Remove access on the day someone leaves (3nity practice note). The offboarding list should include social media accounts, design tools and shared content storage, with any shared passwords changed and new admins assigned [22].
 - **Payment and wire verification.** Confirm payment or banking changes by phone or in person, not by email alone, to stop business email compromise [3].
 - **Incident response plan.** Who to call, how to contain, who to notify (people affected, law enforcement, insurers, funders), and how to restore; test it [1][2][3]. Notification duties are in `reference/digital-compliance.md`.
 - **Inventory.** A list of devices, software, data and accounts, and a simple network map [3].
@@ -123,7 +129,14 @@ The NIST Cybersecurity Framework's functions (identify, protect, detect, respond
 
 **Context.** A Microsoft-cited 2016 benchmark found even well-resourced nonprofits scored low on data protection maturity [1]. Nonprofits that serve people at risk (survivors, immigrants, activists) face targeted threats and should treat client safety online as part of security [2][4].
 
-Scorecard tiers (3nity default heuristic): **Foundation** (MFA everywhere, password manager, backups tested, updates on, training yearly, offboarding checklist); **Enhanced** (access reviews, encryption, vendor security checks, written and tested incident plan); **Advanced** (outside assessment, monitoring, penetration testing where data is highly sensitive).
+**Continuity and recovery.** Security readiness includes keeping work going when systems, buildings or people are unavailable.
+- *Essential functions.* List the organization's key tasks by department (finance, HR, technology, communications, fundraising, services), set the longest downtime each can tolerate, and plan recovery in that order, starting with tasks that cannot wait a day, such as payroll [18][19]. One continuity worksheet treats a task as essential if it is needed for the mission, other work depends on it, clients rely on it, its loss would cost significant revenue, or law requires it [19].
+- *Losing the network.* For each essential function, record the fallback if IT is down: paper workarounds, working from home or another site, local copies of key records, or deferring the work [19].
+- *Critical records.* Name the most critical records (such as the donor database and financial files), where they are backed up, and who can reach the backups [19]. Keep the continuity plan and contact lists themselves in the cloud so they can be opened from anywhere [18].
+- *Remote work.* Confirm staff can reach email, files and core systems from outside the office [20], and keep written directions for remote email, voicemail and video meetings, plus a way to retrieve needed passwords across the organization (a shared password manager, 3nity practice note) [18].
+- *Backup people.* Name a primary decision-maker and several alternates in order, and do the same for the public spokesperson and for the internal contact method [19]. List IT support among the emergency contacts [19].
+
+Scorecard tiers (3nity default heuristic): **Foundation** (MFA everywhere, password manager, backups tested, updates on, training yearly, offboarding checklist); **Enhanced** (access reviews, encryption, vendor security checks, written and tested incident plan, continuity plan with downtime targets for essential functions); **Advanced** (outside assessment, monitoring, penetration testing where data is highly sensitive).
 
 ## 7. AI readiness and acceptable-use policy
 
@@ -182,6 +195,8 @@ Concepts only; legal duties are in `reference/digital-compliance.md`.
 - Password-change advice in [2] and [3] predates or departs from current NIST guidance; follow NIST.
 - AI frameworks in the corpus [10][11] are from 2023 to 2024 and grantmaker-focused in part; AI tools and vendor terms change quickly.
 - No public church-specific technology or data-protection guidance suitable for citation was found; §9 relies on 3nity practice notes.
+- The operations toolkit [16] is a 2024 edition, but its technology section reads as much older (it mentions fax machines and on-site servers); it is cited only for the inventory and planning ideas.
+- Continuity sources [18][19][20] are written mainly for natural disasters; ransomware and cloud-vendor outages need the same planning but are not covered in depth.
 
 ---
 
@@ -202,3 +217,10 @@ Concepts only; legal duties are in `reference/digital-compliance.md`.
 13. *What Is a Nonprofit CRM? An Introductory Guide.* CharityEngine, undated. https://21030860.fs1.hubspotusercontent-na1.net/hubfs/21030860/Introductory%20Guide%20to%20a%20Nonprofit%20CRM/CE-WhatIsANonprofitCRM.pdf
 14. *Twenty Years of Congregational Change: The 2020 Faith Communities Today Overview.* Faith Communities Today, Hartford Institute for Religion Research, 2020. Publisher site: https://faithcommunitiestoday.org/ (exact PDF URL not recorded in the 3nity corpus index).
 15. *Equity Guide for Nonprofit Technology.* NTEN, September 2020. https://word.nten.org/wp-content/uploads/2021/07/NTEN-Equity-Guide-for-Nonprofit-Technology_September_2020_v2.pdf
+16. *Nonprofit Operations Toolkit*, 3rd edition. Montana Nonprofit Association, 2024. https://mtnonprofit.org/wp-content/uploads/2024/12/NonprofitOperationsToolKit3rdEdPub.pdf
+17. *Organizational Planning & Implementation Workbook*, 2nd edition. Kentucky Nonprofit Network, 2019. https://www.kynonprofits.org/sites/default/files/P&P%20workbook_final_0.pdf
+18. Nancy Bacon and Margaret Meps Schulte, *Disaster Planning for Nonprofits: An Action-Oriented Guide with Tools You Can Use*, 2020. https://www.wafarmersmarkettoolkit.org/wp-content/uploads/2021/02/Nonprofit-Disaster-Plan-Guide-v1.pdf
+19. *Nonprofit Business Continuity Plan Worksheet* (based on a UC Santa Barbara continuity template). Southwest Florida coalition (swflcoalition.org), 2025. https://swflcoalition.org/wp-content/uploads/2025/08/Nonprofit-Business-Continuity-COOP-Worksheet.pdf
+20. *Nonprofit Organization Disaster Continuity Plan.* NECHAMA – Jewish Response to Disaster, 2025. https://nechama.org/wp-content/uploads/2025/04/Nonprofit-Organization-Disaster-Continuity-Plan.pdf
+21. Peter Mirus, *Relationships & Constituent Journey Mapping* (presentation). Build Consulting, 2020. https://buildconsulting.com/wp-content/uploads/2020/09/relationships-and-constituent-journey-mapping.pdf
+22. *Social Media Toolkit for Nonprofits.* La Crosse Area Community Foundation, 2025. https://www.lacrosseareafoundation.org/wp-content/uploads/2025/09/Social-Media-Toolkit-La-Crosse-Area-Community-Foundation.pdf

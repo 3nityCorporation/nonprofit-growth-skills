@@ -19,7 +19,7 @@ How to read it:
 Several guides split succession work into three parts [1][2]. In our words:
 - **Emergency (unplanned) succession:** Who runs the organization tomorrow if the leader is suddenly gone, for weeks or for good. The aim is continuity of signing authority, payroll, funder contact and daily decisions [1][4].
 - **Planned or departure-defined succession:** A known exit (retirement, a new job, a set end date). The board uses the lead time to decide what the next leader must be able to do, based on where the organization is heading, not on copying the current leader [1].
-- **Ongoing leadership development:** Growing people at several levels so that the bench is deep before any exit [1][7].
+- **Ongoing leadership development:** Growing people at several levels so that the bench is deep before any exit [1][7]. Bridgespan's low-cost approach has four steps: agree on core and leadership competencies tied to strategy, co-create development plans with emerging leaders, hold regular development conversations between managers and staff, and build these tools into existing hiring, review and promotion systems [19]. See `organizational-health.md`, domain 3, for more.
 
 ### Why it matters
 - In a national survey cited by Haile (2020), 67% of CEOs said they planned to leave within five years, and 27% of organizations had a written succession plan; among nonprofits under $1 million, only 17% did [1]. The underlying survey year is not given in the guide, so treat these as indicative.
@@ -59,6 +59,10 @@ Quick key-person map (3nity practice note): list the 10 most critical tasks and 
 - Boards often fail to reset expectations after a strong, entrepreneurial leader, which can lead to short tenures for the next leader. An interim can help [2].
 - If the founder stays involved, keep the role short (one guide suggests about three to four months), public-facing and clearly secondary to the new leader; a non-voting board seat without special powers is one option [2].
 - Founders and long-serving leaders can get "stuck" unless the plan honors their legacy while moving the organization on [6].
+
+### A transition can open partnership options
+- An upcoming executive transition is one of the most common reasons leaders start exploring a deeper collaboration or merger [21]. In a 2000 study, many nonprofits that restructured named an executive's retirement or resignation as the spark (dated, 2000) [22].
+- When a chief executive leaves, the board can add "partner, share services or merge" to its list of options alongside "hire" (3nity practice note). Use an interim leader to buy time for that conversation, and see the partnerships file in the `nonprofit-programs-partnerships` plugin.
 
 ### Pastor and ministry succession (faith note)
 - Some faith-based ministries must plan succession away from the founding religious leadership, and some orders and denominations have set processes for handing over sponsorship [9] (2010, dated).
@@ -124,7 +128,9 @@ Sources rarely give size thresholds for adding roles. Except where cited, the ba
 - **Federal audit (US):** The source (2022) says no federal rule requires an independent audit unless a nonprofit spends $750,000 or more in federal funds in a year, and that 26 states have their own audit requirements in some cases [16]. (3nity practice note: the federal Uniform Guidance was revised in 2024 and raised this threshold to $1,000,000 for fiscal years beginning on or after October 1, 2024. Confirm the current figure in 2 CFR 200.501 and check state rules and funder terms.)
 - **Share before you hire.** Shared services, shared staff and access to outside experts can give smaller groups finance, HR and IT skill they could not afford alone [17]. Fractional and outsourced roles are often the right first step. (3nity practice note on "first step.")
 - **Restructure the staffing plan to fit the program plan,** with a funding plan for any new roles [18].
+- **Shared staffing and back offices are concrete options.** Examples include borrowing a partner's grant-compliance staff time under an agreement, or several small groups sharing one accounting function and its software [21].
 - **Leadership development has to scale too.** As the team grows, the chief executive should build the senior team and use HR resources on purpose, with board engagement [7].
+- **Form the senior team on purpose.** A chief executive should decide whether an executive team is needed and who sits on it; many larger nonprofits end up with two leadership teams for different kinds of work [20]. Signs the team is needed: frequent high-stakes, cross-department issues and a chief executive stretched too thin [20].
 
 ### Sequencing (3nity practice note)
 1. Fix finance basics first (timely books, reserve policy). Growth on weak books multiplies risk.
@@ -155,3 +161,7 @@ Sources rarely give size thresholds for adding roles. Except where cited, the ba
 16. *A One-Hour Compliance Crash Course for Nonprofits* (conference slides). North Carolina Center for Nonprofits, 2022. https://conference.ncnonprofits.org/wp-content/uploads/2022/11/Nonprofit-Legal-Compliace-Overview-2022.pdf
 17. *Capacity Building in the Non-Profit Sector: Priority Framework.* McCune Charitable Foundation (New Mexico), 2021. https://nmmccune.org/wp-content/uploads/2021/03/Capacity-Building-in-the-Non-profit-Sector-Priority-Framework-2021.pdf
 18. Catie Bitzan Amundsen, "Building Nonprofit Resilience: Responding to Early Signs of Stress." Lathrop GPM, November 2022. https://www.lathropgpm.com/insights/building-nonprofit-resilience-responding-to-early-signs-of-stress/pdf
+19. *Nonprofit Leadership Development Toolkit.* The Bridgespan Group (undated). https://www.bridgespan.org/getmedia/ae086bad-a941-41bc-923d-85f4a5f5da26/nonprofit-leadership-development-toolkit.pdf
+20. *Executive Team Effectiveness Toolkit.* The Bridgespan Group (undated). https://www.bridgespan.org/getmedia/0b37b1c0-52cc-4627-a2ed-68474adea304/executive-team-effectiveness-toolkit-download.pdf
+21. *Collaboration Guide: What Is Sustained Collaboration and Why Do Nonprofit Leaders Pursue It?* NSI Fund (Los Angeles), 2024. https://nsifund.org/wp-content/uploads/2024/09/Final-Collaboration-Guide-2024.pdf
+22. Amelia Kohm, David La Piana and Heather Gowdy, *Strategic Restructuring: Findings from a Study of Integrations and Alliances Among Nonprofit Social Service and Cultural Organizations in the United States.* Chapin Hall Center for Children, University of Chicago, 2000 (dated). https://knowledgecirclesca.files.wordpress.com/2017/05/strategic-restructuring-alliances-in-nonprofits22.pdf

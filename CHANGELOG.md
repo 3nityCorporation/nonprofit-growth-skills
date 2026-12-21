@@ -2,6 +2,15 @@
 
 This is an ongoing research and development project. Versions below 1.0 may change skill behavior, file layout and the org-context schema between releases.
 
+## 0.5.0 — 2026-12-21
+- **Source coverage pass.** Every document in 3nity's research library not yet cited in a knowledge file (980 documents) was reviewed. 182 of them were distilled into 22 knowledge files, in 3nity's own words with numbered sources, adding about 970 lines.
+- Topics now covered for the first time:
+  - human services, youth and education, and environment programs, in a new "Sector notes" section of `program-evaluation.md`;
+  - continuity of operations, crisis communications, insurance review, and investment and endowment oversight;
+  - planned giving, gift acceptance, member retention for churches, and museum insurance, store and digital work.
+- Sources that conflicted with the dated reference files were left out. Examples: an unofficial lobbying "safe level", and a source treating partial candidate support as allowed.
+- Knowledge-file versions bumped. No skill behavior changed.
+
 ## 0.4.1 — 2026-12-21
 - **Safety first (house rule 13):** if a user describes suspected abuse or someone in danger, the skill stops and tells them to contact protective services or the police now. Reporting never waits for counsel, the insurer or the skill.
 - **Personal data (house rule 12):** skills work from counts, roles and IDs, and don't ask for or repeat personal details.

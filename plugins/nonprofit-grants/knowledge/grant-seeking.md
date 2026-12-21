@@ -26,7 +26,10 @@ Most grant money comes from two broad sectors: private funders (foundations and 
 | Corporate foundation or giving program | A company's foundation or direct giving budget. | Tends to fund where the company does business, especially where the project connects to its business [1]. Private funders may welcome recognition such as logos and public thanks [2]. | Local employee or customer link, visibility, volunteer opportunities and a short, clear request. |
 | Government (federal, state, local) | Public agencies that issue funding notices (RFP, NOFA, NOFO). Federal money often flows through states to local groups [1]. | Formal competitions scored by peer reviewers against published criteria with point values [7]. Applications that miss a deadline or a mandatory requirement can be screened out unread [9]. | Exact compliance with instructions, measurable objectives, performance data and financial systems that can handle public money [1][7]. Do not offer marketing recognition to government funders [2]. |
 | Donor-advised fund (DAF) | An account at a sponsoring charity. The donor recommends grants; the sponsor approves and pays them [16]. | One person or family recommends, the sponsor checks eligibility. Grants may come without the donor's name [16]. | An easy way to give, a clear legal name and EIN on your site, and the same stewardship as an individual donor. |
+| Giving circle | Friends, family or members who pool money and decide together where to give it [21]. | Members review a short list of nonprofits (name, mission, programs, sometimes budget) and decide by discussion and vote, often in one meeting [21]. | A clear, short description of your mission and programs that a volunteer can present, and a way to give easily, including through a donor-advised fund [21]. |
 | Faith-based funder | Denominations, umbrella religious bodies and faith-based foundations [17]. | Often relationship-based and tied to the sponsoring faith community's own giving system [17]. | See section 10. |
+
+Public agencies such as park and recreation departments can often reach foundations only through a partner nonprofit, parks foundation or friends group, since many foundations require proof of charitable status [22].
 
 (3nity practice note) Ask the user which type each prospect is before scoring it. The same proposal written for a family foundation and a federal agency should look very different.
 
@@ -41,6 +44,7 @@ Funders look for groups with a clear mission, concrete project plans, sound fina
 - For federal grants, an active SAM.gov registration and Unique Entity ID; Grants.gov rejects applicants whose registration is missing or expired [9][8]. For the verified steps, see `reference/federal-grants.md` section 9.
 - State charitable solicitation registration where the state requires it. See `reference/state-solicitation.md`.
 - Good standing with the state where the organization is incorporated (rules vary by state).
+- **No status yet? Consider fiscal sponsorship.** A project can run under an existing charity that receives grants and gifts for it. Public Counsel's 2021 guide notes the trade-offs: the sponsor keeps discretion and control over the funds, funders should be told so, and donations are made payable to the sponsor for the project. A written agreement should set the scope of work, the fee and how either side can end the relationship [20]. It reports fees typically run 5 to 15 percent of funds collected, higher when the sponsor also handles payroll or accounting (Public Counsel, 2021) [20]. Compare that with the cost of running a separate nonprofit (3nity practice note).
 
 **Financials**
 - Current organizational budget, recent financial statements, and an audit or review if one exists. Many funders hope for audited statements, but small or new groups can offer financial statements for at least the last year instead [1].
@@ -219,6 +223,10 @@ A grant is not free money; it means more work and a promise to deliver [5]. Conf
 
 For budget tracking, allowable costs, documentation, reporting calendars, modifications and closeout, see the `nonprofit-finance-compliance` plugin (skills `grant-compliance-audit` and `grants-calendar-and-portfolio-risk`). For federal thresholds and rules, see `reference/federal-grants.md`.
 
+**Final reports.** A community foundation's 2020 final-report template shows what many funders check at the end: an officer approves the report and certifies its accuracy; funds were used only for approved purposes; budget variances stayed among approved line items; every expense ties to a bank account in the grantee's name, with documentation; the same costs were not also charged to a government program; and unspent funds, with any earnings on them, go back to the funder [23]. Prepare for these questions from the first day of the grant (3nity practice note).
+
+**Plan sustainability early.** The Wallace Foundation's 2023 facilitation guide, written for summer learning programs, treats sustainability as more than replacement money. It asks teams to seek verbal, in-kind, operational, policy and funding support from leaders and partners, and to assess the program, the organization and community, and the policy and funding context. It recommends a planning process of three months to a year, with about six months as the ideal [24]. Start before the grant's final year (3nity practice note).
+
 (3nity practice note) Save the final proposal, budget, award letter and every report in one place. The next proposal to the same funder starts from them.
 
 ---
@@ -244,3 +252,8 @@ For budget tracking, allowable costs, documentation, reporting calendars, modifi
 17. *Guidance for Faith-Based Organizations on Fundraising and Support Strategies.* Faith and Organizations Project, University of Maryland, 2010 (dated). https://sp2.upenn.edu/wp-content/uploads/2018/03/Strategies-Fundraising-nopix.pdf
 18. *FY24 Multi-Donor Food Security Equity Impact Fund Report.* Feeding America, 2024. https://www.feedingamerica.org/sites/default/files/2024-02/FY24_Multi-Donor%20Food%20Security%20Equity%20Impact%20Fund%20Report.pdf
 19. Trust-Based Philanthropy Project (website; named only, not reviewed for this file). https://www.trustbasedphilanthropy.org/
+20. *Fiscal Sponsorship: An Alternative to Forming a Nonprofit 501(c)(3) Corporation.* Public Counsel, July 2021. https://publiccounsel.org/wp-content/uploads/2021/12/Fiscal-Sponsorship-An-Alternative-To-Forming-a-Corporation.pdf
+21. *Friends and Family Giving Circle Toolkit.* Rose Community Foundation, 2023. https://rcfdenver.org/wp-content/uploads/2023/11/Giving-Circle-Toolkit-Guide.pdf
+22. *Park and Recreation Professionals' Guide to Fundraising.* National Recreation and Park Association (NRPA). https://www.nrpa.org/contentassets/a867f5d151c2404ba5f4510bd83abdd6/nrpa-fundraising-guide.pdf
+23. *Nonprofit Support Grants Final Report Template.* The Miami Foundation, 2020. https://miamifoundation.org/wp-content/uploads/2020/11/Nonprofit-Support-Grants-Final-Report-Template.pdf
+24. *Facilitation Guide for Sustainability Planning Tools* (Summer Learning Toolkit). The Wallace Foundation, 2023. https://wallacefoundation.org/sites/default/files/2023-08/sustainability-planning-facilitation-guide.pdf

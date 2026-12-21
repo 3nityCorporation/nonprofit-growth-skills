@@ -18,6 +18,8 @@ How to read it:
 
 - A nonprofit museum exists to serve the public, and its own mission statement is the main yardstick for judging it [1]. Two museums with the same programs can rate very differently if one promises local service and the other promises world-class scholarship [1].
 - The American Alliance of Museums (AAM) Code of Ethics frames governance, collections and programs as obligations held in trust for the public [2]. AAM's *National Standards and Best Practices for U.S. Museums* is the field's main standards text [1]. Name and cite these; do not paraphrase them at length.
+- AAM's own talking points treat selling collection items to pay operating costs, whether for the museum or for a parent body such as a city or university, as a breach of field ethics that can put accreditation at risk [40]. The exact proceeds rule is in `reference/revenue-church-museum.md`; do not restate it.
+- Governance questions the art museum directors' association flags for board and director to work through together include who oversees the audit, real or apparent board conflicts of interest, how openly executive pay is disclosed, and trustee terms and term limits [39]. Campus museums often have advisory boards focused on advocacy and fundraising rather than governance, so ask who actually holds fiduciary authority [39].
 - AAM's guidance for new museums points to a small set of "core documents" as the base layer of professional practice [4]. The skills check whether each exists, is board-approved, and is current. The verified list is in `reference/revenue-church-museum.md`.
 - Planning documents should agree with one another. A disaster plan, collections policy and institutional plan that contradict each other are a finding in their own right [5][6].
 - Scale the standard to the museum. A small volunteer-run historic house and a large research museum can both meet the standards in very different ways [1]. (3nity practice note: always ask about size, staffing and collection scope before scoring anything.)
@@ -43,6 +45,12 @@ Planning notes:
 - Small museums can do lightweight strategic planning with a short, staged process run by staff and board together. The AASLH technical leaflet on DIY planning describes one such approach [24].
 - (3nity practice note) Score each domain on three levels: "in place and used," "on paper only," or "missing." Do not add a score that hides which domain failed.
 
+Community relevance notes:
+- AASLH's field services group sees many history organizations assume others already value their work. Its leaflet argues relevance has to be shown, audience by audience, starting with two-way conversation [41].
+- Each audience needs its own message about what the museum does for them. The leaflet works through educators, neighbors, community leaders and donors as examples [41].
+- With schools, relevance means helping teachers meet the content and skill standards they are judged on, fitting their schedules, and lowering cost and transport barriers (for example, help finding bus funds, or taking programs into classrooms) [41]. Avoid duplicating a program a nearby organization already runs well [41].
+- (3nity practice note) For the community engagement domain, ask when the museum last asked a teacher, neighbor or local leader what would help them, not just when it last sent a mailing.
+
 ## 3. Collections management policy
 
 A collections management policy (CMP) is the board's written rulebook for what the museum collects, how it cares for it, and how it lets things go. The three published CMPs in our sources differ in length and style, but each covers the same core ground [28]. A review should check for each topic below. (Our order and grouping, not any one source's.)
@@ -50,7 +58,7 @@ A collections management policy (CMP) is the board's written rulebook for what t
 1. **Purpose and scope.** How the collection serves the mission. What the museum does and does not collect. Whether there are separate categories (permanent, education/hands-on, archival, study).
 2. **Authority.** Who may accept, lend, borrow and deaccession, and which decisions need a board vote. Who writes and approves changes to the policy.
 3. **Acquisitions.** Criteria for mission fit, condition, ability to care for the item, and clear title. How gifts, purchases, bequests and field collecting are handled. Whether the museum accepts items with donor restrictions, and on what terms.
-4. **Ownership and provenance.** Checking that the donor or seller can pass legal title. Extra review for higher-risk categories such as archaeological material, items that may have been looted or wrongly taken, wildlife specimens, and Native American cultural items. Legal tests sit in `reference/revenue-church-museum.md`.
+4. **Ownership and provenance.** Checking that the donor or seller can pass legal title. Extra review for higher-risk categories such as archaeological material, items that may have been looted or wrongly taken, wildlife specimens, and Native American cultural items. AAM has issue-specific best practices on archaeological material and ancient art, objects unlawfully taken in the Nazi era, lending to non-museum bodies, and showing borrowed objects [40]; name them, do not restate them. Legal tests sit in `reference/revenue-church-museum.md`.
 5. **Loans in and out.** Who approves. What a borrower must show (often a standard facility report, condition reports, insurance, and a courier when needed) [28]. Loan length, renewal and how to handle old or "permanent" loans and found-in-collection items.
 6. **Deaccessioning and disposal.** Valid reasons, the review steps, who approves, how items leave, and how records are kept (see the process below).
 7. **Documentation.** What records exist for every object and who keeps them (Section 4).
@@ -133,6 +141,15 @@ AAM expects every museum to have a written plan covering staff, visitors and col
 - (3nity practice note) Ask when the last real drill happened. "We have a plan" with no drill in three years scores as "on paper only."
 - (3nity practice note) Build relationships with local fire departments and nearby museums before an emergency. Invite responders to tour the building [5].
 
+**Insurance.** Insurance backs up risk management; it does not replace it [38]. Points an assessment can check (drawing on [38]):
+- The two main families are property and liability cover. A museum with a building, a historic structure, a collection, loans, or food and retail sales may need some cover from specialist carriers rather than one package.
+- Know which kind of intermediary the museum uses: an agent tied to one insurer, an independent agent placing with several, or a broker acting for the client. They owe loyalty to different parties, and only agents can usually bind extra cover quickly (for a special event or an incoming loan). Ask about the carrier's financial-strength rating.
+- Good records lower risk in an underwriter's eyes. An up-to-date inventory and the findings of an outside assessment such as CAP or MAP help show the museum is well run.
+- Collections can be insured under commercial property or under a specialist fine arts (inland marine) policy. Read the valuation method (blanket, scheduled or fair market value), exclusions and warranties closely. Poor collections care or a lapse in required conditions can void cover.
+- Collections losses are rare but can be severe, which shapes premiums. Historic buildings may qualify for specialist historic-property programs.
+- Loans need "wall to wall" or "nail to nail" cover from removal through transit to installation and back, and lenders can be added to the museum's policy.
+- (3nity practice note) Ask when the policies were last reviewed against the current inventory and loan list. Coverage amounts, legal liability rules and volunteer protections vary by state; see `reference/employment.md` for the volunteer-protection basics and qualified counsel or a broker for the rest.
+
 ## 7. Visitor access
 
 Access means removing barriers that keep people from visiting, understanding and enjoying the museum. The Smithsonian's accessible exhibition guidelines argue that designs made for people with disabilities end up serving almost every visitor [16]. Legal duties under the ADA and related laws are not stated here; the ADA National Network and the federal ADA site are the usual starting points for museums [17].
@@ -148,6 +165,11 @@ The `museum-visitor-access-audit` skill checks seven kinds of access (3nity prac
 
 Notes:
 - Ask what feedback the museum has gathered from disabled visitors and community groups. Lived experience beats a checklist (3nity practice note).
+- Disabled adults are an under-served audience. A University of Michigan working paper, citing the NEA's 2012 arts participation survey, reports that about 21% of all adults but only 11% of adults with disabilities visited an art museum or gallery that year (dated, 2012) [35].
+- Common program models from that paper [35]: pre-visit social stories and visual guides; sensory-friendly hours with early opening, lower sound and light, quiet rooms and sensory maps; sensory kits at the front desk (ear defenders, picture communication boards); touch tours; and discussion-based programs for people living with dementia and their caregivers.
+- Work "with, not for." The paper's advice is to partner with local disability organizations, have them train staff, and build toward an access advisory committee of disabled people, advocates and staff [35]. Regional museum access consortia let small museums share training and ideas [35].
+- Plain-language labels are an access tool as much as a style choice. Smithsonian guidance aims exhibit text at roughly an eighth-grade reading level, which it frames as readability, not "dumbing down" [30].
+- Second languages: one large art museum found most visitors with English as a second language could use English-only materials, and so translates titles and headers for select exhibitions while offering full translated text in print [31]. (3nity practice note) Base the choice on who actually lives nearby, not on a fixed rule.
 - Frame access work as barrier removal and fair process for everyone. Do not set demographic quotas (3nity practice note).
 - (3nity practice note) Score quick, low-cost fixes separately from capital projects so a small museum can act at once.
 
@@ -178,6 +200,12 @@ Membership trades a yearly fee for benefits and belonging. It is both earned rev
 - (3nity practice note) The diagnostic needs, at minimum: active members by level, new and renewed members by month, first-year and overall renewal rate, lapsed count, average dues, and upgrade rate. Never invent these; ask for them.
 - (3nity practice note) Link membership records to the donor database so upgrades to giving can be seen.
 
+**From member to donor.** A 2018 Philadelphia study of arts and culture donors drew out themes that apply to member upgrades [44]:
+- People give to causes they care about most (often education, faith, human services, justice), and many don't see how culture connects to those causes. Show the link.
+- Donors are not one group. Generation, race, gender and sexual orientation shape what they care about and how they like to engage.
+- Engagement beyond the gift (time, expertise, personal relationships) matters, especially to wealthier and younger donors.
+- Donors look for strong leadership and sound, open finances before they invest.
+
 ## 9. Exhibition operations
 
 **Development phases.** Smithsonian Exhibits describes a staged path from early concept through several design phases to fabrication, each with its own content deliverables [21]. Smaller shows can merge phases. Our working outline (3nity practice note):
@@ -192,12 +220,26 @@ Membership trades a yearly fee for benefits and belonging. It is both earned rev
 **Budget.** Cover design, fabrication, mounts, graphics, media, shipping and crating, insurance, courier costs, conservation, installation labor, programs, marketing, evaluation, and a contingency [22]. (3nity default heuristic: hold back 10 to 15% for contingency.)
 
 **Schedule.** Work back from the opening date. Loan requests and grant deadlines usually set the critical path (3nity practice note). Build in label proofing and a dry run.
+- One large museum's published process shows the shape of a text schedule: an early budget meeting where every element that will cost money must be raised (items left out then rarely get funded later), draft text due several months before opening, an education review of drafts, then up to three rounds of gallery proofs [31]. Smaller museums can compress the timing, but keep the order.
+- (3nity practice note) For a small museum, ask whether the budget conversation happened before design started, and whether anyone other than the author reads the labels before they are printed.
 
 **Loans.** Lenders often want a standard facility report, insurance, condition reports and sometimes a courier [28]. Start loan requests early.
 
 **Evaluation.** Common types are front-end (before development), formative (during, to test ideas and prototypes) and summative (after opening) [23][22]. Evaluation can be small and cheap; patterns often appear after a modest number of responses [23]. Tie each exhibition goal to a measure set at the start [22].
+- AASLH's guide to "thinking evaluatively" treats evaluation as a habit of bringing the visitor's view into every stage, not a grade handed out at the end [32]. Write down agreed, measurable outcomes first; teams often find they hold different, unstated goals [32]. Catching a problem before fabrication or printing is far cheaper than fixing it after [32].
+- Watch what visitors do, not only what they say. In a family-learning study at a history museum, families said they preferred one kind of label, but staff observed far more family conversation at a different kind (labels posing a question from the past) [32].
+- (3nity practice note) If a museum has never evaluated anything, start with a few dozen short intercept conversations or observations at one exhibit, and record what changed as a result.
 
-**Labels.** Short, plain, concrete text tied to what visitors can see works best (3nity practice note). See AASLH's leaflet bundle on exhibit planning for label and makeover approaches [25].
+**Labels and interpretive writing.** Smithsonian's guide to interpretive writing for exhibitions sets out 21 guidelines [30]. The main ideas, in our words:
+- Each museum should agree its own maximum lengths for each label type (title, introduction, section, object caption), based on how its visitors behave. The guide points to Beverly Serrell's *Exhibit Labels* for ranges [30]. With a standard in place, going over becomes a deliberate choice.
+- Agree a consistent museum voice (words it uses and avoids, how it frames topics) and set a tone for each exhibition [30].
+- Tell a story. Make each label work on its own, since visitors skip around. Aim to engage, not to cover everything [30].
+- Be concrete and point to something the visitor can actually see. Leave room for visitors' own reactions [30].
+- Write for reading aloud, often to a child. Use active voice, one idea per sentence, and short sentences [30]. Use inclusive language, and don't avoid "you" and "we" [30].
+- Offer several ways in for visitors who are drawn to ideas, people, objects or physical experience. The Smithsonian calls its model for this IPOP [30]; name it, don't reproduce it.
+- Getting buy-in matters as much as writing skill. The guide's case studies show teams using formative testing of draft text to win over curators and leadership [30].
+- An art museum guide adds: keep the art first, encourage close looking, and use headings, timelines and images to break up text [31].
+- See also AASLH's leaflet bundle on exhibit planning for label and makeover approaches [25], and family-friendly techniques such as open questions and shared activities [32].
 
 ## 10. Small museums and historic houses
 
@@ -205,6 +247,10 @@ Membership trades a yearly fee for benefits and belonging. It is both earned rev
 - Scale every standard to the collection and the mission [1].
 - Historic houses face special trade-offs on climate control, visitor wear on floors and furnishings, open displays and security [1]. Rope lines, routes and docent presence often do the work of cases (3nity practice note).
 - Volunteers and docents may run most functions. (3nity practice note) Check for written role descriptions, initial and refresher training, a named supervisor, and a way to thank and retain volunteers. Docent training should cover content, handling rules, emergency roles and inclusive tour practice.
+- Published volunteer and docent handbooks share a common core [47]: the program's purpose and roles; minimum age, background checks and orientation; how hours are logged; dress and conduct; handling visitor complaints, lost children and lost property; volunteer concerns, performance and dismissal; school-program conduct; fire, severe weather, injury and power-loss procedures; and basic museum facts (hours, admission, membership). Some state which volunteers they cannot accept and why, such as supervision limits [47].
+- Docent programs often use an application and interview, a training course ending in a test tour, a set multi-year commitment, monthly availability, continuing education, a leave-of-absence route, and an emeritus status for retirees [47].
+- Front-desk and gallery volunteers are the first and last contact on a visit, and visitors tend to remember how they felt more than what they saw [47]. Practical habits: stand to greet, keep the desk tidy, and know the chain of command [47].
+- (3nity practice note) If a museum has no handbook, the list above is a reasonable table of contents for a first draft. Employment and volunteer-law points belong in `reference/employment.md`, not in the handbook review.
 - (3nity practice note) For an all-volunteer museum, the first three priorities are usually: a board-approved CMP, a location inventory, and a one-page emergency plan with a salvage list.
 
 ## 11. Museum self-assessment programs
@@ -216,6 +262,32 @@ Name and cite these; do not restate their criteria.
 - **AASLH StEPs.** A self-paced standards program for small history organizations (3nity practice note; not in our corpus).
 - **ICOM.** ICOM and UNESCO's *Running a Museum: A Practical Handbook* is a widely used international overview [27]. Cite it for orientation only.
 - (3nity practice note) The `museum-operations-assessment` skill is a quick first look. It does not replace these programs; it helps a museum decide which one to apply for next.
+
+## 12. Finance, earned revenue and grants
+
+Tax rules on store sales, sponsorships, rentals and events are not stated here. See `reference/revenue-church-museum.md` (earned revenue and UBIT) and a qualified adviser.
+
+**Financial model and controls.**
+- Most cultural nonprofits sit between purely donor-funded and purely commercial. Earned income covers part of the cost and donors fill the gap, often because the people who pay are not the people who benefit (dated, 2012) [45]. Ask which mix the museum is choosing on purpose.
+- National Arts Strategies published a nine-question self-assessment of arts financial management covering strategy, planning and performance tracking (dated, 2003) [46]. Name it; don't restate it.
+- A small museum's written financial policy typically covers board and staff roles, accounting basis, budgets, financial statements, audit, banking, petty cash, receivables and reconciliations [42]. A core control: no one person handles a cash or payment process from start to finish [42].
+- (3nity practice note) Ask for the last two budget-to-actual reports, how admission and donation-box cash is counted and by whom, and who signs off on bank reconciliations.
+
+**Museum store.**
+- The Museum Store Association's Knowledge Standards set out eight skill areas for nonprofit retail, from merchandise planning through strategic management [36]. Name them; don't reproduce the skill lists. Points that matter for an assessment: merchandise ties to the mission and collection, rights are cleared for reproductions, the store layout meets access needs, and store staff can talk about the collection and promote membership [36].
+- A UK retail toolbox for museum shops suggests an objective look at the shop at least once a year (first impressions, cleanliness, stock, link to collections), a SWOT, and a routine of tracking spend per visitor, average transaction value, margin by product line and stock levels [37]. It also suggests a range plan built on themes drawn from the museum's own story [37].
+- (3nity practice note) Compare spend per visitor with nearby peers rather than a national figure. Ask for the numbers; don't invent them.
+
+**Federal museum grants.**
+- For IMLS museum grants, the current Notice of Funding Opportunity is the governing document; use the fiscal year's version and its budget form [43]. Funding ranges, cost-share ratios and allowable-cost rules change; check the notice, not this file.
+- Concepts from IMLS's budget guidance [43]: every budget line, grant-funded or cost share, must be needed for the project, allowable, auditable and incurred in the project period. Cost share can include non-federal gifts and grants and in-kind staff or volunteer time. General operating costs are not allowable in these programs. Program staff offer free counseling calls before applying.
+
+## 13. Digital engagement
+
+- Museums face particular digital challenges: institutions built to refine slowly now need frequent change; digital programs rarely pay for themselves and need grant or sponsor support; collections hold far more content than galleries can show; and curators trained for scholarly writing must learn to write for the public [33].
+- A digital strategy guide from a museum technology firm suggests a short process: research current programs and data, a workshop with senior leaders to agree a vision and objectives, a written strategy they sign off, then implementation and review [33]. It names its own planning canvas; name it, don't reproduce it. Two useful questions: what can we stop doing, and what can others do better (off-the-shelf tools over custom builds) [33].
+- ASTC's 2022 tips for science museums, drawn from its digital engagement inquiry [34]: run two or three digital projects at a time and do them well; balance paid and free content; build accessibility in; grow staff skills and cross-team work; research the online audience, which may differ from on-site visitors; set success measures before launch using built-in analytics; manage digital work as projects; use digital to reach local schools and groups between field trips; treat online offerings as a doorway to the museum; and share lessons with peer museums.
+- (3nity practice note) For a small museum, ask what single digital offer best serves the mission, who maintains it, and how its use is measured. Website access standards are in Section 7.
 
 ---
 
@@ -250,3 +322,21 @@ Name and cite these; do not restate their criteria.
 27. *Running a Museum: A Practical Handbook*. International Council of Museums (ICOM) with UNESCO, 2004.
 28. Published collections management policies reviewed for common topics: Solomon R. Guggenheim Foundation (board-approved December 2024); Buffalo History Museum (October 2022); South Street Seaport Museum (revised May 2019).
 29. *A Guide to the First-Time Accreditation Process*. American Alliance of Museums, rev. April 2014.
+30. *The Smithsonian Institution's Guide to Interpretive Writing for Exhibitions*. Smithsonian Institution, c. 2020.
+31. *Complete Guide to Adult Audience Interpretive Materials: Gallery Texts and Graphics*. J. Paul Getty Museum, 2011. http://go.getty.edu/forms_tools/forms/museum/aaim_completeguide.pdf
+32. *Know Your Audience (and Your Museum)* (Technical Leaflet Bundle 25), including Jill Stein, Marianna Adams and Jessica Luke, *Thinking Evaluatively: A Practical Guide to Integrating the Visitor Voice* (#238, 2007) and *Families First! Rethinking Exhibits to Engage All Ages* (#245, USS Constitution Museum, 2009). American Association for State and Local History.
+33. Alex Morrison, *Digital Strategy for Museums*, 2nd rev. ed. Cogapp, March 2019.
+34. *Digital Engagement for Science Centers and Museums* (top 10 tips from the Digital Engagement Inquiry Project). Association of Science and Technology Centers, 2022.
+35. Caroline Braden, *Welcoming All Visitors: Museums, Accessibility, and Visitors with Disabilities* (Working Papers in Museum Studies, No. 12). University of Michigan Museum Studies Program, 2016. Participation figures cite the National Endowment for the Arts' 2012 Survey of Public Participation in the Arts.
+36. *Knowledge Standards* (DEAI update). Museum Store Association.
+37. *The Retail Toolbox*. Museum Development North West, produced with Quince Retail.
+38. Patricia L. Miller, *Risk Management and Insurance for Nonprofits, Part II* (Technical Bulletin 39). Oklahoma Museums Association, reprinted from Illinois Heritage Association Technical Insert No. 108 (2000), updated 2022.
+39. *Good Governance and Non-Profit Integrity*. Association of Art Museum Directors, June 2006.
+40. *Ethics and Best Practices in Museums* (issue brief). American Alliance of Museums.
+41. *Demonstrating Relevance* (Technical Leaflet #273). American Association for State and Local History, 2016.
+42. *Financial Policies & Procedures*. Museum and Archives of Rockingham County (Rockingham County Historical Society), c. 2023. Published sample policy.
+43. *Preparing a Budget and Budget Justification* (FY25 instructional video script). Institute of Museum and Library Services, Office of Museum Services, 2024.
+44. *Beyond the Check: A Roadmap for Engaging Individual Donors*. Greater Philadelphia Cultural Alliance, 2018. https://www.philaculture.org/sites/default/files/BeyondTheCheck_Longform.pdf
+45. Peter Frumkin, *The New Nature of Money: Financial Flexibility and Sustainability in the Cultural Sector*. National Arts Strategies and RGK Center for Philanthropy and Community Service, University of Texas at Austin, 2012. https://www.artstrategies.org/downloads/TheNewNatureofMoney.pdf
+46. Jim Rosenberg (Russell Willis Taylor, ed.), *Learning from the Community: Effective Financial Management Practices in the Arts*. National Arts Strategies, September 2003. https://www.artstrategies.org/downloads/Effective_Management_Practices_in_the_Arts.pdf
+47. Published volunteer and docent handbooks reviewed for common topics: Albright-Knox Art Gallery Docent Handbook (2016); Hastings Museum Volunteer Handbook (September 2021); Samuel P. Harn Museum of Art Visitor Services Manual (2015).

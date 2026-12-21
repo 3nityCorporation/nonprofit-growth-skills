@@ -94,6 +94,12 @@ Adrian Sargeant's review of the retention research (literature compiled in 2008)
 
 **Larger and restricted gifts.** Send at least one personal report on how the gift is being used, and for multi-year pledges, a report each year [2].
 
+**The four building blocks of donor relations.** ADRP describes donor relations as four linked areas: gift acceptance and management (reviewing gifts and tracking that they are spent as intended), acknowledgment (private thanks and receipts), recognition (public listing, giving societies, events), and reporting on impact, which many call stewardship [21]. A stewardship audit can score each area separately (3nity practice note).
+- **Giving societies and honor rolls.** Decide in writing what counts toward a level: annual or lifetime giving, cash only or pledges too, and how planned gifts and in-kind gifts are treated [21].
+- **Donor walls and signage.** Set listing standards before the wall goes up, and have a policy for what happens when a named space is renovated or torn down, communicated to donors early [21].
+- **Public profiles.** Involve the donor or their family in any publicity about them [21].
+- **Respond to what the donor did.** ADRP sorts donor actions into five kinds: a new gift or pledge, annual giving, lifetime giving milestones, planned gifts, and the designation (endowment, current use or capital). Each can trigger its own stewardship response [21].
+
 **Designing a stewardship journey (3nity practice note).**
 1. List the segments you will treat differently (for example: first-time, repeat, monthly, mid-level, major, lapsed, volunteers who give, church members by giving unit).
 2. For each segment, sketch "a year in the life": what they receive, from whom, and when. Sargeant suggests exactly this exercise [1].
@@ -157,6 +163,16 @@ Mid-level donors give more than typical annual donors but less than your major-g
 
 **Cost.** Network for Good reported a cost to raise a dollar of about $0.15 for major gifts versus $0.35 for direct mail and $0.40 for events [6] (2018; no underlying study cited, so treat as a rule of thumb).
 
+## 7a. Planned giving and legacy societies
+
+A community foundation toolkit makes the case that planned gifts tend to be larger than cash gifts, and that many organizations receive them without ever asking [23].
+- **Start with the board.** A planned giving program costs little to start but takes years to pay off, so set the board's expectations first and consider naming a board member as its champion [23].
+- **First steps.** Update the gift acceptance policy to cover bequests and other planned gifts; commit to mentioning bequests regularly in materials and conversations; and design stewardship for legacy donors [23].
+- **A legacy society.** Name it and announce it; decide on modest benefits such as an annual gathering or recognition at existing events; invite people who already told you about a bequest to be founding members; and recruit a volunteer chair with staff support [23].
+- **Low-cost prompts.** Add reply-card check boxes ("I have included you in my will" / "Tell me how"), a bequest insert, legacy donor stories in newsletters, and a website page with sample language, your full legal name and tax ID [23].
+- **You do not need to be an expert.** Donors have their own advisers. Your job is to say yes warmly and connect them with the right help, which for complex assets may be a community foundation [23]. Do not give tax or legal advice yourself [22].
+- **Count intentions separately.** Record a revocable intention (a will provision) differently from an irrevocable planned gift, and decide how each counts toward giving-society levels [21].
+
 ## 8. Development office structure and metrics by size
 
 The sources give little hard data on staffing by budget size. The table is our starting view (3nity practice note); thresholds are 3nity default heuristics.
@@ -181,6 +197,29 @@ The sources give little hard data on staffing by budget size. The table is our s
 - **Segmentation fields.** Ladder rung, donor type, first-gift date, last-gift date, giving channel, recurring status, interests [8] (3nity practice note on ladder rung).
 - **Interaction logging.** Record visits, calls, event attendance and volunteer activity, not only gifts. Event invitations and responses can show which events appeal to which donors [2].
 - **Monthly data hygiene (3nity practice note).** Merge duplicates, apply address updates, review failed payments, and check that every gift from the past month was thanked.
+
+## 9a. Gift acceptance, gift agreements and naming
+
+**Is it a gift?** ADRP's 2017 practice guide asks organizations to tell gifts apart from grants and contracts. A gift asks nothing back beyond honoring the donor's stated purpose. A private grant may come with audit rights, a set scope of work, required reports or a duty to return unspent funds. A contract buys a service and does not belong in fundraising totals [22]. Words such as invoice, dues, refund or settlement on paperwork are a cue to look more closely [22].
+
+**Review before you accept.** Set an internal review for major or unusual gifts (real estate, closely held stock, art, gifts with unusual terms), involving finance and counsel as needed, to confirm the gift fits the mission and can be used as the donor wishes [22][21]. The donor is responsible for their own tax treatment; the organization should provide required information but avoid giving tax advice [22]. Rules on valuing and receipting: `reference/irs-rules.md`.
+
+**Endowed funds and naming.**
+- Set minimum levels for named endowed funds by working backward: divide the annual amount the fund must pay for by the assumed payout rate to get the principal needed [22]. Use your board's spending policy for the rate.
+- Write a naming policy that says how much must be collected (not just pledged) before a name goes up, whether the name is permanent or time-limited, what happens if a pledge goes unpaid, and that removing a name for reputational reasons needs board approval and notice to the donor [22].
+
+**Gift agreements.** Multi-year pledges, named gifts and purpose-restricted gifts should have a written agreement covering purpose, payment schedule, recognition, reporting and what happens if the purpose can no longer be carried out [22]. Share it with every staff member who must honor it, and keep gift records under the retention policy [22]. Standard pledge forms are usually not legally binding [22].
+
+**Keep it current.** Tailor the gift acceptance policy to your own fundraising, have it endorsed by the board, and review it regularly [22].
+
+## 9b. Emergency and disaster appeals
+
+The CDC Foundation's 2021 handbook splits emergency fundraising into four phases [24]:
+- **Preparedness.** Before any crisis, agree on roles across fundraising, communications, finance and the board, prepare message templates, and decide whether you will run a designated emergency fund and on what terms [24].
+- **Activation.** Review lessons from past responses, open a clearly designated fund, offer a few simple giving amounts, ask donors with pre-committed funds to release them, and mobilize board and business partners to raise on your behalf. Start collecting impact data and stories from day one [24].
+- **In progress.** Segment donors, explore matching gifts, workplace giving and crowdfunding, and send regular updates on how emergency money is being used to everyone who opted in [24].
+- **Close-out.** Send final reports to donors, hold an internal debrief, write an after-action report, and plan recognition for those who stepped up [24].
+(3nity practice note: say in the appeal what happens to money raised beyond the need, so the restriction is clear from the start.)
 
 ## 10. Church giving notes
 
@@ -217,3 +256,7 @@ The sources give little hard data on staffing by budget size. The table is our s
 18. *Planned Giving Pocket Guide for Major Gift Officers*, 2023 ed. PlannedGiving.com, 2023. https://www.plannedgiving.com/wp-content/uploads/2023/01/Pocket-Guide-for-Major-Gifts-Officers.pdf
 19. *The Ultimate Guide to Accelerating Major Gifts.* American Philanthropic. https://info.amphil.com/hubfs/The%20Ultimate%20Guide%20to%20Accelerating%20Major%20Gifts-1.pdf
 20. *Getting Ready for a Capital Campaign* (AFP Ready Reference Series). Association of Fundraising Professionals, 2018. https://afpglobal.org/sites/default/files/attachments/2018-12/AFPReadyReferenceCapitalCampaign2018.pdf
+21. *Donor Relations and Stewardship Defined.* Association of Donor Relations Professionals (ADRP). https://www.adrp.net/assets/documents/adrpdefinitionsexpanded.pdf
+22. *Best Practice in Gift Acceptance.* Association of Donor Relations Professionals (ADRP), revised May 2017. https://adrp.memberclicks.net/assets/documents/bestpractices/2017BestPracticesGiftAcceptance.pdf
+23. *Nonprofit Planned Giving Toolkit.* Community Foundation of Northern Colorado, 2023. https://nocofoundation.org/wp-content/uploads/2023/06/PlannedGivingToolkit.pdf
+24. *Emergency Response Activation: Instructional Handbook for Fundraising Organizations.* CDC Foundation, 2021. https://www.cdcfoundation.org/NonprofitEmergencyResponseHandbook.pdf

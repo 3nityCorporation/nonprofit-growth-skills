@@ -20,6 +20,8 @@ How to read it:
 - **Volunteers are not free.** Budget for staff time, space, supplies, equipment, background checks, training and appreciation [3][2]. Studies reviewed in a 2009 guide found that programs which invest more in volunteer management get more back from it [3] (dated).
 - **Someone has to own it.** Each stage of the volunteer cycle should be assigned to a paid staff member who is accountable for it [1]. A leader who manages many volunteers usually needs paid hours, because a paycheck brings set hours, direction over the work and continuity that a volunteer role cannot guarantee [3] (dated).
 - **Promoting a volunteer to lead volunteers** is not automatic. Moving from serving to managing peers is a different job; write a real job description and assess against it [3] (dated).
+- **Policies before people.** A state service commission's 2025 training puts written policies and a risk management plan first in the sequence, then a needs assessment, role descriptions, budget, handbook and staff training, and only then recruitment [14]. An immigration legal network's toolkit adds that the policy set should include how to end a volunteer's service, and that turning down an offer to volunteer is fine when there is no suitable role; an unhappy or poorly placed volunteer can harm the program [15].
+- **Train staff first.** Staff should be ready to work with volunteers before the first ones arrive [14].
 - **Sector reach.** A 2004 Urban Institute study, as cited in the 2009 guide, estimated that about 80 percent of charities involve volunteers in service [3] (dated).
 
 ## 2. Role design
@@ -29,6 +31,7 @@ How to read it:
 - **Sort work by who can do it.** Identify the tasks only paid staff should do, then design volunteer roles from the rest [1].
 - **Rate each role's risk** (see section 9). The risk rating sets how deep screening, training and supervision must go [1].
 - **Offer a ladder (3nity practice note).** Include one-time, short-term, ongoing and leadership roles, so people can try the work before committing and grow into more.
+- **Respect licensed scope.** In legal, medical, counseling or similar work, unlicensed volunteers must stay out of tasks that need a credential. In an immigration legal office, a volunteer may fill in a form exactly as a client or attorney directs, interpret, do intake and clerical work, or give general information in a group setting. Suggesting which form to file or how to answer a question crosses into legal advice; it can harm the client and expose the agency to unauthorized-practice claims [15]. A diocesan manual likewise tells parish health volunteers not to run tests, diagnose or hand out medicine, and to confirm that any nurse's license is current [16].
 - **Make roles accessible.** Volunteers with disabilities say they want a welcoming setting, willingness to provide reasonable accommodation, meaningful work with real training, clear expectations on hours, tasks and dress, and honest feedback [10]. See `equity-and-access.md`.
 
 ## 3. Recruitment
@@ -36,7 +39,19 @@ How to read it:
 - **Ask people directly.** A dated Canadian national survey found the most common way people started volunteering was being asked by someone in the organization [8] (dated). (3nity practice note) Personal invitation by current volunteers and staff still beats a general call.
 - **Know who you are trying to reach.** Analyze the audience for each role, write an appeal that names the impact, and use partners such as employers, schools, faith communities and civic groups to reach people [1].
 - **Speak to motivations.** Volunteers in that same survey most often cited belief in the cause, using their skills, and being personally affected by the issue [8] (dated).
-- **Corporate and group volunteers** need a different design: defined projects, a set time window, and a host who can manage a group (3nity practice note).
+- **Broad and targeted calls.** A broad call reaches as many people as possible; a targeted call goes to the audience that has the time, skills or traits a role needs. For a targeted call, name the audience, the role's features and benefits, the likely barriers, and the channels that reach those people [14]. The same training notes that people often quit when their skills and time go unused [14].
+- **Volunteer drivers** are often called the hardest volunteers to recruit. A 2016 national handbook lists reasons people hold back: using their own car, driving strangers, fuel costs, fear of a crash or an emergency, and worry about their insurance or personal liability [17]. Programs also reported losing many drivers in summer [17]. Answer those worries directly in recruitment, and plan for seasonal gaps.
+- **Corporate and group volunteers** need a different design: defined projects, a set time window, and a host who can manage a group (3nity practice note). A 2023 toolkit from a national student-success partnership adds [18]:
+  - Look for mission fit with the company's community priorities, and a champion inside the company with decision power.
+  - Have the hard conversations early. Employees may manage only an hour a week, at irregular times, so say no if the company cannot meet the program's requirements.
+  - Name a lead on each side, and write an MOU or statement of work: goals, deliverables, timeline, who pays for and runs background checks, who recruits and trains, and reporting.
+  - Keep partnership records in one shared place so the program survives staff turnover on either side, and survey volunteers at the end of their term.
+  - Company employee resource groups can be a route to interested volunteers.
+- **Skills-based volunteering.** Professionals lending marketing, finance, HR or technology skills can build an organization's capacity [19]. A state service commission's toolkit advises [19]:
+  - Check readiness first: stable leadership with no major recent turnover, and willingness to spend staff time on the project and to carry out its recommendations.
+  - Scope a narrow project with one clear deliverable and set start and end dates, written in plain language outsiders understand.
+  - Name a project lead who knows the problem and can make decisions.
+  - Recruit skilled volunteers as carefully as staff, naming the functional and soft skills and the expertise level needed.
 
 ## 4. Screening
 
@@ -75,7 +90,10 @@ How to read it:
 - **Retention signals health.** When volunteers keep coming back, the program is likely being managed reasonably well, and seasoned volunteers free the manager to do more creative work [9].
 - **Connection keeps people.** Volunteers who feel they belong to a group and a relationship are more likely to stay [9].
 - **Use their skills.** Volunteers who are asked to use what they know tend to stay engaged; match assignments to skills found during screening [1] and revisit the match as people grow (3nity practice note).
+- **Flexibility and variety.** Offer flexible scheduling, remote or virtual options, and a range of roles for different skills and availability. Create chances for volunteers to get to know one another, and act on their suggestions [14].
+- **Why drivers stay.** In a 2004 to 2005 survey of 714 volunteer drivers serving older adults, people who stayed for years pointed to the satisfaction of helping, feeling needed and getting to know their riders (dated, 2006 report) [17]. Retention suffers when tasks are poorly defined, talents are wasted or supervision is weak [17].
 - **Evaluate the program, not only the people.** Set measurable targets for the volunteer experience, such as how many volunteers can name the impact they have had after a few months, or how many would recommend volunteering to friends [1].
+- **Plan for unwelcome results.** Before evaluating, decide which questions matter, which evidence funders will find convincing, and how you will explain surprising successes and share disappointing results as lessons [14].
 - **Metrics to track (3nity practice note):** active volunteers by role, hours by role, share of new volunteers still active after 3 and 12 months, open roles and time to fill, screening completion before start, incident reports, and volunteer satisfaction from a short annual survey.
 - **Scoring (3nity default heuristic):** flag a program for review if fewer than half of new volunteers are still active after 12 months, if any high-risk role has volunteers serving before screening is complete, or if no one has a written role description.
 - **Exit conversations.** Ask departing volunteers why they are leaving and what would have kept them (3nity practice note).
@@ -85,6 +103,13 @@ How to read it:
 - **Same exposure as staff.** If something goes wrong, it does not matter to the law whether staff or a volunteer did the work; the org can be liable either way, so take the same care with both [5] (dated, Canadian guide).
 - **Basic risk steps.** Role descriptions, waiver and consent forms where appropriate, interviews, stronger screening for positions of trust, and supervision and evaluation [5] (dated, Canadian guide).
 - **Insurance.** Workers' compensation laws differ by state, and many states do not let it extend to volunteers. Options include volunteer accident medical coverage and general liability that names volunteers [7]. See `reference/employment.md` and ask the org's broker.
+- **Tasks, tools and sites.** A 2024 diocesan risk manual for parishes advises [16]:
+  - Train volunteers on any tool or equipment and inspect it first. The parish supplies protective gear; volunteers never bring homemade equipment such as ladders, scaffolds, grills or rides.
+  - Keep higher-risk work such as roofs, scaffolds and power tools away from volunteers, or limit it to trained adults. Give minors only age-suitable tasks, with written parent or guardian consent.
+  - Hand keys only to supervisors, log them, and never assign them permanently.
+  - Have first aid supplies, a way to call for help, and an incident report form on hand. Have a named supervisor present before work starts, and review each activity afterward.
+- **Volunteer drivers.** The same manual uses a driver form and acknowledgment, motor vehicle record checks for frequent drivers, and no phone use while driving. It also tells volunteers in advance that their own auto insurance would usually respond first after a crash [16]. Insurers often set minimum driver ages and coverage, and some bar large passenger vans; follow the org's insurer and broker.
+- **Money-handling roles.** Use teams of two or more unrelated people to count offerings or cash. Separate duties, so the person who writes checks does not sign them and the signer does not reconcile the bank statement [16]. The manual suggests credit checks for regular counters. Consent and use rules for credit and background reports vary; see `reference/employment.md` and confirm with counsel.
 - **Abuse reporting.** Have a protocol for suspected child abuse, train staff and volunteers on it and on prompt reporting, and enforce it [6] (dated). Who must report, and to whom, is set by state law; see `reference/employment.md`.
 
 **Youth and vulnerable-adult protection practices (3nity practice note, built on [4][5][6]):**
@@ -121,6 +146,7 @@ How to read it:
   - *Lower:* greeting, hospitality, set-up, worship arts in a group, prayer teams in public spaces.
   - *Moderate:* counting offerings (pair two unrelated people), facilities and keys, tech and livestream, event leadership.
   - *Higher:* nursery, children's and youth ministry, home visits, transport, benevolence and care ministry, anything with money handled alone.
+- **A ministry role sheet.** One diocese's template puts each ministry on a single page: purpose, who it serves, tasks, required qualities, time commitment and term, training, supervision and review, a risk level, and the screening steps that level requires, signed off by the ministry leader, a screening committee member and the pastor [16]. Adapt the faith requirements and sign-offs to the church's own polity and tradition.
 - **Avoid burnout of the faithful few (3nity practice note).** Churches often lean on a small group who serve in many places. Track how many teams each person is on and invite rest seasons.
 - **Staff who also serve.** Hourly church staff who also "volunteer" for the church raise wage-law questions; see `hr-and-people.md` section 12 and `reference/employment.md`.
 - **Tax notes.** Volunteer mileage and expense rules for churches are covered in [12]; see `reference/irs-rules.md`.
@@ -162,3 +188,9 @@ A program is in reasonable shape when it can answer yes to most of these:
 11. "Managing Nonprofit Employees." National Council of Nonprofits. https://www.councilofnonprofits.org/print/pdf/node/372
 12. *2024 Church and Nonprofit Tax & Financial Guide.* ECFA (Evangelical Council for Financial Accountability), 2024. Publisher site: https://www.ecfa.org (download URL for our copy not recorded).
 13. *Employee Volunteer Programs: Recognition Best Practices.* Points of Light, 2019. https://www.pointsoflight.org/wp-content/uploads/2019/03/Employee-Volunteer-Programs-Recognition-Best-Practices.pdf
+14. *Effective Volunteer Recruitment and Retention* (training slides). Massachusetts Service Alliance, 2025. https://www.foodbankwma.org/wp-content/uploads/2025/05/Volunteer-Recruitment-and-Retention.pdf
+15. *Volunteer Management Toolkit.* Catholic Legal Immigration Network (CLINIC), updated 2021. https://www.cliniclegal.org/sites/default/files/2021-12/volunteer_management_toolkit2021.pdf
+16. *Volunteer Coordinator Manual.* Roman Catholic Diocese of San Diego, 2024. https://sdcatholic.org/wp-content/uploads/2024/09/VOLUNTEER-COORDINATOR-MANUAL.pdf
+17. *Volunteer Driver Recruitment and Retention: Experience and Practice* (citing a 2006 Beverly Foundation survey). National Volunteer Transportation Center, 2016. https://ctaa.org/wp-content/uploads/2018/10/NVTC_DriverRecruitHandbook_v1.pdf
+18. *Toolkit for Nonprofits: Engaging Corporate Volunteers.* National Partnership for Student Success Support Hub (Johns Hopkins Everyone Graduates Center) and READY SET, 2023. https://www.partnershipstudentsuccess.org/wp-content/uploads/2023/12/Toolkit-Nonprofit-Engaging-Corporate-Volunteers-1.pdf
+19. *Nonprofit Skills-Based Volunteering Toolkit.* ServeOhio with Common Impact. https://dam.assets.ohio.gov/image/upload/serve.ohio.gov/SBV%20Toolkit%20FINAL.pdf
