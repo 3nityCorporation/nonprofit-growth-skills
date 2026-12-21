@@ -2,6 +2,15 @@
 
 This is an ongoing research and development project. Versions below 1.0 may change skill behavior, file layout and the org-context schema between releases.
 
+## 0.2.0 — 2026-12-21
+- **Assessment-first.** New house rule 10: skills assess, plan and help run the organization. They don't produce marketing or fundraising copy.
+- `year-end-campaign` → `year-end-readiness-check`: readiness scorecard, segment plan, dated calendar and a list of pieces needed, with no copy written.
+- `case-for-support` → `case-for-support-review`: scores a draft or checks readiness, and doesn't write the case.
+- `nonprofit-seo-aeo-audit`: replaced the drafted description and FAQs with content gaps (the questions the site should answer).
+- `ad-grants-compliance`: campaign ideas are themes only.
+- README: who 3nity is, why we're doing this, and what the skills do and don't do.
+- Validator: private mode (`PUBLIC=false`) for reuse in other repos.
+
 ## 0.1.0 — 2026-12-21
 - First research release of the `nonprofit-growth` plugin with five skills: `funding-mix-check`, `case-for-support`, `ad-grants-compliance`, `nonprofit-seo-aeo-audit`, `year-end-campaign`.
 - Organization Context Record lite schema (`org-context-lite` v0.1) and a fictional example.
