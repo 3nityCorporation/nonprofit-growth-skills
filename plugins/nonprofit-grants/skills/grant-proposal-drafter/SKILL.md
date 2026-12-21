@@ -68,6 +68,8 @@ The checklist from proposal-writing-standards.md section 10, as checkboxes, with
 - Follow every "must" in `../../knowledge/proposal-writing-standards.md`.
 - Never present a pending grant, partner or match as committed.
 - Federal figures only from `../../reference/federal-grants.md`, with its verified date.
+- Never complete certifications, assurances, attestations, signatures or eligibility statements; list them as items for the authorized official to complete.
+- End the draft with a note that the applicant must verify every fact, figure and commitment before submitting.
 
 ## Close
 If the draft includes a budget narrative, put the house-rule 11 professional-review line just before the closing line. End with the `grant-proposal-drafter` line from `../../shared/cta.md`.

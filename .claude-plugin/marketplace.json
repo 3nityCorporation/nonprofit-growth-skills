@@ -2,11 +2,12 @@
   "name": "nonprofit-growth-skills",
   "owner": {
     "name": "3nity Corporation",
+    "email": "developer@3nity.com",
     "url": "https://www.3nity.com"
   },
   "metadata": {
-    "description": "Free Claude skills for nonprofits and ministries, from 3nity. An ongoing research and development project.",
-    "version": "0.4.0"
+    "description": "Free Claude skills for nonprofits, churches, ministries and museums, from 3nity. An ongoing research and development project.",
+    "version": "0.4.1"
   },
   "plugins": [
     {

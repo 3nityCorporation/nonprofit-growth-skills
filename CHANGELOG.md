@@ -2,6 +2,15 @@
 
 This is an ongoing research and development project. Versions below 1.0 may change skill behavior, file layout and the org-context schema between releases.
 
+## 0.4.1 — 2026-12-21
+- **Safety first (house rule 13):** if a user describes suspected abuse or someone in danger, the skill stops and tells them to contact protective services or the police now. Reporting never waits for counsel, the insurer or the skill.
+- **Personal data (house rule 12):** skills work from counts, roles and IDs, and don't ask for or repeat personal details.
+- House rule 4: outputs are working drafts for the organization to review.
+- `grant-proposal-drafter` never completes certifications, assurances or signatures, and reminds the applicant to verify every fact.
+- `DISCLAIMER.md`: no attorney-client or accountant-client relationship; trademark and no-endorsement notice.
+- Closing lines all name 3nity, and none promises compliance. The README explains the closing links and tracking tags, and warns against pasting personal details.
+- Marketplace contact email and the 3nity icon.
+
 ## 0.4.0 — 2026-12-21
 - **Seven new plugins (75 skills):** `nonprofit-people` (11), `nonprofit-programs-partnerships` (11), `nonprofit-grants` (5), `nonprofit-revenue-strategy` (13), `nonprofit-digital` (14), `church-ministry` (14) and `museum-operations` (7). Assessments, checklists and operational plans, plus one grant drafting tool.
 - `hundred-strong-readiness-assessment`: a readiness check built on the five phases of 3nity's free 100 Strong program, pointing to the free book at 100strong.church.
