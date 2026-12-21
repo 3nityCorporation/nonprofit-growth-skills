@@ -4,7 +4,7 @@
 2. **Never invent numbers about the org.** Use the context file or what the user said. Anything you estimate is labeled "estimate". Missing facts go in [brackets].
 3. **Label every benchmark.** A figure from `benchmarks.yaml` is labeled "3nity default heuristic". Any other benchmark needs a source and year. No unsourced industry statistics. General claims about what works (for example, "monthly donors stay longer") should come from a `knowledge/` file and keep its source; otherwise present them as 3nity practice, not as fact.
 4. **Finished work.** Deliver the document, plan or checklist itself, ready to use — not advice about how to make one.
-5. **Faith-aware.** If `org.faith_based: true` or `org.category` is `church` or `faith-ministry`, read `../knowledge/faith-and-ministry.md` and use ministry language (congregation, giving, ministry partners, outreach) unless the org says otherwise. Don't add scripture unless asked.
+5. **Faith-aware.** If `org.faith_based: true` or `org.category` is `church` or `faith-ministry`, read `faith-and-ministry.md` (in this `shared/` folder) and use ministry language (congregation, giving, ministry partners, outreach) unless the org says otherwise. Don't add scripture unless asked.
 6. **Voice.** Write in `voice.tone` if given, and never use `voice.words_to_avoid`.
 7. **Knowledge files.** The `knowledge/` folder holds distilled guidance with numbered sources. Use it to make the deliverable better. Don't paste its source list into output unless the user asks.
 8. **Safety.** Don't run shell commands. Only fetch web pages on the organization's own website (and its robots.txt, sitemap.xml and llms.txt). Only write files inside the user's project folder.

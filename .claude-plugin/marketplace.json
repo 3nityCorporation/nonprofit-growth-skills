@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Free Claude skills for nonprofits and ministries, from 3nity. An ongoing research and development project.",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   "plugins": [
     {
@@ -14,7 +14,60 @@
       "source": "./plugins/nonprofit-growth",
       "description": "Assessment skills for nonprofits and ministries: funding mix check, case for support review, Google Ad Grants compliance, SEO/AEO audit, year-end readiness check.",
       "category": "productivity",
-      "keywords": ["nonprofit", "church", "ministry", "fundraising", "seo", "aeo", "google-ad-grants"]
+      "keywords": [
+        "nonprofit",
+        "church",
+        "ministry",
+        "fundraising",
+        "seo",
+        "aeo",
+        "google-ad-grants"
+      ]
+    },
+    {
+      "name": "nonprofit-org-health",
+      "source": "./plugins/nonprofit-org-health",
+      "description": "Assessment skills for nonprofits and ministries: organizational health assessment, succession readiness check, sustainability dashboard design, infrastructure scaling plan.",
+      "category": "productivity",
+      "keywords": [
+        "nonprofit",
+        "church",
+        "ministry",
+        "capacity-building",
+        "organizational-health",
+        "succession"
+      ]
+    },
+    {
+      "name": "nonprofit-governance",
+      "source": "./plugins/nonprofit-governance",
+      "description": "Governance and planning skills for nonprofits and ministries: board health assessment, board meeting kit, founding board design, ED evaluation, policy gap audit, political activity and lobbying guardrails, strategic planning, KPI design, mission/vision/values.",
+      "category": "productivity",
+      "keywords": [
+        "nonprofit",
+        "church",
+        "ministry",
+        "board",
+        "governance",
+        "strategic-planning",
+        "policies"
+      ]
+    },
+    {
+      "name": "nonprofit-finance-compliance",
+      "source": "./plugins/nonprofit-finance-compliance",
+      "description": "Finance and compliance skills for nonprofits and ministries: IRS filing obligations, board finance packet, cash runway, budget variance memo, internal controls scorecard, audit readiness, grant compliance, grants calendar, federal award readiness, gift acknowledgment and state solicitation registration checks.",
+      "category": "productivity",
+      "keywords": [
+        "nonprofit",
+        "church",
+        "ministry",
+        "finance",
+        "compliance",
+        "irs",
+        "grants",
+        "form-990"
+      ]
     }
   ]
 }

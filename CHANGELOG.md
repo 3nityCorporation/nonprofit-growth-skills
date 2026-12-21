@@ -2,6 +2,15 @@
 
 This is an ongoing research and development project. Versions below 1.0 may change skill behavior, file layout and the org-context schema between releases.
 
+## 0.3.0 — 2026-12-21
+- **Three new plugins (24 skills):** `nonprofit-org-health` (4), `nonprofit-governance` (9) and `nonprofit-finance-compliance` (11). Assessments, checklists and operational plans only.
+- New knowledge files for each plugin, distilled in 3nity's own words with numbered sources.
+- New `reference/` files with legal and tax facts compiled from official sources and verified 2026-12-21: IRS rules, federal grant rules (2 CFR 200, 2024 revision) and state charitable solicitation registration.
+- **Disclaimer:** `DISCLAIMER.md` and a disclaimer section in `LICENSE-CONTENT`. House rule 11 adds a professional-review line to legal, tax and financial output.
+- Org-context lite schema 0.2 (additive): `org.state`, `org.legal_structure`, `org.irs_ruling_year`, a `governance` block, more `finances` fields and `fundraising.states_solicited`.
+- New heuristics in `benchmarks.yaml` for org health, finance and governance.
+- Root `shared/` is canonical; `scripts/sync-shared.mjs` copies it into each plugin and the validator fails on drift. `faith-and-ministry.md` moved to `shared/`.
+
 ## 0.2.0 — 2026-12-21
 - **Assessment-first.** New house rule 10: skills assess, plan and help run the organization. They don't produce marketing or fundraising copy.
 - `year-end-campaign` → `year-end-readiness-check`: readiness scorecard, segment plan, dated calendar and a list of pieces needed, with no copy written.

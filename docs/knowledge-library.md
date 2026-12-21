@@ -1,6 +1,6 @@
 # Knowledge library
 
-The files in `plugins/nonprofit-growth/knowledge/` give the skills a grounding in published nonprofit practice, so their recommendations reflect what established sector guides advise rather than general web knowledge.
+The `knowledge/` folder in each plugin gives the skills a grounding in published nonprofit practice, so their recommendations reflect what established sector guides advise rather than general web knowledge.
 
 ## Where it comes from
 
@@ -22,7 +22,29 @@ What is and isn't in this public repo:
 | `case-for-support.md` | case-for-support-review |
 | `website-and-search.md` | nonprofit-seo-aeo-audit, ad-grants-compliance |
 | `year-end-giving.md` | year-end-readiness-check |
-| `faith-and-ministry.md` | all skills, when the org is faith-based |
+| `faith-and-ministry.md` (in `shared/`) | all skills, when the org is faith-based |
+| `nonprofit-org-health/knowledge/organizational-health.md` | organizational-health-assessment, infrastructure-scaling-plan |
+| `nonprofit-org-health/knowledge/succession-and-sustainability.md` | succession-readiness-check, sustainability-dashboard, infrastructure-scaling-plan |
+| `nonprofit-governance/knowledge/board-governance.md` | board-health-assessment, board-meeting-kit, founding-board-design, ed-evaluation-packet |
+| `nonprofit-governance/knowledge/policies.md` | policy-gap-audit, political-activity-lobbying-guardrails |
+| `nonprofit-governance/knowledge/strategic-planning.md` | strategic-planning-facilitator, kpi-dashboard-designer, mission-vision-values-workshop |
+| `nonprofit-finance-compliance/knowledge/financial-management.md` | board-finance-packet, cash-runway-forecast, budget-variance-memo, audit-readiness-planner |
+| `nonprofit-finance-compliance/knowledge/internal-controls.md` | internal-controls-scorecard |
+| `nonprofit-finance-compliance/knowledge/grants-management.md` | grant-compliance-audit, grants-calendar-and-portfolio-risk, federal-award-readiness-check |
+
+The files in the first rows (`funding-streams.md` and others without a plugin name) are in `nonprofit-growth/knowledge/`.
+
+## Reference files (legal and tax facts)
+
+The governance and finance plugins also have a `reference/` folder. These are not distillations of guides: they are facts compiled from **official government sources only** (irs.gov, the tax code, eCFR / Federal Register for 2 CFR 200, and state charity regulators), each with its source link and a verification date.
+
+| File | Covers |
+|---|---|
+| `reference/irs-rules.md` | Form 990 types, due dates, penalties, e-file, revocation, 990-T, acknowledgments, noncash gifts, lobbying and political activity, excess benefit, 2026 deduction changes, church rules |
+| `reference/federal-grants.md` | 2 CFR 200 thresholds (single audit, equipment, de minimis rate, procurement), closeout, subrecipients, SAM/UEI |
+| `reference/state-solicitation.md` | State charitable solicitation registration; only rows confirmed from official state sites are filled in, the rest say "verify" |
+
+Items that could not be confirmed are marked UNCONFIRMED or "verify". Re-verify reference files at least every 6 months and whenever the IRS, OMB or a state changes the rules. They are not legal or tax advice.
 
 ## Refresh cycle (research process)
 

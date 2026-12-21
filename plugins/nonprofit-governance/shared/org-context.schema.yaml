@@ -1,0 +1,84 @@
+# Organization Context Record — lite schema
+# A proposed open standard for how a nonprofit, ministry or church describes itself to AI tools.
+# Published by 3nity under CC BY 4.0. Part of an ongoing research and development project.
+#
+# Save a filled-in copy as `org-context.yaml` in your project folder. Every skill in this
+# plugin reads it. All fields are optional except org.name. Leave out anything you don't know:
+# skills will ask, and they never guess numbers about your organization.
+#
+# Extensions may ADD fields. They must never rename or change the meaning of these.
+
+schema: org-context-lite
+version: 0.2                    # 0.2 added state, legal_structure, governance, more finances (additive)
+fields:
+  org:
+    name: string                # required
+    ein: string                 # optional, "12-3456789"
+    website: url
+    mission: string             # one or two sentences
+    founded: year
+    category: enum              # human-services | education | health | arts-culture | environment | animal-welfare | faith-ministry | church | international | youth | community-development | other
+    faith_based: bool
+    region: string              # primary service area
+    state: string               # US state of incorporation, e.g. "FL"
+    legal_structure: enum       # public-charity | private-foundation | church | fiscally-sponsored | 501c4 | 501c6 | other
+    irs_ruling_year: year
+  programs:                     # list
+    - name: string
+      description: string
+      people_served_per_year: int
+      outcome_metric: string    # e.g. "students reading at grade level"
+  audiences:                    # who the org needs to reach
+    - type: enum                # donors | volunteers | members | participants | partners | congregation
+      priority: int             # 1 = top
+  finances:
+    fiscal_year_end: month
+    annual_revenue: number
+    revenue_mix:                # percentages, should total ~100
+      individual_giving: pct
+      major_gifts: pct
+      foundation_grants: pct
+      government_grants: pct
+      corporate: pct
+      events: pct
+      earned_income: pct
+      other: pct
+    total_assets: number
+    cash_on_hand: number
+    monthly_operating_expenses: number
+    operating_reserve_months: number   # unrestricted liquid reserves / monthly operating expenses
+    federal_awards_annual: number      # federal grant/award dollars spent per year, incl. pass-through
+    financial_review: enum             # none | compilation | review | audit
+  governance:
+    board_size: int
+    board_meetings_per_year: int
+    term_limits: bool
+    committees: [string]               # e.g. finance, governance, audit
+    policies_adopted: [string]         # e.g. conflict-of-interest, whistleblower, document-retention
+    last_board_self_assessment: date
+    ed_last_evaluated: date
+  fundraising:
+    active_donors_12mo: int
+    donor_retention_rate: pct
+    average_gift: number
+    recurring_donors: int
+    email_list_size: int
+    states_solicited: [string]  # states where you ask for gifts (mail, events, targeted online)
+  digital:
+    cms: string
+    donation_platform: string
+    google_ad_grants: enum      # none | applied | active | suspended
+    ga4_installed: bool
+    social: [string]            # platform names
+  team:
+    paid_staff_fte: number
+    fundraising_staff_fte: number
+    marketing_staff_fte: number
+  goals:                        # 12-month goals, plain language
+    - string
+  voice:
+    tone: string                # e.g. "warm, hopeful, plain-spoken"
+    words_to_avoid: [string]
+  meta:
+    last_updated: date
+    updated_by: string

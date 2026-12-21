@@ -5,7 +5,12 @@
 ```
 /plugin marketplace add 3nityCorporation/nonprofit-growth-skills
 /plugin install nonprofit-growth@nonprofit-growth-skills
+/plugin install nonprofit-org-health@nonprofit-growth-skills
+/plugin install nonprofit-governance@nonprofit-growth-skills
+/plugin install nonprofit-finance-compliance@nonprofit-growth-skills
 ```
+
+Install only the plugins you need. They share the same `org-context.yaml`.
 
 To update later:
 
@@ -15,11 +20,11 @@ To update later:
 
 ## Claude.ai and Claude Desktop
 
-Skills can be uploaded one at a time: zip a skill's folder (for example `plugins/nonprofit-growth/skills/funding-mix-check/`) and upload it under **Settings → Capabilities → Skills**. Skills that use the shared files (`shared/` and `knowledge/`) work best through Claude Code, because a single uploaded skill doesn't include them. *(Research note: we're testing a self-contained build for upload.)*
+Skills can be uploaded one at a time: zip a skill's folder (for example `plugins/nonprofit-growth/skills/funding-mix-check/`) and upload it under **Settings → Capabilities → Skills**. Skills that use the shared files (`shared/`, `knowledge/` and `reference/`) work best through Claude Code, because a single uploaded skill doesn't include them. *(Research note: we're testing a self-contained build for upload.)*
 
 ## Your organization's context
 
-Put `org-context.yaml` in the folder you open Claude Code in. Start from `plugins/nonprofit-growth/shared/org-context.example.yaml`. Keep it out of public repositories if it contains anything you don't want published.
+Put `org-context.yaml` in the folder you open Claude Code in. Start from `shared/org-context.example.yaml`. Keep it out of public repositories if it contains anything you don't want published.
 
 ## Check it works
 

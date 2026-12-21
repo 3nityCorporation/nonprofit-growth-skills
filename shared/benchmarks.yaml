@@ -12,6 +12,26 @@ funding_mix:
 donor_health:
   recurring_donor_share_target: "20%+ of active donors"
   retention_note: "Compare against the latest Fundraising Effectiveness Project (FEP) report; add the figure under `sourced:` with year."
+org_health:
+  maturity_levels: [Emerging, Developing, Established, Leading]   # scored 1–4 per domain
+  domain_flag_below: 2            # any domain scored below this goes in the risk register
+  key_person_risk_flag: "one person holds 2+ critical roles or relationships with no backup"
+finance:
+  operating_reserve_months:       # unrestricted liquid reserves / monthly operating expenses
+    critical: "< 1"
+    thin: "1–2.9"
+    healthy: "3–6"
+    strong: "> 6"
+  cash_runway_alert_months: 3     # flag if projected cash covers fewer months than this
+  variance_materiality: "10% and $5,000 on a line, or any line the board flagged"   # whichever the org prefers; state the rule used
+  surplus_trend_flag: "deficit in 2 of the last 3 years"
+  largest_grant_share_flag: "> 25% of revenue from one grant or funder"
+governance:
+  board_size_typical: "7–15 (smaller is fine for new orgs; no legal standard beyond state minimums)"
+  meetings_per_year_min: 4
+  self_assessment_every_years: 2
+  ed_evaluation_every_months: 12
+  policy_review_every_years: 3
 sourced: []
 # Example of a sourced entry:
 # - metric: overall_donor_retention
