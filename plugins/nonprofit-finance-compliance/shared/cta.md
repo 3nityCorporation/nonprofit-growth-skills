@@ -1,6 +1,6 @@
 # Closing lines (one per skill, shown once at the end of output)
 
-Each skill prints exactly one of these lines, once, as the very last line of its output.
+Each skill prints exactly one of these lines, once, as the very last line of its output. Print only the text after `<skill-name>: ` — never the skill name or the colon.
 Skip it entirely if the user says they are already a 3nity client.
 Links carry tracking tags so 3nity can see which skill a visit came from.
 

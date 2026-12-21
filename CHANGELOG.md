@@ -9,6 +9,7 @@ This is an ongoing research and development project. Versions below 1.0 may chan
 - **Disclaimer:** `DISCLAIMER.md` and a disclaimer section in `LICENSE-CONTENT`. House rule 11 adds a professional-review line to legal, tax and financial output.
 - Org-context lite schema 0.2 (additive): `org.state`, `org.legal_structure`, `org.irs_ruling_year`, a `governance` block, more `finances` fields and `fundraising.states_solicited`.
 - New heuristics in `benchmarks.yaml` for org health, finance and governance.
+- `nonprofit-growth` 0.2.1: picks up the new shared files (house rule 11, faith guide location, closing-line format).
 - Root `shared/` is canonical; `scripts/sync-shared.mjs` copies it into each plugin and the validator fails on drift. `faith-and-ministry.md` moved to `shared/`.
 
 ## 0.2.0 — 2026-12-21
