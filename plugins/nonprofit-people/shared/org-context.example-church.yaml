@@ -1,0 +1,65 @@
+# Example Organization Context Record (lite) for a church. FICTIONAL organization — not real data.
+# Copy to your project folder as `org-context.yaml` and replace with your own details.
+org:
+  name: Cedar Hill Community Church
+  website: https://example.org
+  mission: Cedar Hill Community Church exists to love God, love our neighbors in the Cedar Hill neighborhood, and help people take their next step with Jesus.
+  founded: 1987
+  category: church
+  faith_based: true
+  region: Cedar Hill neighborhood and the surrounding east side of a mid-size city (fictional)
+  state: TN
+  legal_structure: church
+church:
+  tradition: Baptist
+  denomination: independent
+  polity: congregational
+  average_weekly_attendance: 140
+  giving_units: 72
+  small_groups: 6
+  campuses: 1
+programs:
+  - name: Sunday worship
+    description: One Sunday morning service with children's ministry during the sermon.
+    people_served_per_year: 140
+    outcome_metric: average weekly attendance
+  - name: Community food pantry
+    description: Volunteer-run pantry open two evenings a week for neighbors.
+    people_served_per_year: 1100
+    outcome_metric: households served
+audiences:
+  - type: congregation
+    priority: 1
+  - type: volunteers
+    priority: 2
+finances:
+  fiscal_year_end: December
+  annual_revenue: 410000
+  revenue_mix:
+    individual_giving: 88
+    events: 2
+    other: 10        # facility rental to a preschool
+  cash_on_hand: 95000
+  monthly_operating_expenses: 33000
+  financial_review: none
+governance:
+  board_size: 7      # elected deacon board
+  board_meetings_per_year: 12
+  policies_adopted: [child-protection, benevolence]
+fundraising:
+  active_donors_12mo: 72
+  recurring_donors: 31
+  states_solicited: [TN]
+digital:
+  cms: Squarespace
+  donation_platform: church giving app
+  google_ad_grants: none
+  social: [Facebook, Instagram]
+team:
+  paid_staff_fte: 2.5   # senior pastor, part-time youth pastor, part-time admin
+  active_volunteers: 60
+voice:
+  tone: warm, welcoming, plain-spoken
+meta:
+  last_updated: 2026-12-21
+  updated_by: Example data

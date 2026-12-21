@@ -1,0 +1,18 @@
+{
+  "name": "museum-operations",
+  "version": "0.1.0",
+  "description": "Museum assessment skills by 3nity: museum operations, collections policy, NAGPRA compliance, emergency preparedness, visitor access, membership health and exhibition operations. Research and development release: expect changes.",
+  "author": {
+    "name": "3nity Corporation",
+    "url": "https://www.3nity.com"
+  },
+  "homepage": "https://github.com/3nityCorporation/nonprofit-growth-skills",
+  "repository": "https://github.com/3nityCorporation/nonprofit-growth-skills",
+  "license": "MIT",
+  "keywords": [
+    "museum",
+    "arts-culture",
+    "collections",
+    "nagpra"
+  ]
+}

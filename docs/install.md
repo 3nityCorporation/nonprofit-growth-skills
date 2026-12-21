@@ -8,6 +8,13 @@
 /plugin install nonprofit-org-health@nonprofit-growth-skills
 /plugin install nonprofit-governance@nonprofit-growth-skills
 /plugin install nonprofit-finance-compliance@nonprofit-growth-skills
+/plugin install nonprofit-people@nonprofit-growth-skills
+/plugin install nonprofit-programs-partnerships@nonprofit-growth-skills
+/plugin install nonprofit-grants@nonprofit-growth-skills
+/plugin install nonprofit-revenue-strategy@nonprofit-growth-skills
+/plugin install nonprofit-digital@nonprofit-growth-skills
+/plugin install church-ministry@nonprofit-growth-skills
+/plugin install museum-operations@nonprofit-growth-skills
 ```
 
 Install only the plugins you need. They share the same `org-context.yaml`.
@@ -24,7 +31,7 @@ Skills can be uploaded one at a time: zip a skill's folder (for example `plugins
 
 ## Your organization's context
 
-Put `org-context.yaml` in the folder you open Claude Code in. Start from `shared/org-context.example.yaml`. Keep it out of public repositories if it contains anything you don't want published.
+Put `org-context.yaml` in the folder you open Claude Code in. Start from `shared/org-context.example.yaml` (or `org-context.example-church.yaml` / `org-context.example-museum.yaml`). Keep it out of public repositories if it contains anything you don't want published.
 
 ## Check it works
 

@@ -9,7 +9,7 @@
 # Extensions may ADD fields. They must never rename or change the meaning of these.
 
 schema: org-context-lite
-version: 0.2                    # 0.2 added state, legal_structure, governance, more finances (additive)
+version: 0.3                    # 0.2 added state, legal_structure, governance, more finances; 0.3 added people, church, museum (all additive)
 fields:
   org:
     name: string                # required
@@ -74,6 +74,24 @@ fields:
     paid_staff_fte: number
     fundraising_staff_fte: number
     marketing_staff_fte: number
+    contractors: int
+    active_volunteers: int             # people who volunteered in the last 12 months
+    volunteer_hours_year: number
+  church:                              # churches and ministries only
+    tradition: string                  # e.g. Baptist, Catholic, Methodist, Pentecostal, non-denominational
+    denomination: string               # affiliation, or "independent"
+    polity: enum                       # congregational | elder-led | presbyterian | episcopal | other
+    average_weekly_attendance: int     # all services, all ages
+    giving_units: int                  # households that gave in the last 12 months
+    small_groups: int
+    campuses: int
+  museum:                              # museums only
+    discipline: string                 # e.g. history, art, science, children's, historic house
+    collection_objects: int            # approximate
+    aam_accredited: bool
+    receives_federal_funds: bool       # relevant to NAGPRA
+    annual_visitors: int
+    members: int
   goals:                        # 12-month goals, plain language
     - string
   voice:
