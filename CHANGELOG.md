@@ -2,6 +2,10 @@
 
 This is an ongoing research and development project. Versions below 1.0 may change skill behavior, file layout and the org-context schema between releases.
 
+## 0.6.0 — 2026-12-22
+- **New skill `nonprofit-startup-readiness-check`** (nonprofit-governance). For founders who haven't formed yet: 8 readiness factors scored with evidence, alternatives compared (fiscal sponsor, existing group, chapter), a form now / build first / consider an alternative call, an ordered formation checklist, the federal exemption path with verified figures, and program licensing gates.
+- **New knowledge file `formation.md`**, distilled from 19 public guides: whether to start, business plan, formation sequence, federal and state exemption, program gates, the first year, and closing well.
+
 ## 0.5.0 — 2026-12-21
 - **Source coverage pass.** Every document in 3nity's research library not yet cited in a knowledge file (980 documents) was reviewed. 182 of them were distilled into 22 knowledge files, in 3nity's own words with numbered sources, adding about 970 lines.
 - Topics now covered for the first time:
