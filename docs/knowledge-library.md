@@ -27,6 +27,7 @@ What is and isn't in this public repo:
 | `nonprofit-org-health/knowledge/succession-and-sustainability.md` | succession-readiness-check, sustainability-dashboard, infrastructure-scaling-plan |
 | `nonprofit-governance/knowledge/board-governance.md` | board-health-assessment, board-meeting-kit, founding-board-design, ed-evaluation-packet |
 | `nonprofit-governance/knowledge/policies.md` | policy-gap-audit, political-activity-lobbying-guardrails |
+| `nonprofit-governance/knowledge/formation.md` | nonprofit-startup-readiness-check, founding-board-design |
 | `nonprofit-governance/knowledge/strategic-planning.md` | strategic-planning-facilitator, kpi-dashboard-designer, mission-vision-values-workshop |
 | `nonprofit-finance-compliance/knowledge/financial-management.md` | board-finance-packet, cash-runway-forecast, budget-variance-memo, audit-readiness-planner |
 | `nonprofit-finance-compliance/knowledge/internal-controls.md` | internal-controls-scorecard |
