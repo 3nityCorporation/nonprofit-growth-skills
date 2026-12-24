@@ -2,6 +2,9 @@
 
 This is an ongoing research and development project. Versions below 1.0 may change skill behavior, file layout and the org-context schema between releases.
 
+## 0.6.1 — 2026-12-24
+- **New skill `first-year-compliance-calendar`** (nonprofit-governance). A dated calendar covering the 24 months after formation: open formation items, the 27-month exemption window, the first annual return and its due date, a guard against automatic revocation, donor acknowledgments, state items marked to confirm, the board and Stage 1 policy rhythm, and a month-12 legal check-up. It hands off to the IRS filing, HR calendar and state registration skills as the organization grows. Includes notes for churches.
+
 ## 0.6.0 — 2026-12-22
 - **New skill `nonprofit-startup-readiness-check`** (nonprofit-governance). For founders who haven't formed yet: 8 readiness factors scored with evidence, alternatives compared (fiscal sponsor, existing group, chapter), a form now / build first / consider an alternative call, an ordered formation checklist, the federal exemption path with verified figures, and program licensing gates.
 - **New knowledge file `formation.md`**, distilled from 19 public guides: whether to start, business plan, formation sequence, federal and state exemption, program gates, the first year, and closing well.

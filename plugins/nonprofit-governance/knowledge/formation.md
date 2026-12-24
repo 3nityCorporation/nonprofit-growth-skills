@@ -2,7 +2,7 @@ Distilled by 3nity from public nonprofit-sector guides listed under Sources. Las
 
 # Starting (and Closing) a Nonprofit: Formation Reference
 
-This is reference material for the `nonprofit-startup-readiness-check` skill, and it supports `founding-board-design` and `policy-gap-audit`. It gathers guidance for people deciding whether to start a nonprofit, forming one, getting through the first year, and, at the other end, winding one down. It grounds assessments and checklists; it does not produce legal filings.
+This is reference material for the `nonprofit-startup-readiness-check` and `first-year-compliance-calendar` skills, and it supports `founding-board-design` and `policy-gap-audit`. It gathers guidance for people deciding whether to start a nonprofit, forming one, getting through the first year, and, at the other end, winding one down. It grounds assessments and checklists; it does not produce legal filings.
 
 How to read it:
 - A bracket number like [1] points to the Sources list at the bottom.
@@ -105,6 +105,7 @@ Organizations sometimes outlive their funding or their purpose. Closing well pro
 ## 9. Which skills use this
 
 - `nonprofit-startup-readiness-check`: Sections 1–7.
+- `first-year-compliance-calendar`: Sections 3–5 and 7.
 - `founding-board-design`: Section 3, steps 2 and 5–9.
 - `policy-gap-audit`: Section 3, step 9.
 
