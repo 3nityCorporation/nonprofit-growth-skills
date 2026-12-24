@@ -32,13 +32,13 @@ The one drafting tool is `grant-proposal-drafter`: it drafts grant narrative sec
 
 ## Skills
 
-105 skills in eleven plugins. Install the ones you need. The full list, with what each skill gives you and what to say to start it, is in [docs/skills.md](docs/skills.md).
+106 skills in eleven plugins. Install the ones you need. The full list, with what each skill gives you and what to say to start it, is in [docs/skills.md](docs/skills.md).
 
 | Plugin | Skills | What it covers |
 |---|---|---|
 | `nonprofit-growth` | 5 | Funding mix, case for support review, Google Ad Grants compliance, search and AI answer-engine audit, year-end readiness |
 | `nonprofit-org-health` | 4 | Organizational health, succession readiness, sustainability dashboard, scaling plan |
-| `nonprofit-governance` | 10 | Startup readiness, board health, board meetings, founding boards, executive evaluation, policies, lobbying guardrails, strategic planning, KPIs, mission and values |
+| `nonprofit-governance` | 11 | Startup readiness, first-year compliance calendar, board health, board meetings, founding boards, executive evaluation, policies, lobbying guardrails, strategic planning, KPIs, mission and values |
 | `nonprofit-finance-compliance` | 11 | IRS filings, board finance packets, cash runway, budget variance, internal controls, audit readiness, grant compliance, gift receipts, state registration |
 | `nonprofit-people` | 11 | HR readiness, onboarding, pay bands, worker classification, HR calendar, volunteer programs and screening, retention, accessibility, equity |
 | `nonprofit-programs-partnerships` | 11 | Impact measurement, logic models, evaluation plans, indicators, surveys, story consent, partner vetting, MOUs, fiscal sponsorship, mergers, advocacy |

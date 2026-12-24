@@ -29,6 +29,7 @@ Every skill in the library, by plugin. Installing a plugin gives you all of its 
 | `board-meeting-kit` | Timed agenda with consent agenda, pre-read checklist, vote log and minutes outline | "Help me prepare our next board meeting" |
 | `founding-board-design` | Size, officers, skills matrix, first-year calendar and first-meeting checklist for a new board | "We're starting a nonprofit — who should be on the board?" |
 | `nonprofit-startup-readiness-check` | Readiness score, alternatives compared, form / build first / alternative call, formation checklist and federal exemption path | "Should we start a nonprofit?" |
+| `first-year-compliance-calendar` | Dated 24-month calendar for a new organization: open formation items, exemption window, first return, state items to confirm, board and policy rhythm | "We just incorporated — what's due and when?" |
 | `ed-evaluation-packet` | A board-led executive evaluation process, forms and timeline | "How should our board evaluate our executive director?" |
 | `policy-gap-audit` | Which core policies you're missing, why they matter and who adopts them | "What policies should we have?" |
 | `political-activity-lobbying-guardrails` | Activity-by-activity risk table for lobbying and election-season work, using verified IRS rules | "Can we take a position on this ballot measure?" |

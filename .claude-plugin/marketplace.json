@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Free Claude skills for nonprofits, churches, ministries and museums, from 3nity. An ongoing research and development project.",
-    "version": "0.6.0"
+    "version": "0.6.1"
   },
   "plugins": [
     {
@@ -42,7 +42,7 @@
     {
       "name": "nonprofit-governance",
       "source": "./plugins/nonprofit-governance",
-      "description": "Governance and planning skills for nonprofits and ministries: startup readiness, board health assessment, board meeting kit, founding board design, ED evaluation, policy gap audit, political activity and lobbying guardrails, strategic planning, KPI design, mission/vision/values.",
+      "description": "Governance and planning skills for nonprofits and ministries: startup readiness, first-year compliance calendar, board health assessment, board meeting kit, founding board design, ED evaluation, policy gap audit, political activity and lobbying guardrails, strategic planning, KPI design, mission/vision/values.",
       "category": "productivity",
       "keywords": [
         "nonprofit",
